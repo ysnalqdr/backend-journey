@@ -691,6 +691,47 @@ Semua menunggu minggu 3.
 
 ---
 
+## Ringkasan 2026-11-28 (lanjutan)
+
+| Item                         | Hasil                             |
+|------------------------------|-----------------------------------|
+| Tujuh konsep array           | **lulus semua**                   |
+| Gerbang EASY                 | 4/4                               |
+| Gerbang MEDIUM               | 3/3 (setelah dikoreksi)           |
+| Gerbang HARD                 | 2/2 (H2 setelah dituntun)         |
+| Gerbang WRITE/VERIFY/EXPLAIN | **belum**                         |
+| Daftar bahasa dikunci        | 6 bahasa, Rust dan Python ditunda |
+| Commit                       | 7                                 |
+
+**Teguran learner ketujuh:** assistant langsung memberi jawaban soal `stok[5] = 99`.
+Learner: *"aku tidak ingin dikoreksi dan dibenarkan oleh dirimu, ini menyalahi aturan sistem."*
+
+**Yang berhasil:** soal H2. Learner bilang "binggung gimana ngitungnya", assistant
+meminta mengisi tabel. Learner mengisi 4 baris, **semuanya benar**, lalu sadar sendiri
+bahwa dia sudah bisa. Pola ini yang harus diulang: minta isi tabel, jangan jelaskan.
+
+---
+
+## Rencana 2026-11-29
+
+| #   | Blok                              | Waktu  | Artefak |
+|-----|-----------------------------------|--------|---------|
+| 1   | Protokol buka                     | 5 mnt  | —       |
+| 2   | Gerbang WRITE `jumlahkanArray`    | 25 mnt | 1       |
+| 3   | Gerbang VERIFY loop `i <= length` | 10 mnt | 2       |
+| 4   | Gerbang EXPLAIN `hitungRata`      | 15 mnt | 3       |
+| 5   | Day 7 konsep 1-2 (object)         | 20 mnt | 4       |
+| 6   | Soal konsep 1-2                   | 20 mnt | 4       |
+| 7   | Catat + commit                    | 10 mnt | 5       |
+
+Total ±1 jam 45 menit.
+
+**Target: Day 6 TUNTAS enam level, dan Day 7 dimulai.**
+
+Sisa Day 6 hanya tiga level, total **50 menit**. Jadi Day 7 bisa dimulai hari yang sama.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
