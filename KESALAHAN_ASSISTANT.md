@@ -40,6 +40,16 @@ tambahkan satu baris di sini. Format sama seperti `KESALAHAN.md`.
 
 ## Catatan
 
+- **2026-11-28** · INSTAN · ke-7 · belum
+  - Soal `stok[5] = 99`: learner jawab `length = 5`, assistant langsung memberi `6`
+    beserta tabel dan aturannya
+  - Learner: *"aku tidak ingin dikoreksi dan dibenarkan oleh dirimu seakan kesalahanku
+    dibenarkan olehmu bukan diriku, ini menyalahi aturan sistem"*
+  - Yang seharusnya dilakukan: tanya *"indeks 0 sampai 5 itu ada berapa angka?"*
+  - Penanganan: sebelum menjelaskan apa pun, tanya satu pertanyaan yang membuat learner
+    bisa menemukan sendiri. Kalau setelah satu pertanyaan masih salah, baru jelaskan
+    LANGKAHNYA
+
 - **2026-11-25** · INSTAN · ke-6 · belum
   - Enam dari tujuh koreksi 25 Nov diberikan langsung oleh assistant
   - Rincian: E3, M3, H1b, H2b, VERIFY, docs-01 — learner tidak diberi kesempatan
