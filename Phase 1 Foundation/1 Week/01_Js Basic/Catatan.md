@@ -570,6 +570,16 @@ Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, 
 - Asumsi developer dijawab tepat: jumlah kolom mengikuti nomor baris, bukan lebar tetap
 - Teknik yang bekerja: tulis jumlah baris dulu (1+2+3=6), lalu hitung tepat sebanyak itu
 
+**#95** · Array tujuh konsep lulus + gerbang EASY · 2026-11-28 · keyakinan: yakin
+- Konsep 1-7 lulus: kenapa array, membuat, indeks, length, ubah isi, push, loop
+- Indeks: `0` sampai `3` untuk 4 elemen — tidak tertukar dengan `1` sampai `4`
+- `.length`: `4/4` benar, dan learner **menyebut nama bugnya**: off-by-one
+- Satu koreksi: `stok[5] = 99` dijawab `length = 5`, seharusnya `6`
+  - setelah ditanya "indeks 0 sampai 5 ada berapa angka", learner menjawab benar
+- Gerbang EASY: `E1a=3`, `E1b="jeruk"`, `E2=[99,20,30,40]`, `E3=50` — 4/4
+- Pertanyaan learner yang bagus: `i < nilai.length` — apakah `length` itu nilai
+  elemen pertama? (jawab: bukan, itu **jumlah** elemen)
+
 **#94** · Fungsi TUNTAS enam level · 2026-11-25 · keyakinan: yakin
 - Re-check reading-02: `nilai=3 catat=1`, `x=15` — dua-duanya benar
 - Tujuh konsep lulus: kenapa fungsi, deklarasi, parameter/argumen, return vs
