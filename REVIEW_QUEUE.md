@@ -9,14 +9,20 @@ terlupakan, dan utang yang terlupakan jadi utang baru.
 
 ## Terbuka
 
-| Item                  | Jenis  | Muncul     | Jatuh tempo  | Status      |
-|-----------------------|--------|------------|--------------|-------------|
-| posisi vs isi         | konsep | 2026-11-15 | tunggu array | 1           |
-| array dasar           | materi | 2026-11-17 | minggu 3     | belum       |
-| docs-01 tugas 1, 2, 5 | level  | 2026-11-25 | minggu 3     | butuh array |
+| Item                  | Jenis | Muncul     | Jatuh tempo | Status        |
+|-----------------------|-------|------------|-------------|---------------|
+| docs-01 tugas 1, 2, 5 | level | 2026-11-25 | minggu 3    | bisa dilunasi |
 
-**Yang tersisa hanya dua, dan dua-duanya menunggu materi minggu 3.** Tidak ada utang
-yang bisa dilunasi sekarang.
+**Dua utang lunas 2026-11-29:** `posisi vs isi` (tertunda 14 hari) dan `array dasar`.
+Keduanya dipindah ke tabel **Selesai**.
+
+`posisi vs isi` lunas lewat 7 pertanyaan; learner menjawab 6 benar, nomor 7 dikoreksi.
+`array dasar` lunas lewat 6 pertanyaan; nomor 4 salah (`push` -> `length` dijawab `32`,
+seharusnya `5`) lalu dikoreksi.
+
+**Catatan pola:** `.length` tertukar **tiga kali** dalam satu hari, semuanya bentuk yang
+sama — mengambil isi padahal yang ditanya jumlah. Cara memutusnya: setiap melihat
+`.length`, tanya dulu "ini menanyakan BERAPA BANYAK atau APA ISINYA?".
 
 **Utang baru 23 Nov:** 9 commit dalam satu hari, 7 di antaranya kerja sistem yang
 seharusnya digabung jadi satu. Penyebabnya bukan learner — assistant langsung commit
@@ -29,6 +35,8 @@ sekali di akhir sesi.
 
 | Item                             | Hasil | Tanggal |
 |----------------------------------|-------|---------|
+| posisi vs isi                    | PASS  | 29 Nov  |
+| array dasar                      | PASS  | 29 Nov  |
 | hook pre-commit                  | PASS  | 20 Nov  |
 | INSTAN: cara koreksi diubah      | PASS  | 27 Nov  |
 | empat EXPLAIN kosong             | PASS  | 21 Nov  |
