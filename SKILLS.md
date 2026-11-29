@@ -62,7 +62,7 @@ Target sebelum melamar: **tidak ada konsep inti di bawah status 3**.
 | `break`, `continue`, nested loop           | 2      | 4      |     |     |
 | Fungsi, parameter, return                  | 3      | 2      |     |     |
 | Scope & closure                            | 3      | 2      |     |     |
-| Array & method (`map`, `filter`, `reduce`) | -      | 3      |     |     |
+| Array & method (`map`, `filter`, `reduce`) | 2      | 3      |     |     |
 | Object, destructuring, spread              | -      | 4      |     |     |
 | Reference vs value (mutability)            | -      | 4      |     |     |
 
@@ -90,6 +90,9 @@ Target sebelum melamar: **tidak ada konsep inti di bawah status 3**.
   EXPLAIN menemukan `jumlah / 3` rapuh. **Status 3.**
 - **Scope & closure** — bagian scope saja. `16_Function.js` H1/H2, dan koreksi `let`
   di dalam loop (`review-01`). Closure belum disentuh — status 3 hanya untuk scope
+- **Array dasar** — `17_Array.js`, gerbang enam level lulus 2026-11-29. Indeks, `length`,
+  ubah isi, `push`, loop. **Status 2** — `map`/`filter`/`reduce` belum disentuh, dan
+  `length` vs isi elemen masih tertukar 2 kali. Naik ke 3 setelah re-check.
 - **`&&` `||` `!` & short-circuit** — Gate Log #40-#48 (`&&` `||`), #49-#59 (`!`). Semua 4 level PASS
 - **`??` vs `||`** — Gate Log #60-#65: EASY, MEDIUM, HARD, WRITE semua PASS. Resolver `limit`/`diskon` diuji 4 nilai
 

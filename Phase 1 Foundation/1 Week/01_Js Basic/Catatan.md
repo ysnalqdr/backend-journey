@@ -54,6 +54,7 @@ By the end of this week I can write a temperature converter (Celsius to Fahrenhe
 - nested loop **tuntas**: per konsep (#92), enam level (#93).
 - **Day 4 SELESAI**: for, while, do...while, nested semuanya tuntas.
 - **Day 5 SELESAI**: fungsi enam level (#94), 2026-11-25.
+- **Day 6 SELESAI**: array enam level (#96), 2026-11-29.
 - `for` **tuntas**: EASY, MEDIUM, HARD, WRITE semua lulus (#72–#80).
 - `while` **tuntas**: A-D (#81), EASY (#82), MEDIUM (#83), HARD (#84), WRITE (#85).
 - `do...while` **tuntas**: A-D (#89), EASY/MEDIUM/HARD/WRITE (#89).
@@ -569,6 +570,20 @@ Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, 
   Yang meleset hanya eksekusi: menambah dua baris palsu di `i=3`
 - Asumsi developer dijawab tepat: jumlah kolom mengikuti nomor baris, bukan lebar tetap
 - Teknik yang bekerja: tulis jumlah baris dulu (1+2+3=6), lalu hitung tepat sebanyak itu
+
+**#96** · Array TUNTAS enam level · 2026-11-29 · keyakinan: yakin
+- MEDIUM: `hitung=2`, `total=11`, `hasil=[10,20,30]` — setelah dikoreksi
+  - Learner bertanya "`angka[i]` ini maksudnya apa kok ada i-nya" — dijawab dengan
+    pertanyaan, bukan penjelasan
+- HARD: `terbesar=11`, `hasil=[4,3,2,1]` — H2 setelah dituntun mengisi tabel
+  - Learner: "jujur aku binggung gimana ngitungnya" — lalu mengisi 4 baris, SEMUA BENAR
+- WRITE: **percobaan 2 lulus**. Percobaan 1 learner mengaku melihat AI dan referensi
+  - Percobaan 2 soal dibuat learner sendiri (`absen`), 4/4 kasus
+  - Learner memperbaiki DUA bug sendiri: `const` lalu `+=`, dan `i <= length`
+- VERIFY: AI tulis `i < 3` (angka mati). Output `30` BENAR, kodenya salah
+- EXPLAIN: `rata=80`. Rapuh: array kosong -> `0/0` = `NaN`
+- **Pelajaran:** `length` = jumlah elemen, BUKAN isi elemen. Learner tertukar 2 kali
+- **Cacat soal ditemukan learner:** "berapa hasil sebenarnya" itu ambigu
 
 **#95** · Array tujuh konsep lulus + gerbang EASY · 2026-11-28 · keyakinan: yakin
 - Konsep 1-7 lulus: kenapa array, membuat, indeks, length, ubah isi, push, loop

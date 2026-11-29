@@ -732,6 +732,26 @@ Sisa Day 6 hanya tiga level, total **50 menit**. Jadi Day 7 bisa dimulai hari ya
 
 ---
 
+## 2026-11-29 — WRITE tidak lulus karena menyalin
+
+Learner menjawab `jumlahkanArray` dengan benar (4/4 kasus), lalu mengaku:
+
+> *"jujur aku gaa buat ini sendirian aku lihat yang lain dan lihat ai"*
+
+**Keputusan:** WRITE **tidak dicatat lulus**. Dicatat sebagai dikerjakan tapi belum
+mandiri. Diulang 2026-11-30 dengan soal **berbeda** (`cariTerbesar`) supaya tidak bisa
+dihafal.
+
+**Kenapa ini penting:** level WRITE menguji apakah learner bisa menulis tanpa melihat.
+Kalau kodenya jalan tapi bukan dia yang menulis, yang didapat cuma output — bukan
+kemampuan. Dan itu persis temuan Anthropic 2026 (pemahaman turun 17%) dan
+arXiv 2607.26375 (efek besar, `d = 0.80`).
+
+**Yang berharga:** learner **mengaku sendiri**. Kalau tidak, assistant akan mencatat
+lulus, lalu ketahuan tiga level kemudian saat VERIFY.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**

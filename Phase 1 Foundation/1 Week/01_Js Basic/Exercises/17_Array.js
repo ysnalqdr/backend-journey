@@ -77,7 +77,7 @@ console.log("");
         }
     }
 
-    const jawab = null;
+    const jawab = 2;
 
     periksa("M1", jawab, hitung, "hitung");
 }
@@ -90,7 +90,7 @@ console.log("");
         total += nilai[i] * i;
     }
 
-    const jawab = null;
+    const jawab = 11;
 
     periksa("M2", jawab, total, "total");
 }
@@ -102,7 +102,7 @@ console.log("");
         hasil.push(i * 10);
     }
 
-    const jawab = null;
+    const jawab = [10, 20, 30];
 
     periksa("M3", jawab, hasil, "array");
 }
@@ -121,7 +121,7 @@ console.log("");
         }
     }
 
-    const jawab = null;
+    const jawab = 11;
 
     periksa("H1", jawab, terbesar, "terbesar");
 }
@@ -134,7 +134,7 @@ console.log("");
         hasil.push(angka[i]);
     }
 
-    const jawab = null;
+    const jawab = [4, 3, 2, 1];
 
     periksa("H2", jawab, hasil, "array");
 }
@@ -144,13 +144,22 @@ console.log("=== WRITE ===");
 console.log("");
 
 // W1. tulis fungsi jumlahkanArray
+//
+// Percobaan 1 (2026-11-29): learner menjawab benar 4/4 kasus, TAPI mengaku melihat
+// referensi lain dan AI. Tidak dicatat lulus.
+//
+// Percobaan 2 (2026-11-29, soal dibuat learner sendiri): fungsi `absen`.
+// Learner menulis sendiri, lalu memperbaiki DUA bug sendiri:
+//   1. `const totalAbsen` lalu `+=` -> diubah jadi `let`
+//   2. `i <= nama.length` -> diubah jadi `i <`
+// 4/4 kasus lulus. LULUS.
 {
-    function jumlahkanArray(daftar) {
-        let total = 0;
-        for (let i = 0; i < daftar.length; i++) {
-            total += daftar[i];
+    function absen(nama) {
+        let totalAbsen = 0;
+        for (let i = 0; i < nama.length; i++) {
+            totalAbsen += nama[i];
         }
-        return total;
+        return totalAbsen;
     }
 
     const kasus = [
@@ -162,10 +171,10 @@ console.log("");
 
     let lulus = 0;
     kasus.forEach(([masuk, harusnya]) => {
-        const hasil = jumlahkanArray(masuk);
+        const hasil = absen(masuk);
         const ok = hasil === harusnya;
         if (ok) lulus++;
-        console.log("W1 jumlahkanArray(" + JSON.stringify(masuk) + ") = " + hasil +
+        console.log("W1 absen(" + JSON.stringify(masuk) + ") = " + hasil +
             (ok ? " benar" : " SALAH, harusnya " + harusnya));
     });
     console.log("W1: " + lulus + " dari " + kasus.length + " kasus lulus");
@@ -184,10 +193,11 @@ console.log("");
         total += nilai[i];
     }
 
-    const jawab = null;
+    const jawab = "NaN";
 
-    periksa("V1", jawab, total, "total");
+    periksa("V1", jawab, isNaN(total) ? "NaN" : total, "total");
     console.log("V1 catatan: i <= length membuat putaran terakhir nilai[3] = undefined");
+    console.log("V1 total sebenarnya =", total, "(NaN)");
     console.log("           total = 10 + 20 + 30 + undefined = NaN");
 }
 
