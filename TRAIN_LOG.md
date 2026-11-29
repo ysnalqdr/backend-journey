@@ -780,6 +780,29 @@ kode itu dijalankan?"
 
 ---
 
+## 2026-11-29 malam — utang dilunasi
+
+| Item                                 | Hasil                        |
+|--------------------------------------|------------------------------|
+| EXPLAIN percobaan 2 (`cariTerbesar`) | lulus, 3/3                   |
+| Utang `posisi vs isi`                | **LUNAS** (tertunda 14 hari) |
+| Utang `array dasar`                  | **LUNAS**                    |
+| `docs-01` tugas 1, 2, 5              | belum, bisa dilunasi         |
+| `debug-01`                           | belum                        |
+| Commit                               | 3                            |
+
+**Bug di sistem ditemukan sendiri:** item yang sudah ditandai LUNAS masih terbaca
+sebagai utang jatuh tempo oleh `check_system.js`. Penyebabnya: format tabel diubah
+dari 5 kolom jadi 4, sehingga indeks kolom "Jatuh tempo" bergeser. Perbaikan: item
+lunas dipindah ke tabel **Selesai**, bukan cuma diubah teksnya di tabel Terbuka.
+
+**Koreksi learner yang perlu dicatat:** dua kali learner menegur karena pertanyaan
+assistant ambigu — "ini maksudnya apa lagi cacat pertanyaan" dan "ini lagi pertanyaan
+aneh yang kamu mau?". Keduanya benar. Pertanyaan yang menanyakan "apa yang kamu mau"
+itu tidak bisa dijawab dengan angka, dan itu melanggar aturan soal.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
