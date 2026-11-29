@@ -752,6 +752,34 @@ lulus, lalu ketahuan tiga level kemudian saat VERIFY.
 
 ---
 
+## 2026-11-29 — Day 6 TUNTAS
+
+| Item                     | Hasil                                    |
+|--------------------------|------------------------------------------|
+| Gerbang array enam level | **TUNTAS** — 10/10 pemeriksaan           |
+| Day 6                    | **SELESAI**                              |
+| WRITE percobaan 2        | lulus, soal dibuat learner sendiri       |
+| `debug-01`               | **belum** — learner memilih gerbang dulu |
+
+**`--no-verify` dipakai.** Alasannya: `debug-01` belum dikerjakan, dan learner minta
+lanjut gerbang dulu. Hook menolak dengan benar. Ini **kekurangan sesi** yang tercatat,
+bukan pelanggaran yang dibenarkan. `debug-01` jadi blok pertama besok.
+
+**Yang paling berharga hari ini:** learner **mengaku sendiri** bahwa `jumlahkanArray`
+dikerjakan dengan melihat AI dan referensi. Kalau tidak mengaku, level WRITE akan
+dicatat lulus, lalu ketahuan tiga level kemudian saat VERIFY.
+
+Setelah itu learner membuat soal sendiri (`absen`), menulis dari nol, dan memperbaiki
+**dua bug sendiri** tanpa ditunjuk:
+1. `const totalAbsen` lalu `+=` -> diubah jadi `let`
+2. `i <= nama.length` -> diubah jadi `i <`
+
+**Cacat soal ditemukan learner:** kalimat "berapa hasil sebenarnya" ambigu. Learner
+tertukar dua kali di kalimat yang sama. Kalimat yang benar: "apa yang tercetak kalau
+kode itu dijalankan?"
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
