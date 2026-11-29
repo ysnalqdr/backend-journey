@@ -65,6 +65,58 @@ daripada **menebak**.
 
 ---
 
+## Soal B — `cariTerbesar` (percobaan 2)
+
+```javascript
+function cariTerbesar(daftar) {
+    let terbesar = daftar[0];
+    for (let i = 1; i < daftar.length; i++) {
+        if (daftar[i] > terbesar) {
+            terbesar = daftar[i];
+        }
+    }
+    return terbesar;
+}
+```
+
+### Komentarku
+
+> Fungsi ini mencari nilai terbesar dengan menyimpan kandidat di `terbesar`, lalu
+> membandingkan tiap elemen. Untuk `[3, 9, 4, 11, 7]` hasilnya **11**.
+> Yang rapuh: `terbesar` dimulai dari `daftar[0]`. Kalau array kosong, `daftar[0]`
+> adalah `undefined`, loop tidak jalan, dan fungsi mengembalikan **`undefined`** —
+> bukan error.
+
+### Penilaian
+
+| #   | Pertanyaan         | Jawaban learner           |     |
+|-----|--------------------|---------------------------|-----|
+| 1   | Apa yang dilakukan | cari nilai tertinggi      | ✅   |
+| 2   | Berapa hasil       | `11`                      | ✅   |
+| 3   | Yang rapuh         | awalnya salah, lalu benar | ✅   |
+
+Kesalahan pertama: learner mencari masalah di **pembanding** (`<` seharusnya `<=`),
+padahal pembandingnya sudah benar. Masalahnya di **titik mulai**.
+
+Learner juga sempat bertanya *"ini array daftarnya mana, gak ada isinya?"* — dia
+mengira soalnya berubah. Yang berubah hanya **argumen yang dikirim**, bukan fungsinya.
+Setelah dijelaskan dengan dua pemanggilan berdampingan (`[3,9,4,11,7]` dan `[]`),
+learner paham dan menjawab `undefined` dengan benar.
+
+---
+
+## Pola yang muncul dua kali
+
+| Fungsi         | Kalau array kosong            |
+|----------------|-------------------------------|
+| `hitungRata`   | `0 / 0` = **`NaN`**           |
+| `cariTerbesar` | `daftar[0]` = **`undefined`** |
+
+Dua-duanya **tidak error**. Dua-duanya menghasilkan nilai yang tidak bisa dipakai.
+Itu yang membuat bug jenis ini berbahaya — tidak ada yang berbunyi.
+
+---
+
 ## Cacat soal yang ditemukan learner
 
 Soal VERIFY memakai kalimat *"berapa hasil sebenarnya"*. Kalimat itu ambigu — bisa
