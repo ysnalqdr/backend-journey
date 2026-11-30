@@ -571,6 +571,21 @@ Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, 
 - Asumsi developer dijawab tepat: jumlah kolom mengikuti nomor baris, bukan lebar tetap
 - Teknik yang bekerja: tulis jumlah baris dulu (1+2+3=6), lalu hitung tepat sebanyak itu
 
+**#98** · Object konsep 3-4 lulus · 2026-11-30 · keyakinan: yakin
+- Konsep 3 (mengambil isi): `1-5` benar 5/5, `6a-6c` benar, `7a-7c` benar
+  - Nomor 5 (`siswa.nilai[1]`) benar — gabung object + array
+  - Nomor 6c: learner menjelaskan sendiri beda `obj[label]` dan `obj.label`
+  - Nomor 7b awalnya pakai titik, dikoreksi jadi kurung siku
+- Konsep 4 (mengubah isi): semua benar setelah menjalankan
+  - Nomor 1: `{halaman: 600, penulis: "Pramoedya"}` — ganti + tambah + hapus sekaligus
+  - Nomor 2b: awalnya ragu "type error? atau syntax error", setelah dijalankan `TypeError`
+  - Nomor 3: salah ketik `nma` -> 3 label, tidak error, `nama` tetap "Budi"
+  - Nomor 4: empat operasi ditulis sendiri, benar semua
+  - Nomor 5: `undefined` bukan error, dan learner tahu kenapa berbahaya
+- **Cacat sistem ditemukan learner:** materi dan soal dikirim bersamaan, sehingga
+  learner menjawab dari pengetahuan lama. Aturan baru: materi dipisah, learner bilang
+  "paham" dulu, baru soal
+
 **#97** · Object konsep 1-2 lulus · 2026-11-29 · keyakinan: yakin
 - Konsep 1 (kenapa object ada): `1a-1c` benar, `2a-2b` benar, `3a-3b` benar
   - Learner menyebut sendiri: kurawal untuk object, siku untuk array, titik dua pemisah
