@@ -571,6 +571,21 @@ Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, 
 - Asumsi developer dijawab tepat: jumlah kolom mengikuti nomor baris, bukan lebar tetap
 - Teknik yang bekerja: tulis jumlah baris dulu (1+2+3=6), lalu hitung tepat sebanyak itu
 
+**#97** · Object konsep 1-2 lulus · 2026-11-29 · keyakinan: yakin
+- Konsep 1 (kenapa object ada): `1a-1c` benar, `2a-2b` benar, `3a-3b` benar
+  - Learner menyebut sendiri: kurawal untuk object, siku untuk array, titik dua pemisah
+  - Nomor 3c dijawab "array object" — instingnya benar untuk backend, tapi soal minta
+    hanya judul. Dijelaskan bahwa B (array berisi object) memang bentuk paling umum
+- Konsep 2 (membuat object): semua benar setelah dijalankan
+  - `1a` dijawab "B dan D" — D ternyata VALID (label pakai kutip itu boleh)
+  - `1b` dijawab "kemungkinan jalan tapi salah" — sebenarnya keduanya `SyntaxError`
+  - Learner menjalankan sendiri dan melihat `SyntaxError: Invalid shorthand property initializer`
+  - Tugas perbaikan B dan C: dua-duanya benar
+  - Tugas 3 (dua kesalahan): ketemu dua-duanya — `=` dan koma hilang
+- **Pelajaran:** learner menebak "D salah" sebelum menjalankan, lalu setelah dijalankan
+  ternyata D benar. Sama seperti pola VERIFY: jangan percaya tebakan, percaya output
+- **Koreksi istilah:** learner menulis "tabel" padahal "label"
+
 **#96** · Array TUNTAS enam level · 2026-11-29 · keyakinan: yakin
 - MEDIUM: `hitung=2`, `total=11`, `hasil=[10,20,30]` — setelah dikoreksi
   - Learner bertanya "`angka[i]` ini maksudnya apa kok ada i-nya" — dijawab dengan
