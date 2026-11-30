@@ -803,6 +803,42 @@ itu tidak bisa dijawab dengan angka, dan itu melanggar aturan soal.
 
 ---
 
+## 2026-11-30 — cacat sistem: materi dan soal dikirim bersamaan
+
+Learner menegur:
+
+> *"kenapa ya systemnya selalu memuat materi di awal lalu masuk ke konsep 1 dikasih
+> materi lalu soal, di konsep 2 dan seterusnya hanya dikasih soal saja tidak ada materi,
+> kebanyakan jawabannya hanya sepengetahuanku saja"*
+
+**Diagnosis:** materinya ada, tapi dikirim dalam **satu pesan yang sama** dengan soal.
+Akibatnya learner menjawab dari pengetahuan lama, bukan dari materi yang baru dibaca.
+Itu bukan belajar, itu ujian.
+
+**Aturan baru:** materi dan soal **dipisah pesan**. Materi dulu sendirian, learner bilang
+"paham" atau bertanya, baru soal dikirim.
+
+**Koreksi istilah:** learner menulis "tabel" padahal "label" (object).
+
+---
+
+## 2026-11-30 — object konsep 1-3
+
+| Konsep                | Hasil                               |
+|-----------------------|-------------------------------------|
+| 1 — kenapa object ada | lulus                               |
+| 2 — membuat object    | lulus (setelah menjalankan sendiri) |
+| 3 — mengambil isi     | lulus, 5/5 + 6c + 7a-7c             |
+
+**Pelajaran yang muncul:** learner menebak `{ "merk": "Toyota" }` salah, setelah
+dijalankan ternyata **valid**. Sama seperti VERIFY: jangan percaya tebakan, percaya output.
+
+**Commit hari ini 2, di bawah batas 3 (aturan #53).** Alasannya: sesi ini dipakai untuk
+memperbaiki cara mengajar dan menyelesaikan tiga konsep object. Commit ketiga menyusul
+setelah konsep 4.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
