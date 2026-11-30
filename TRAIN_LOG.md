@@ -839,6 +839,37 @@ setelah konsep 4.
 
 ---
 
+## 2026-11-30 malam — object konsep 5, temuan dari Experiment
+
+| Item                                     | Hasil                      |
+|------------------------------------------|----------------------------|
+| Object konsep 5 (object di dalam object) | **lulus**, 13/13           |
+| Object konsep 6 (`for...in`)             | materi dikirim, soal belum |
+| Commit                                   | 5                          |
+
+**Konsep 5 sempurna.** Learner menjawab `1a-1d`, `2a-2e`, `3a-3d`, dan nomor 4 semuanya
+benar. Penjelasan 2e tepat: *"2c lebih spesifik dalam menyebut object serta isinya,
+sedangkan 2d dari object toko ke telepon itu tidak ada"*.
+
+**Temuan dari `Experiment/3.js` milik learner** — dia mencoba `for...in` sendiri:
+
+```javascript
+for (let domisili in y) {
+    console.log(y.domisili.asal);
+}
+```
+
+Dua kesalahan: (1) loop mengeluarkan **label**, bukan object `domisili`; (2) jalur
+`y.domisili.asal` ditulis **mati**, jadi hasilnya `"jakarta"` empat kali. Ini dipakai
+sebagai soal pembuka besok — lebih baik daripada soal karangan tutor, karena bugnya
+nyata dan milik learner sendiri.
+
+**Pola yang makin kuat:** learner menebak padahal punya terminal. Tiga kali dalam dua
+hari. Cara memutusnya: kalau jawaban mengandung "kemungkinan", "kayaknya", "atau" —
+minta jalankan dulu, jangan dikoreksi.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
