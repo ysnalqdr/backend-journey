@@ -273,13 +273,38 @@ if (overdue.length) {
 }
 
 // ---------- 11. Setiap .js latihan punya .md pendamping ----------
+// CATATAN 2026-12-01: dulu pemeriksaan ini hanya menanyakan "ada .md apa pun di folder
+// ini?". Akibatnya satu README.md membuat SEMUA .js di folder itu dianggap punya
+// pendamping. Diuji: `Working Skills/Debug/tanpa_md.js` tidak tertangkap.
+//
+// Konvensi nama yang sebenarnya: nomor yang dicocokkan, bukan nama.
+//   debug_01.js              <-> 01_Stok Berkurang Dua Kali.md
+//   pattern_drill_03.js      <-> 03_Hasil.md
+//   reading_01.js            <-> 01_Total Pembayaran.md
+// Jadi: ambil nomor dari nama .js, cari .md yang diawali nomor itu.
 const wsDir = path.join(ROOT, "Working Skills");
 if (fs.existsSync(wsDir)) {
     const orphans = [];
     for (const js of walk(wsDir, ".js")) {
         const dir = path.dirname(js);
-        const hasMd = fs.readdirSync(dir).some((f) => f.endsWith(".md"));
-        if (!hasMd) orphans.push(rel(js));
+        const base = path.basename(js, ".js");
+        const isi = fs.readdirSync(dir);
+        const md = isi.filter((f) => f.toLowerCase().endsWith(".md"));
+
+        // nomor di nama file: debug_01 -> 01, pattern_drill_03 -> 03
+        const nomor = (base.match(/(\d+)/) || [])[1];
+        const adaPasanganNomor = nomor
+            ? md.some((f) => f.startsWith(nomor + "_") || f.startsWith(nomor + " "))
+            : false;
+        // nama sama persis juga diterima
+        const adaPasanganNama = md.some((f) => f.toLowerCase() === (base + ".md").toLowerCase());
+        // README.md hanya mewakili kalau file ini satu-satunya .js di folder
+        const hanyaSatu = isi.filter((f) => f.endsWith(".js")).length === 1;
+        const adaReadme = md.some((f) => f.toLowerCase() === "readme.md");
+
+        if (!adaPasanganNomor && !adaPasanganNama && !(hanyaSatu && adaReadme)) {
+            orphans.push(rel(js) + " (butuh " + (nomor ? nomor + "_*.md" : base + ".md") + ")");
+        }
     }
     if (orphans.length) {
         orphans.forEach((o) => err(`file .js tanpa .md pendamping: ${o}`));
@@ -442,7 +467,8 @@ if (dirty) {
     const targets = [...walk(ROOT, ".js")].filter((f) => {
         const r = rel(f);
         if (r.startsWith("Documents/")) return false;
-        if (r.startsWith("check_system") || r.startsWith("format_tables") || r.startsWith("verify_tables") || r.startsWith("convert_wide")) return false;
+        if (r.startsWith("check_system") || r.startsWith("format_tables") ||
+            r.startsWith("verify_tables") || r.startsWith("working_skills")) return false;
         return true;
     });
 
@@ -767,12 +793,31 @@ if (dirty) {
 
 // ---------- 28. Nomor aturan README berurutan ----------
 {
-    const nos = [...readme.matchAll(/^(\d+)\. \*\*/gm)].map((m) => parseInt(m[1], 10));
-    let loncat = null;
+    // CATATAN 2026-12-01: dulu regex-nya /^(\d+)\. \*\*/gm — hanya menangkap aturan
+    // yang tebalnya pakai **. Aturan #17 tidak pakai **, jadi dilewati dan memicu
+    // peringatan palsu "lompat #16 lalu #18". Sekarang ** tidak lagi diwajibkan.
+    const nos = [...readme.matchAll(/^(\d+)\. /gm)].map((m) => parseInt(m[1], 10));
+    let masalah = null;
+
+    // CATATAN 2026-12-01: dulu hanya memeriksa nomor yang TURUN (nos[i] < nos[i-1]).
+    // Akibatnya nomor GANDA (29, 29) dan nomor LOMPAT (29, 31) lolos tanpa peringatan.
+    // Sekarang diperiksa tiga hal: turun, ganda, dan lompat.
     for (let i = 1; i < nos.length; i++) {
-        if (nos[i] < nos[i - 1]) { loncat = `#${nos[i - 1]} lalu #${nos[i]}`; break; }
+        if (nos[i] === nos[i - 1]) {
+            masalah = `nomor ganda: #${nos[i]} muncul dua kali`;
+            break;
+        }
+        if (nos[i] < nos[i - 1]) {
+            masalah = `nomor turun: #${nos[i - 1]} lalu #${nos[i]}`;
+            break;
+        }
+        if (nos[i] !== nos[i - 1] + 1) {
+            masalah = `nomor lompat: #${nos[i - 1]} lalu #${nos[i]}`;
+            break;
+        }
     }
-    if (loncat) warn(`nomor aturan README tidak berurutan: ${loncat}`);
+
+    if (masalah) warn(`nomor aturan README tidak berurutan: ${masalah}`);
     else ok(`nomor aturan README berurutan (${nos.length} aturan bernomor)`);
 }
 
