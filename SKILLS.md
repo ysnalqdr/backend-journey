@@ -93,6 +93,9 @@ Target sebelum melamar: **tidak ada konsep inti di bawah status 3**.
 - **Array dasar** — `17_Array.js`, gerbang enam level lulus 2026-11-29. Indeks, `length`,
   ubah isi, `push`, loop. **Status 2** — `map`/`filter`/`reduce` belum disentuh, dan
   `length` vs isi elemen masih tertukar 2 kali. Naik ke 3 setelah re-check.
+- **Object** — `18_Object.js`, gerbang enam level lulus 2026-12-01. Label, titik,
+  kurung siku, ubah isi, object bersarang, `for...in`. **Status 2** — `for...of` baru
+  dikenalkan, `Object.keys` dan destructuring belum. Naik ke 3 setelah re-check 5 Des.
 - **`&&` `||` `!` & short-circuit** — Gate Log #40-#48 (`&&` `||`), #49-#59 (`!`). Semua 4 level PASS
 - **`??` vs `||`** — Gate Log #60-#65: EASY, MEDIUM, HARD, WRITE semua PASS. Resolver `limit`/`diskon` diuji 4 nilai
 

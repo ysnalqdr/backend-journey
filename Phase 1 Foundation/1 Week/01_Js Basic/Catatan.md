@@ -55,6 +55,7 @@ By the end of this week I can write a temperature converter (Celsius to Fahrenhe
 - **Day 4 SELESAI**: for, while, do...while, nested semuanya tuntas.
 - **Day 5 SELESAI**: fungsi enam level (#94), 2026-11-25.
 - **Day 6 SELESAI**: array enam level (#96), 2026-11-29.
+- **Day 7 SELESAI**: object enam level (#99), 2026-12-01.
 - `for` **tuntas**: EASY, MEDIUM, HARD, WRITE semua lulus (#72–#80).
 - `while` **tuntas**: A-D (#81), EASY (#82), MEDIUM (#83), HARD (#84), WRITE (#85).
 - `do...while` **tuntas**: A-D (#89), EASY/MEDIUM/HARD/WRITE (#89).
@@ -570,6 +571,23 @@ Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, 
   Yang meleset hanya eksekusi: menambah dua baris palsu di `i=3`
 - Asumsi developer dijawab tepat: jumlah kolom mengikuti nomor baris, bukan lebar tetap
 - Teknik yang bekerja: tulis jumlah baris dulu (1+2+3=6), lalu hitung tepat sebanyak itu
+
+**#99** · Object TUNTAS enam level · 2026-12-01 · keyakinan: yakin
+- EASY 8/8 bersih, MEDIUM 8/8 bersih
+- HARD 7/8: `H2c` dijawab `84,3` (pembulatan sendiri, JS mencetak `84.33333333333333`)
+- WRITE: `infoBuku` 3/3 kasus. Learner butuh 5 percobaan
+  - Percobaan 1-2 mengembalikan object, bukan teks
+  - Percobaan 3 format `Js1920` tanpa spasi/kurung
+  - Percobaan 4 format benar tapi kasus `tahun` kosong belum ditangani
+  - Percobaan 5 lengkap
+  - Learner menegur: "cuma karena beda teks, semua orang punya selera"
+    -> dijelaskan bahwa tugas berspesifikasi = kontrak, bukan selera
+- VERIFY 6/6. `V2` awalnya dijawab "error", setelah dijalankan `NaN`
+- EXPLAIN 3/3. Rapuh: `diskon` dipakai sebagai rupiah, padahal bisa persen
+  - Learner awalnya menghitung `16000000 - 10 = 14400000` (yang seharusnya)
+  - Setelah diminta literal: `15999990` (yang terjadi)
+- **Pelajaran baru:** `[object Object]` saat object digabung dengan teks
+- **Pelajaran baru:** `for...of` memberi isi, `for...in` memberi posisi
 
 **#98** · Object konsep 3-4 lulus · 2026-11-30 · keyakinan: yakin
 - Konsep 3 (mengambil isi): `1-5` benar 5/5, `6a-6c` benar, `7a-7c` benar
