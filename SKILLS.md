@@ -43,28 +43,29 @@ Target sebelum melamar: **tidak ada konsep inti di bawah status 3**.
 
 ### Bahasa dasar
 
-| Konsep                                     | Status | Minggu |     |     |
-|--------------------------------------------|--------|--------|-----|-----|
-| `let` / `const` / `var`, scope             | 3      | 1      |     |     |
-| Tipe data & `typeof`                       | 3      | 1      |     |     |
-| Template literal                           | 3      | 1      |     |     |
-| Konversi tipe (`Number`, `parseInt`)       | 3      | 2      |     |     |
-| `==` vs `===`                              | 3      | 2      |     |     |
-| `NaN` & `Number.isNaN`                     | 3      | 2      |     |     |
-| Truthy / falsy                             | 3      | 2      |     |     |
-| Operator aritmatika & jebakan `+`          | 3      | 2      |     |     |
-| `if` / `else if` / `else`, urutan kondisi  | 3      | 3      |     |     |
-| Ternary                                    | 3      | 3      |     |     |
-| `switch` & `break`                         | 3      | 3      |     |     |
-| `&&`, `\|\|`, `!` & short-circuit          | 3      | 3      |     |     |
-| `??` vs `\|\|`                             | 3      | 3      |     |     |
-| `for`, `while`, `do...while`               | 2      | 4      |     |     |
-| `break`, `continue`, nested loop           | 2      | 4      |     |     |
-| Fungsi, parameter, return                  | 3      | 2      |     |     |
-| Scope & closure                            | 3      | 2      |     |     |
-| Array & method (`map`, `filter`, `reduce`) | 2      | 3      |     |     |
-| Object, destructuring, spread              | -      | 4      |     |     |
-| Reference vs value (mutability)            | -      | 4      |     |     |
+| Konsep                                    | Status | Minggu |     |     |
+|-------------------------------------------|--------|--------|-----|-----|
+| `let` / `const` / `var`, scope            | 3      | 1      |     |     |
+| Tipe data & `typeof`                      | 3      | 1      |     |     |
+| Template literal                          | 3      | 1      |     |     |
+| Konversi tipe (`Number`, `parseInt`)      | 3      | 2      |     |     |
+| `==` vs `===`                             | 3      | 2      |     |     |
+| `NaN` & `Number.isNaN`                    | 3      | 2      |     |     |
+| Truthy / falsy                            | 3      | 2      |     |     |
+| Operator aritmatika & jebakan `+`         | 3      | 2      |     |     |
+| `if` / `else if` / `else`, urutan kondisi | 3      | 3      |     |     |
+| Ternary                                   | 3      | 3      |     |     |
+| `switch` & `break`                        | 3      | 3      |     |     |
+| `&&`, `\|\|`, `!` & short-circuit         | 3      | 3      |     |     |
+| `??` vs `\|\|`                            | 3      | 3      |     |     |
+| `for`, `while`, `do...while`              | 2      | 4      |     |     |
+| `break`, `continue`, nested loop          | 2      | 4      |     |     |
+| Fungsi, parameter, return                 | 3      | 2      |     |     |
+| Scope & closure                           | 3      | 2      |     |     |
+| Array dasar (indeks, `length`, `push`)    | 2      | 1      |     |     |
+| Array method (`map`, `filter`, `reduce`)  | 0      | 3      |     |     |
+| Object, destructuring, spread             | -      | 4      |     |     |
+| Reference vs value (mutability)           | -      | 4      |     |     |
 
 **Bukti:**
 
