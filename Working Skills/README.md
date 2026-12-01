@@ -100,11 +100,11 @@ Aturan lengkap: README #49.
 
 Dibaca sekali, lalu dipakai setiap kali mengerjakan blok:
 
-| File                         | Isi                                                    |
-|------------------------------|--------------------------------------------------------|
-| `Cara Membaca Kode.md`       | empat langkah membaca, close reading, apa yang dicatat |
-| `Latihan Memecah Masalah.md` | 3 soal merancang tanpa kode, dengan kunci              |
-| `../BUG_TAXONOMY.md`         | enam jenis bug yang tidak melempar error               |
+| File                                | Isi                                                    |
+|-------------------------------------|--------------------------------------------------------|
+| `Cara Membaca Kode.md`              | empat langkah membaca, close reading, apa yang dicatat |
+| `Latihan Memecah Masalah.md`        | 3 soal merancang tanpa kode, dengan kunci              |
+| `../Docs/Reference/BUG_TAXONOMY.md` | enam jenis bug yang tidak melempar error               |
 
 ## Isi `status.json`
 

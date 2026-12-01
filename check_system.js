@@ -844,13 +844,19 @@ if (dirty) {
 {
     const skills = read("SKILLS.md");
 
-    // cari baris array di tabel konsep, ambil nomor minggunya
-    const barisArray = skills.split("\n").find((l) => /Array & method/.test(l));
+    // cari baris array dasar di tabel konsep, ambil nomor minggunya.
+    // CATATAN 2026-12-01: dulu regex-nya /Array & method/, dan kolom yang dibaca
+    // adalah kolom Status (indeks 1), bukan Minggu (indeks 2). Dua bug:
+    //   1. baris "Array & method" itu map/filter/reduce (minggu 3), bukan array dasar
+    //   2. angka pertama yang ditemukan adalah Status, bukan Minggu
+    // Perbaikan: cari "Array dasar", dan ambil kolom Minggu secara eksplisit.
+    const barisArray = skills.split("\n").find((l) => /Array dasar/.test(l));
     let mingguArray = 99;
     if (barisArray) {
         const kolom = barisArray.split("|").map((c) => c.trim());
-        const angka = kolom.map((c) => parseInt(c, 10)).filter((n) => !isNaN(n));
-        if (angka.length) mingguArray = angka[0];
+        // kolom: [0]="" [1]=Konsep [2]=Status [3]=Minggu
+        const m = (kolom[3] || "").match(/^\d+$/);
+        if (m) mingguArray = parseInt(m[0], 10);
     }
 
     // kalau array sudah lewat (minggu sekarang >= minggu array), tidak perlu dicek
