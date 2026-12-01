@@ -215,7 +215,7 @@ console.log("");
 
     // i > 0, bukan i >= 0.
     // Dengan i >= 0, 0 ikut masuk -> [5,4,3,2,1,0], dan untuk n = 0 jadi [0].
-    // Ini off-by-one, bug jenis ke-1 di BUG_TAXONOMY.md.
+    // Ini off-by-one, bug jenis ke-1 di Docs/Reference/BUG_TAXONOMY.md.
     while (i > 0) {
         hasil.push(i);
         i--;
@@ -300,7 +300,7 @@ console.log("");
 
     // Alasan: syaratnya i >= 0, jadi 0 masih lolos.
     // Yang benar i >= 1, atau i > 0.
-    // Bug jenis ke-1 di BUG_TAXONOMY.md: off-by-one.
+    // Bug jenis ke-1 di Docs/Reference/BUG_TAXONOMY.md: off-by-one.
 }
 
 console.log("");

@@ -87,7 +87,7 @@ yang isinya cuma sistem.
 
 **Aturan selama jadwal ini berjalan:**
 
-1. Jangan menambah blok ke-9. Ide baru ditulis di `IMPROVEMENTS.md`, tidak dikerjakan.
+1. Jangan menambah blok ke-9. Ide baru ditulis di `Docs/System/IMPROVEMENTS.md`, tidak dikerjakan.
 2. Jangan mengganti blok yang terasa membosankan dengan sistem baru. Itu pola yang sudah
    tiga kali terjadi.
 3. Kalau satu sesi terlewat, lanjut ke sesi berikutnya. Jangan menumpuk dua blok.
@@ -314,7 +314,7 @@ atau #57 dihapus.
 2. Penjaga #31 tidak memeriksa folder `Reading/` karena filternya hanya
    `/soal|recheck|drill/`, dan tidak mendeteksi pola `= [`. Sudah diperbaiki
 
-**Dua pola kesalahan learner yang dicatat di `KESALAHAN.md`:**
+**Dua pola kesalahan learner yang dicatat di `Docs/Learner/KESALAHAN.md`:**
 - CONCEPT ke-1: `const` dikira bisa berubah
 - LOGIC ke-2: baris di dalam `{ }` dikira jalan tiap putaran
 
@@ -554,17 +554,17 @@ Kucek: dari 7 koreksi 25 Nov, **6 diberikan langsung oleh assistant**. Learner h
 menemukan satu sendiri (WRITE `12` ditulis mati), dan itu pun setelah dua kali
 ditunjukkan.
 
-Dan yang lebih parah: `KESALAHAN.md` mencatat **60 kesalahan learner** dan
+Dan yang lebih parah: `Docs/Learner/KESALAHAN.md` mencatat **60 kesalahan learner** dan
 **0 kesalahan assistant**. Tidak ada file yang mengevaluasi tutor.
 
 **Yang diperbaiki:**
 
-| #   | Perbaikan                                  |
-|-----|--------------------------------------------|
-| 1   | `KESALAHAN_ASSISTANT.md` dibuat            |
-| 2   | Aturan #52: satu artefak satu commit       |
-| 3   | Aturan #53: kurang dari 3 artefak = sinyal |
-| 4   | Aturan renumber #54-#62                    |
+| #   | Perbaikan                                   |
+|-----|---------------------------------------------|
+| 1   | `Docs/System/KESALAHAN_ASSISTANT.md` dibuat |
+| 2   | Aturan #52: satu artefak satu commit        |
+| 3   | Aturan #53: kurang dari 3 artefak = sinyal  |
+| 4   | Aturan renumber #54-#62                     |
 
 **Cara mengoreksi yang baru:**
 
@@ -867,6 +867,59 @@ nyata dan milik learner sendiri.
 **Pola yang makin kuat:** learner menebak padahal punya terminal. Tiga kali dalam dua
 hari. Cara memutusnya: kalau jawaban mengandung "kemungkinan", "kayaknya", "atau" —
 minta jalankan dulu, jangan dikoreksi.
+
+---
+
+## 2026-12-01 malam — Day 7 tuntas, perapian folder
+
+| Item                      | Hasil                          |
+|---------------------------|--------------------------------|
+| Gerbang object enam level | **TUNTAS** — 23/23 pemeriksaan |
+| Day 7 object              | **SELESAI**                    |
+| `01_Js Basic`             | **SELESAI** Day 1-7            |
+| Re-check object           | 14/14 bersih                   |
+| Commit                    | 4                              |
+
+---
+
+## Perapian folder 2026-12-01
+
+Learner meminta file di luar folder dirapikan. Yang dikerjakan:
+
+**Dihapus:** `convert_wide.js` (142 baris) — tidak dipakai di hook, README, maupun
+`check_system.js`. Fungsinya sudah tercakup `format_tables.js`.
+
+**Dipindah ke `Docs/` dengan subfolder per fungsi:**
+
+| Subfolder         | Isi                                                                 |
+|-------------------|---------------------------------------------------------------------|
+| `Docs/Reference/` | `BUG_TAXONOMY.md`, `SYMBOLS.md`, `HARD_SKILL.md`                    |
+| `Docs/Learner/`   | `KESALAHAN.md`                                                      |
+| `Docs/System/`    | `KESALAHAN_ASSISTANT.md`, `QUESTION_STANDARD.md`, `IMPROVEMENTS.md` |
+
+**35 rujukan diperbaiki** di 15 file.
+
+**Empat skrip tetap di root** karena memakai `__dirname` sebagai akar repo:
+`check_system.js`, `format_tables.js`, `verify_tables.js`, `working_skills.js`.
+Kalau dipindah, hook dan health check mati.
+
+---
+
+## Dua bug di `check_system.js` ditemukan saat perapian
+
+**Bug 1 — kolom salah.** Pemeriksaan #31 membaca kolom **Status** (indeks 1), bukan
+kolom **Minggu**. Akibatnya array dikira minggu 2, padahal minggu 1.
+
+**Bug 2 — baris salah.** Regex-nya `/Array & method/` — itu baris `map`/`filter`/`reduce`
+(minggu 3), bukan array dasar.
+
+Keduanya membuat peringatan palsu "soal pakai array padahal array minggu 2".
+Diperbaiki: cari `Array dasar`, ambil kolom Minggu secara eksplisit, dan pisahkan baris
+array dasar (minggu 1) dari array method (minggu 3) di `SKILLS.md`.
+
+**Bug 3 — re-check tanpa file `.js`.** `check_system.js` menuntut setiap
+`YYYY-MM-DD.md` di `Recheck/` punya pasangan `YYYY-MM-DD_recheck.js`. File 1 Des belum
+ada, jadi dibuat.
 
 ---
 

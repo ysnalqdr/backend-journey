@@ -63,7 +63,7 @@ Satu sinyal belum cukup untuk disebut pola. Yang berulang 3 minggu, itu pola.
 - Hari Recovery: ___ / 7
 - Hari kosong: ___ / 7
 
-Kalau hari kosong lebih dari 2, tulis penyebabnya di `KESALAHAN.md`.
+Kalau hari kosong lebih dari 2, tulis penyebabnya di `Docs/Learner/KESALAHAN.md`.
 
 ### 8. Prioritas minggu depan
 

@@ -25,14 +25,14 @@ A learning log for my path to becoming a backend engineer.
     `// WRONG - why: "90" is a string, so "90" < "100" is false`. Deleted code is lost evidence.
 11. End every session mid-problem, not at a clean stopping point. Stop while the next
     step is written down and unfinished, so tomorrow starts with a task instead of a decision.
-12. Two tracking files live at the repo root. `KESALAHAN.md` = thinking mistakes, filled
+12. Two tracking files live at the repo root. `Docs/Learner/KESALAHAN.md` = thinking mistakes, filled
     immediately and reviewed monthly (anything appearing 3 times needs a different approach).
     `SKILLS.md` = concept status 0-4, updated every week. No core concept below 3 before applying.
-13. `SYMBOLS.md` at the repo root = how to read every JS symbol out loud, in English and
+13. `Docs/Reference/SYMBOLS.md` at the repo root = how to read every JS symbol out loud, in English and
     Indonesian. Open it whenever a symbol is unfamiliar. Do not guess.
 14. Every session declares a mode. `Normal` = full material. `Recovery` = minimum 15 minutes,
     one small exercise, still commit. Maximum 2 consecutive Recovery days; the third must be
-    Normal or it is logged in `KESALAHAN.md` as avoidance.
+    Normal or it is logged in `Docs/Learner/KESALAHAN.md` as avoidance.
 15. `SKILLS.md` status 3+ requires evidence in the Evidence column. No evidence means the
     status stays at 2.
 
@@ -113,7 +113,7 @@ A learning log for my path to becoming a backend engineer.
     templates — is capped at 20 minutes per day. It may not replace a learning block: the
     day's material comes first, the system edit comes after. A system that grows faster than
     the skill it tracks has become the work.
-23b. **Improvement triage.** Every item in `IMPROVEMENTS.md` gets one of three verdicts at the
+23b. **Improvement triage.** Every item in `Docs/System/IMPROVEMENTS.md` gets one of three verdicts at the
     weekly review: ADOPT (real failure observed), DEFER (plausible, no evidence yet),
     REJECT (solves a problem that does not exist). No item may stay undecided for more than
     two weeks — undecided items become permanent clutter.
@@ -182,7 +182,7 @@ A learning log for my path to becoming a backend engineer.
      marked VOID in the Gate Log.
 
      Full standard, the five-rung ladder, and the research behind it:
-     `QUESTION_STANDARD.md`. Applies to chat questions and to `Working Skills/`.
+     `Docs/System/QUESTION_STANDARD.md`. Applies to chat questions and to `Working Skills/`.
 28. **Never use a symbol without naming it first.** When introducing or using any operator or
     punctuation the learner has not been taught, write its full name in the same message:
     `?? (nullish coalescing operator)`, `&& (logical AND)`, `! (logical NOT)`, `\|\| (logical OR)`.
@@ -191,7 +191,7 @@ A learning log for my path to becoming a backend engineer.
     remember. "Pakai `??`" teaches nothing; "pakai `??`, namanya nullish coalescing operator,
     dibaca 'cadangan kalau null'" teaches three things at once.
 
-    If the symbol is unfamiliar, open `SYMBOLS.md` and quote the row before using it.
+    If the symbol is unfamiliar, open `Docs/Reference/SYMBOLS.md` and quote the row before using it.
 
 ---
 
@@ -370,7 +370,7 @@ reading-to-writing ratio is above 10:1. These six rules train that side.
     check is missing or the line is dead.
 
     Why: Reading 01 computes `valid`, gets `false` for a zero quantity, and then ignores it.
-    The program prints `total: 0` and gives no warning. It is bug type 7 in `BUG_TAXONOMY.md`,
+    The program prints `total: 0` and gives no warning. It is bug type 7 in `Docs/Reference/BUG_TAXONOMY.md`,
     and it is invisible to anyone who only runs the code.
 
 
@@ -401,7 +401,7 @@ reading-to-writing ratio is above 10:1. These six rules train that side.
     not detection.
 
 48. **A wrong answer must name its bug type.** Every miss is filed against one of the seven
-    types in `BUG_TAXONOMY.md`. "I was careless" is not a type. "Off-by-one" is.
+    types in `Docs/Reference/BUG_TAXONOMY.md`. "I was careless" is not a type. "Off-by-one" is.
 
     Why: people cannot find a category of bug they have no name for. Naming turns a vague
     feeling of wrongness into a checklist item that can be run deliberately next time.
@@ -470,7 +470,7 @@ reading-to-writing ratio is above 10:1. These six rules train that side.
     weights" pattern this repo has already fallen into twice.
 
 57. **Issues for code or system defects. Not for understanding defects.** A wrong answer
-    belongs in `KESALAHAN.md`; a broken hook belongs in an issue.
+    belongs in `Docs/Learner/KESALAHAN.md`; a broken hook belongs in an issue.
 
     Why: the two are handled differently. A defect is fixed and closed. A misunderstanding
     needs re-teaching and repeated testing.
@@ -531,8 +531,8 @@ Course/
     Progress.md
 check_system.js
 working_skills.js
-BUG_TAXONOMY.md
-HARD_SKILL.md
+Docs/Reference/BUG_TAXONOMY.md
+Docs/Reference/HARD_SKILL.md
 ```
 
 Naming pattern:

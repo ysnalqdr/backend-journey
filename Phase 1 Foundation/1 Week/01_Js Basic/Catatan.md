@@ -840,7 +840,7 @@ Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, 
   menyebut keduanya, jadi jawabannya melebihi kunci
 - Pertanyaan 3: benar setelah dituntun lima langkah kecil
 - Meleset: `!Number.isNaN(0)` dijawab `false` (ke-2); alasan pertanyaan 4 masih perasaan
-- Bug ditemukan: `valid` dihitung lalu tidak dipakai. Jenis ke-7 di `BUG_TAXONOMY.md`
+- Bug ditemukan: `valid` dihitung lalu tidak dipakai. Jenis ke-7 di `Docs/Reference/BUG_TAXONOMY.md`
 - Keyakinan: yakin di pertanyaan 2 (output), ragu di pertanyaan 3 dan 5
 - Waktu: 45 menit, jauh lebih lama dari 30 menit yang direncanakan
 
