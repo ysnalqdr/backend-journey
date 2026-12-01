@@ -42,11 +42,11 @@ Jawaban salah yang dihapus = kehilangan bukti bahwa kamu pernah melewatinya.
 
 ## Hubungan dengan file lain
 
-| File                    | Isi                           |
-|-------------------------|-------------------------------|
-| `REVIEW_QUEUE.md`       | jadwal: kapan harus re-check  |
-| `Recheck/`              | isi: soal, jawaban, koreksi   |
-| `KESALAHAN.md`          | pola: kesalahan yang berulang |
-| `Catatan.md` → Gate Log | gerbang harian (materi baru)  |
+| File                        | Isi                           |
+|-----------------------------|-------------------------------|
+| `REVIEW_QUEUE.md`           | jadwal: kapan harus re-check  |
+| `Recheck/`                  | isi: soal, jawaban, koreksi   |
+| `Docs/Learner/KESALAHAN.md` | pola: kesalahan yang berulang |
+| `Catatan.md` → Gate Log     | gerbang harian (materi baru)  |
 
 `REVIEW_QUEUE` bilang **kapan**. Folder ini bilang **apa**.
