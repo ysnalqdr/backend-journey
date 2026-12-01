@@ -3,7 +3,7 @@
 Tujuh jenis bug yang sudah muncul di latihan sendiri. Setiap kali membaca kode orang, periksa
 ketujuhnya. Orang tidak bisa menemukan jenis bug yang tidak punya nama untuknya.
 
-Sumber: Gate Log dan `KESALAHAN.md`, 2026-11-12 sampai 2026-11-14.
+Sumber: Gate Log dan `Docs/Learner/KESALAHAN.md`, 2026-11-12 sampai 2026-11-14.
 
 ---
 
@@ -184,9 +184,9 @@ Ketujuhnya **tidak melempar error**. Itu sebabnya orang lain tidak melihatnya.
 
 ## Hubungan dengan file lain
 
-| File                    | Isi                                                      |
-|-------------------------|----------------------------------------------------------|
-| `KESALAHAN.md`          | kesalahan **berpikir** (CONCEPT, READING, SYNTAX, LOGIC) |
-| `BUG_TAXONOMY.md`       | kesalahan **kode** (tujuh jenis di atas)                 |
-| `Working Skills/Debug/` | latihan menerapkan ketujuhnya                            |
-| `Catatan.md` Bug log    | bug nyata yang ditemukan sendiri                         |
+| File                        | Isi                                                      |
+|-----------------------------|----------------------------------------------------------|
+| `Docs/Learner/KESALAHAN.md` | kesalahan **berpikir** (CONCEPT, READING, SYNTAX, LOGIC) |
+| `BUG_TAXONOMY.md`           | kesalahan **kode** (tujuh jenis di atas)                 |
+| `Working Skills/Debug/`     | latihan menerapkan ketujuhnya                            |
+| `Catatan.md` Bug log        | bug nyata yang ditemukan sendiri                         |
