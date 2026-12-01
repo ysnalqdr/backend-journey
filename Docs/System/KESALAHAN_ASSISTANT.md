@@ -5,12 +5,12 @@ Kesalahan **tutor**, bukan learner. Dibuat 2026-11-25 setelah learner menegur:
 > *"7 kesalahan itu kamu yang koreksi lalu membenarkan, bukan dariku sendiri.
 > Itu merusak pemahamanku."*
 
-Sebelum file ini ada, `KESALAHAN.md` mencatat **60 kesalahan learner** dan
+Sebelum file ini ada, `Docs/Learner/KESALAHAN.md` mencatat **60 kesalahan learner** dan
 **0 kesalahan assistant**. Itu bias: yang salah dicatat rapi, yang mengoreksi
 tidak pernah dievaluasi.
 
 **Aturan:** setiap kali learner menegur, atau setiap kali aku sadar salah,
-tambahkan satu baris di sini. Format sama seperti `KESALAHAN.md`.
+tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 
 ---
 
