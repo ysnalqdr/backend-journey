@@ -923,6 +923,68 @@ ada, jadi dibuat.
 
 ---
 
+## 2026-12-01 malam — uji penuh semua skrip
+
+Learner meminta: *"kamu sudah test semua skripnya kan tetap berjalan dan tidak ada
+kesalahan? aku takut ada error yang tidak terlihat dan logika tidak berjalan."*
+
+Yang diuji:
+
+| Skrip                         | Hasil                                          |
+|-------------------------------|------------------------------------------------|
+| `check_system.js`             | exit 0, 39/41                                  |
+| `format_tables.js --all`      | exit 0, tidak mengubah file                    |
+| `verify_tables.js`            | exit 0, 419 tabel diperiksa                    |
+| `working_skills.js`           | exit 1 (normal — ada blok tertunda)            |
+| `working_skills.js --selesai` | berfungsi, status berubah, hook langsung lolos |
+| `hooks/pre-commit`            | menolak dengan benar saat `debug-01` belum     |
+| sintaks 40 file `.js`         | **0 gagal**                                    |
+
+---
+
+## Empat bug ditemukan saat pengujian
+
+Bukan bug baru — bug yang **sudah lama ada** tapi tidak pernah ketahuan karena
+pemeriksaannya sendiri yang lemah.
+
+**Bug 1 — nomor aturan README tidak benar-benar diperiksa.**
+Dulu hanya mendeteksi nomor yang **turun**. Nomor **ganda** (29, 29) dan nomor **lompat**
+(29, 31) lolos tanpa peringatan. Diuji: mengubah `30.` jadi `29.` tidak memicu apa pun.
+
+**Bug 2 — regex nomor aturan melewatkan aturan tanpa `**`.**
+Regex lama `/^(\d+)\. \*\*/gm` hanya menangkap aturan yang tebalnya pakai `**`.
+Aturan #17 tidak pakai `**`, jadi dilewati. Setelah diperbaiki, yang terdeteksi naik dari
+**47 menjadi 63 aturan**.
+
+**Bug 3 — pasangan `.js` dan `.md` tidak diperiksa per file.**
+Dulu hanya menanyakan *"ada `.md` apa pun di folder ini?"*. Satu `README.md` membuat semua
+`.js` di folder itu dianggap punya pendamping. Diuji dengan `tanpa_md.js` — **tidak
+tertangkap**. Setelah diperbaiki, langsung menemukan **dua utang nyata**:
+`pattern_drill_04.js` dan `pattern_drill_05.js` tidak punya file hasil. Keduanya dibuat.
+
+**Bug 4 — rujukan ke `convert_wide.js` tertinggal.**
+File sudah dihapus saat perapian, tapi namanya masih ada di daftar pengecualian
+`check_system.js`.
+
+---
+
+## Uji apakah pemeriksaan benar-benar menangkap
+
+Setiap pemeriksaan diuji dengan **merusak file sengaja**, lalu memastikan peringatannya
+muncul, lalu memulihkan:
+
+| Yang dirusak                | Tertangkap?                             |
+|-----------------------------|-----------------------------------------|
+| nomor aturan ganda          | ✅ "nomor ganda: #29 muncul dua kali"    |
+| nomor aturan lompat         | ✅ "nomor lompat: #29 lalu #31"          |
+| nomor aturan turun          | ✅ "nomor turun: #29 lalu #15"           |
+| utang jatuh tempo           | ✅ "utang jatuh tempo: docs-01"          |
+| file review hilang          | ✅ "18_Object.js: file review tidak ada" |
+| tabel kolom tidak konsisten | ✅ "kolom 2 vs 3"                        |
+| `.js` tanpa `.md`           | ✅ "butuh tanpa_md.md"                   |
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
