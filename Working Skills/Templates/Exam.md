@@ -10,7 +10,7 @@ Di akhir hari, **setelah** semua materi dan gerbang selesai. Maksimal 20 menit.
 
 ## Aturan
 
-1. **Tidak boleh buka materi, catatan, atau `SYMBOLS.md`**
+1. **Tidak boleh buka materi, catatan, atau `Docs/Reference/SYMBOLS.md`**
 2. **Tidak boleh pakai AI** — kalau macet, tulis "TIDAK TAHU", itu jawaban yang sah
 3. Semua soal dikerjakan **berurutan**, tidak boleh lompat
 4. Kalau ada yang salah → remediasi → ujian ulang **soal berbeda**, di hari lain

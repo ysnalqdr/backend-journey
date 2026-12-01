@@ -122,7 +122,7 @@ Bukan ringkasan. Yang dicatat:
 **2. Mencoba memahami semuanya sekaligus.** Pilih satu jalur data, ikuti sampai habis.
 
 **3. Menyimpulkan "kode ini benar" tanpa memeriksa.** Kode yang tidak error bukan berarti benar.
-Enam jenis bug di `BUG_TAXONOMY.md` tidak melempar error sama sekali.
+Enam jenis bug di `Docs/Reference/BUG_TAXONOMY.md` tidak melempar error sama sekali.
 
 ---
 
@@ -130,7 +130,7 @@ Enam jenis bug di `BUG_TAXONOMY.md` tidak melempar error sama sekali.
 
 | File                                      | Isi                                 |
 |-------------------------------------------|-------------------------------------|
-| `BUG_TAXONOMY.md`                         | enam jenis bug yang harus diperiksa |
+| `Docs/Reference/BUG_TAXONOMY.md`          | enam jenis bug yang harus diperiksa |
 | `Working Skills/Reading/`                 | latihan membaca                     |
 | `Working Skills/Templates/CodeReading.md` | format jawaban                      |
 | `Trace.md`                                | tempat menulis hasil                |

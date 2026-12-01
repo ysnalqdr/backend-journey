@@ -86,7 +86,7 @@ Nama `valid` hanya muncul di baris itu. Tidak ada `if (!valid)` di mana pun.
 Akibatnya: kalau `jumlahBeli = "0"`, `valid` jadi `false`, tapi proses tetap jalan. Output
 `total : 0`, tanpa peringatan. Program terlihat normal.
 
-Ini jenis bug ke-7 di `BUG_TAXONOMY.md`: **nilai dihitung lalu dibuang**.
+Ini jenis bug ke-7 di `Docs/Reference/BUG_TAXONOMY.md`: **nilai dihitung lalu dibuang**.
 
 ---
 

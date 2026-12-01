@@ -37,7 +37,7 @@ Gerbang hanya memberi 3–6 contoh per sesi. Drill memberi 20 contoh dalam 5 men
 
 ## Tujuh jenis bug
 
-Dari `BUG_TAXONOMY.md`:
+Dari `Docs/Reference/BUG_TAXONOMY.md`:
 
 | Nomor | Jenis                       | Ciri cepat                                                |
 |-------|-----------------------------|-----------------------------------------------------------|
@@ -68,11 +68,11 @@ menyebabkan hasil salah.
 
 ## Penilaian
 
-| Skor        | Arti   | Tindakan                                   |
-|-------------|--------|--------------------------------------------|
-| 20          | lulus  | ulangi besok dengan waktu 3 menit          |
-| 16–19       | hampir | ulangi besok, jangan hari ini              |
-| di bawah 16 | belum  | baca ulang `BUG_TAXONOMY.md`, ulangi besok |
+| Skor        | Arti   | Tindakan                                                  |
+|-------------|--------|-----------------------------------------------------------|
+| 20          | lulus  | ulangi besok dengan waktu 3 menit                         |
+| 16–19       | hampir | ulangi besok, jangan hari ini                             |
+| di bawah 16 | belum  | baca ulang `Docs/Reference/BUG_TAXONOMY.md`, ulangi besok |
 
 Jangan ulangi di hari yang sama. Mengulang langsung hanya melatih ingatan jangka pendek,
 bukan pengenalan pola.
@@ -89,7 +89,7 @@ Bukan skornya. Yang dicatat:
 | jenis yang paling cepat dikenali | "nomor 5 langsung kelihatan"    |
 | waktu yang dipakai               | "5 menit 20 detik"              |
 
-Kalau satu jenis salah 3× berturut-turut, itu masuk `KESALAHAN.md` dan butuh pendekatan
+Kalau satu jenis salah 3× berturut-turut, itu masuk `Docs/Learner/KESALAHAN.md` dan butuh pendekatan
 berbeda — bukan diulang.
 
 ---

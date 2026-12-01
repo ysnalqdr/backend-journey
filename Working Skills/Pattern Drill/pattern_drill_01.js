@@ -234,5 +234,5 @@ if (benar === potongan.length) {
 } else if (benar >= 16) {
     console.log("Hampir. Ulangi besok, jangan hari ini.");
 } else {
-    console.log("Di bawah 16. Baca ulang BUG_TAXONOMY.md, lalu ulangi besok.");
+    console.log("Di bawah 16. Baca ulang Docs/Reference/BUG_TAXONOMY.md, lalu ulangi besok.");
 }
