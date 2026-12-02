@@ -76,10 +76,16 @@ for (const [file, flag] of Object.entries(GUARDS)) {
         continue;
     }
     const src = read(file);
-    if (!src.includes(`const ${flag} = false;`)) {
-        err(`penjaga hilang di ${path.basename(file)}`);
+    // CATATAN 2026-12-02: dulu pemeriksaan ini menuntut `= false;` — padahal learner
+    // DIPERINTAH mengubahnya jadi `true` setelah selesai. Jadi menyelesaikan latihan
+    // justru memicu error "penjaga hilang". Diuji saat debug-01 selesai.
+    // Yang benar: penjaga harus ADA, nilainya boleh false (belum) atau true (selesai).
+    const adaFalse = src.includes(`const ${flag} = false;`);
+    const adaTrue = src.includes(`const ${flag} = true;`);
+    if (!adaFalse && !adaTrue) {
+        err(`penjaga hilang di ${path.basename(file)} (butuh ${flag})`);
     } else {
-        ok(`penjaga aktif: ${path.basename(file)}`);
+        ok(`penjaga aktif: ${path.basename(file)} (${adaTrue ? "selesai" : "belum"})`);
     }
 }
 
