@@ -4,7 +4,7 @@
 // JANGAN dijalankan sebelum menulis bug report di
 // "01_Stok Berkurang Dua Kali.md".
 
-const sudahLapor = false;       // ubah jadi true SETELAH menulis bug report
+const sudahLapor = true;       // ubah jadi true SETELAH menulis bug report
 
 if (!sudahLapor) {
     console.log("STOP.");
@@ -23,7 +23,6 @@ if (!sudahLapor) {
 
         console.log("notifikasi terkirim");
 
-        stok = stok - jumlahBeli;
     }
 
     console.log("stok akhir:", stok);
