@@ -985,6 +985,46 @@ muncul, lalu memulihkan:
 
 ---
 
+## 2026-12-02 — `debug-01` selesai, Working Skills 8 dari 8
+
+| Item                    | Hasil                                      |
+|-------------------------|--------------------------------------------|
+| `debug-01` lima langkah | **lulus**                                  |
+| Working Skills          | **8 dari 8**                               |
+| Hook pre-commit         | **lolos** — tidak perlu `--no-verify` lagi |
+
+**Bug di latihan:** dua baris `stok = stok - jumlahBeli;` (baris 21 dan 26). Baris 26
+kelebihan, bukan salah isi.
+
+**Yang benar sejak awal:** laporan lima bagian, menemukan dua baris pengurangan,
+menghitung `8` vs `9`, perbaikan satu baris.
+
+**Yang perlu dituntun:**
+
+| #   | Kesalahan                     | Penanganan                                      |
+|-----|-------------------------------|-------------------------------------------------|
+| 1   | Bagian Kenyataan tidak diisi  | diminta mengisi, jawabannya jadi bagian terkuat |
+| 2   | Nomor baris `5` dan `8`       | kode yang ditampilkan tidak bernomor            |
+| 3   | Dugaan "mulai dari 1 bukan 0" | ditanya kenapa uang tidak dobel                 |
+| 4   | Baris 26 dikira isinya salah  | ditanya "kalau perlu, tulis apa?" -> pilih B    |
+
+**Pertanyaan learner yang bagus:** *"bagaimana cara engineer menemukan bug yang
+sebenarnya?"* Dijawab lima cara: invariant/assertion, tes otomatis, `git bisect`, baca
+diff, tracing. Ditambah yang paling sering dipakai: `console.log`.
+
+---
+
+## Bug kelima di `check_system.js`
+
+Pemeriksaan #2 menuntut `const <flag> = false;` pada file penjaga. Padahal learner
+**diperintahkan** mengubahnya jadi `true` setelah selesai. Jadi **menyelesaikan latihan
+justru memicu error** "penjaga hilang".
+
+Diuji: mengganti nama variabel penjaga -> tertangkap. Mengubah `false` jadi `true` ->
+tidak lagi error.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
