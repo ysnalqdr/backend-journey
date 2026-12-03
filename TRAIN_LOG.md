@@ -1025,6 +1025,37 @@ tidak lagi error.
 
 ---
 
+## 2026-12-03 — Function Scope konsep 1 lulus, konsep 2 tertahan
+
+| Item                      | Hasil                                      |
+|---------------------------|--------------------------------------------|
+| Konsep 1 (scope)          | **lulus** 4/4                              |
+| Konsep 2 (`var` vs `let`) | **belum** — learner minta dijelaskan ulang |
+| Commit                    | 2                                          |
+
+**Learner tidak masuk 2026-12-02 malam** karena lelah. Tidak dicatat sebagai kegagalan —
+lantai minimum sistem (20 menit, 1 blok, 1 commit) sudah terpenuhi hari itu lewat
+`debug-01`.
+
+**Konsep 1:** soal 3 dijawab `2`, seharusnya `0`. Setelah diminta menelusuri, learner
+menemukan sendiri: *"ohh iyaa yaa hasilnya 0 aku baru liat ternyata di atas ada variabel
+total juga"*. Itu **membaca dua kali** — pola yang harus diulang.
+
+**Konsep 2 tertahan.** Learner menjawab `10` untuk `console.log(b)` padahal `b` pakai
+`let` dan sudah hilang di luar blok. Lalu:
+
+> *"sumpah yaa aku binggung sama var coba jelasin deh sebelum aku lanjut"*
+
+Materi diulang dengan analogi **pagar ruangan** — bukan analogi pintu yang dipakai
+pertama kali (README #17: ajar ulang dengan penjelasan BERBEDA). Setelah itu learner
+menjalankan `Experiment/4.js` sendiri dan melihat buktinya.
+
+**Kesalahan assistant:** materi konsep 2 dikirim terlalu padat — langsung enam sub-bagian
+(perbandingan, tiga percobaan, tiga masalah, ringkasan) dalam satu pesan. Learner
+kehilangan jejak di tengah. Pelajaran: satu konsep kecil, satu contoh, satu tabel.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
