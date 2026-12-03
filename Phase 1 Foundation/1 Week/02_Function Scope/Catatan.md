@@ -36,12 +36,70 @@ berbeda**, dan ruang itu punya nama — **scope**.
 
 ## Topics
 
-- [ ] Konsep 1 — scope itu apa: variabel hanya hidup di dalam kurung kurawal tempat dia dibuat
-- [ ] Konsep 2 — scope fungsi vs scope blok (`var` vs `let`)
+- [x] Konsep 1 — scope itu apa: variabel hanya hidup di dalam kurung kurawal tempat dia dibuat
+- [ ] Konsep 2 — scope fungsi vs scope blok (`var` vs `let`) — **sedang di sini**
 - [ ] Konsep 3 — variabel luar bisa dibaca dari dalam fungsi
 - [ ] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
 - [ ] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
 - [ ] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
+
+---
+
+## Kemajuan 2026-12-03
+
+**Konsep 1 lulus.** Empat soal:
+
+| #   | Yang diuji                                        | Hasil                |
+|-----|---------------------------------------------------|----------------------|
+| 1   | dua variabel nama sama, ruang berbeda             | ✅                    |
+| 2   | tanpa `let` = pakai lemari luar                   | ✅                    |
+| 3   | `let` di loop = lemari baru tiap putaran          | ✅ setelah ditelusuri |
+| 4   | `{ }` blok itu scope; label object bukan variabel | ✅                    |
+
+**Yang menarik di soal 3:** learner menjawab `2`, seharusnya `0`. Setelah diminta
+menelusuri, dia menemukan sendiri:
+
+> *"ohh iyaa yaa hasilnya 0 aku baru liat ternyata di atas ada variabel total juga"*
+
+Itu **membaca dua kali** — sekali untuk alur, sekali untuk mencari yang terlewat. Pola
+yang harus diulang.
+
+**Konsep 2 belum lulus.** Learner menjawab `10` untuk `console.log(b)` padahal `b` pakai
+`let` dan sudah hilang di luar blok. Lalu dia bilang:
+
+> *"sumpah yaa aku binggung sama var coba jelasin deh sebelum aku lanjut"*
+
+Materi diulang dengan analogi **pagar ruangan** (bukan analogi pintu yang dipakai
+pertama kali). Setelah itu learner menjalankan `Experiment/4.js` sendiri dan melihat
+sendiri:
+
+```
+Budi                                       <- data.nama berubah dari dalam blok
+5                                          <- var a bocor keluar
+ReferenceError: b is not defined           <- let b terkurung
+```
+
+Sesi dihentikan di sini. **Konsep 2 dilanjutkan besok**, dimulai dari output itu.
+
+---
+
+## Catatan untuk konsep 2 besok
+
+**Mulai dari `Experiment/4.js` yang sudah dijalankan learner.** Jangan ulang materi dari
+nol — tunjuk outputnya, lalu tanya kenapa.
+
+Soal yang belum dijawab, dan harus dijawab besok:
+
+| #   | Soal                                    | Kunci                           |
+|-----|-----------------------------------------|---------------------------------|
+| 2b  | `for (let i...)` lalu `console.log(i)`  | `ReferenceError`                |
+| 3a  | `var a` di dalam fungsi, dibaca di luar | `ReferenceError`                |
+| 3b  | kenapa beda dengan soal 1               | fungsi = batas untuk `var` juga |
+| 4a  | `var nama` dua kali                     | tidak error                     |
+| 4b  | `let umur` dua kali                     | `SyntaxError`                   |
+| 5a  | `console.log(x)` sebelum `var x = 10`   | `undefined`                     |
+| 5b  | `console.log(y)` sebelum `let y = 20`   | `ReferenceError`                |
+| 5c  | nama perilakunya                        | **hoisting**                    |
 
 ---
 
