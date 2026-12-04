@@ -1056,6 +1056,42 @@ kehilangan jejak di tengah. Pelajaran: satu konsep kecil, satu contoh, satu tabe
 
 ---
 
+## 2026-12-04 — konsep 2 dan 3 lulus
+
+| Item                                         | Hasil           |
+|----------------------------------------------|-----------------|
+| Function Scope konsep 2 (`var` vs `let`)     | **lulus** 5/5   |
+| Function Scope konsep 3 (baca variabel luar) | **lulus** 13/13 |
+| Commit                                       | 2               |
+
+**Cara mengajar yang berhasil hari ini:** satu kalimat, satu contoh, satu tabel.
+
+Konsep 2 dibuka dengan satu kalimat:
+
+> `var` tidak peduli kurung kurawal. `let` peduli.
+
+Konsep 3 dibuka dengan satu contoh dan satu tabel. Hasil: 13 dari 13 benar tanpa koreksi.
+
+Bandingkan dengan 3 Desember: materi enam sub-bagian sekaligus, learner bingung dan
+minta dijelaskan ulang.
+
+**Learner menjalankan sendiri** uji `var`/`let` di dalam fungsi dan menemukan bahwa
+**dua-duanya** terkurung. Itu memperbaiki kesan bahwa `var` selalu bocor.
+
+**Pertanyaan learner:** *"kenapa `var` selalu bisa berjalan? apakah nanti saat bekerja
+menggunakan `var` atau `const` atau `let`?"* Dijawab: `var` permisif karena dibuat 1995
+dalam 10 hari — permisifnya **cacat desain**. Aturan kerja: **`const` dulu, `let` kalau
+perlu, `var` jangan.**
+
+**Yang perlu diingat untuk konsep 6:** soal 4 konsep 3 mengajarkan bahwa fungsi membaca
+variabel luar **saat dijalankan**, bukan saat dibuat. Itu fondasi closure. Kalau learner
+lupa, closure akan terasa seperti sihir.
+
+**`commit hari ini 2, di bawah batas 3` (aturan #53).** Alasannya: sesi ini dipakai untuk
+dua konsep yang masing-masing butuh satu artefak. Commit ketiga menyusul setelah konsep 4.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
