@@ -28,8 +28,32 @@ var nama = "Yasin";
 var nama = "Budi";
 console.log(nama);
 
-console.log(x);
-var x = 10;
 
-console.log(y);
-let y = 20;
+const z = 30;
+function angka(nomor) {
+        return nomor + 10;
+    }
+    
+let total = 0;
+total = angka(total);
+total = angka(total);
+total = angka(total);
+console.log(total);
+
+
+function tambah(total, n) {
+    return total + n;
+}
+let hasil = 0;
+hasil = tambah(hasil, 5);
+hasil = tambah(hasil, 3);
+console.log(hasil);
+
+
+function hitung() {
+    let rahasia = 42;
+    return rahasia;
+}
+
+console.log(hitung());
+console.log(rahasia);
