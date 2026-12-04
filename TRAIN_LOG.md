@@ -1160,6 +1160,67 @@ tidak berubah).
 
 ---
 
+## 2026-12-04 malam — improvisasi sistem: program nyata dan pembekuan aturan
+
+Learner bertanya: *"menurutmu apakah sistem ini perlu update? atau bisa diimprovisasi?"*
+
+Kucek dengan data, bukan opini. Tiga temuan:
+
+| Temuan                                    | Angka                                   |
+|-------------------------------------------|-----------------------------------------|
+| Dokumen 2,5x lebih banyak dari kode       | 17.896 baris `.md` vs 7.284 baris `.js` |
+| README punya 63 aturan dalam 33 hari      | 2 di antaranya lahir dari 1 kejadian    |
+| **Belum ada satu program pun yang jalan** | semua masih file latihan                |
+
+---
+
+## Yang dikerjakan
+
+**1. Folder `Program/` + program pertama: `catat.js`**
+
+Pencatat pengeluaran harian. Menerima input lewat `process.argv`, menyimpan ke
+`data.json`, menangani input salah.
+
+Yang dipakai: variabel, `if`, `for`, fungsi, array, object, `for...in`, scope,
+`Number.isNaN`, `JSON.parse`, `JSON.stringify`, `fs`. **Tidak ada** `map`/`filter`/
+`reduce`/`class` — karena belum diajarkan.
+
+Diuji 7 skenario: bantuan, lihat kosong, tambah 3x, lihat, hapus, lihat lagi, dan 4 input
+salah. Semua berfungsi.
+
+**2. `check_system.js` pemeriksaan #32 — program nyata**
+
+Menghitung file `.js` di `Program/` yang memakai `process.argv` **dan** `require("fs")`.
+Keduanya wajib. Kalau nol, peringatan.
+
+Diuji: memindahkan folder `Program/` → peringatan muncul.
+
+**3. README dibekukan di 63 aturan**
+
+Ditambahkan bagian "Batas aturan" di akhir README. Aturan baru sekarang harus lewat
+`Docs/System/IMPROVEMENTS.md` dulu — **muncul 3× baru naik jadi aturan**.
+
+Alasannya: satu kejadian bisa kebetulan. Dua bisa kebetulan. Tiga itu pola.
+
+**4. Batas itu ditegakkan, bukan cuma tulisan**
+
+Pemeriksaan #12 sebelumnya hanya memastikan jumlah aturan `>= 30`. Jadi menambah aturan
+ke-64 lolos tanpa peringatan — "beku" yang tidak ditegakkan sama saja dengan tulisan.
+
+Sekarang: lebih dari 63 → peringatan. Diuji dengan menambah aturan ke-64.
+
+---
+
+## Kenapa ini penting
+
+33 hari, 7.284 baris kode, tapi **semua latihan**. Latihan mengajarkan sintaks; program
+mengajarkan cara kerja. Tanpa program, learner bisa lulus semua gerbang dan tetap tidak
+tahu bagaimana sebuah aplikasi berdiri.
+
+Pemeriksaan #32 memastikan hal itu tidak terjadi diam-diam.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
