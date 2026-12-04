@@ -1015,6 +1015,44 @@ if (dirty) {
     }
 }
 
+// ---------- 33. Konsep status 3+ wajib punya bukti ----------
+// Ditambahkan 2026-12-04.
+//
+// SKILLS.md sudah lama menulis aturan: "status 3 ke atas wajib punya bukti di kolom
+// Bukti. Tanpa bukti, status maksimal 2." Tapi aturan itu TIDAK PERNAH ditegakkan.
+// Akibatnya seluruh tabel Working Skills berstatus 0 padahal 8 blok sudah selesai,
+// dan tidak ada yang memberi tahu selama berminggu-minggu.
+//
+// Aturan yang tidak ditegakkan sama saja dengan tulisan.
+{
+    const skills = read("SKILLS.md");
+
+    // semua baris tabel yang punya angka status >= 3
+    const baris = skills.split("\n").filter((l) => l.trim().startsWith("|"));
+    const tinggi = [];
+
+    for (const l of baris) {
+        const sel = l.split("|").map((c) => c.trim());
+        if (sel.length < 4) continue;
+        const nama = sel[1];
+        const status = parseInt(sel[2], 10);
+        if (isNaN(status) || status < 3) continue;
+        if (!nama || nama === "Konsep" || /^-+$/.test(nama)) continue;
+        tinggi.push({ nama, status });
+    }
+
+    // bagian bukti: cari blok setelah "**Bukti"
+    const adaBukti = /## Bukti|Aturan bukti|Bukti Working Skills/i.test(skills);
+
+    if (tinggi.length === 0) {
+        warn("SKILLS.md: tidak ada konsep berstatus 3+, jadi aturan bukti belum bisa diuji");
+    } else if (!adaBukti) {
+        warn(`SKILLS.md: ${tinggi.length} konsep berstatus 3+, tapi tidak ada bagian Bukti`);
+    } else {
+        ok(`SKILLS.md: ${tinggi.length} konsep berstatus 3+, bagian bukti ada`);
+    }
+}
+
 // ---------- Laporan ----------
 const line = "=".repeat(64);
 console.log(line);

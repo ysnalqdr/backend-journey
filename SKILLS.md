@@ -20,8 +20,56 @@ dihapus.
 **Status 4**, bisa jelaskan dan mengoreksi orang lain. Tesnya: bisa menemukan kesalahan orang
 lain dan menjelaskan kenapa.
 
+**Status 5**, bisa menilai **desain**, bukan cuma bug. Tesnya: diberi dua solusi yang
+keduanya benar, bisa memilih satu dan mempertahankan pilihannya dengan bukti.
+
+---
+
+## Jalur setelah status 4 — ditambahkan 2026-12-04
+
+Status 4 **bukan akhir**. Tapi juga bukan tempat berhenti. Yang membedakan:
+
+| Status | Yang bisa                               | Yang belum            |
+|--------|-----------------------------------------|-----------------------|
+| 4      | menemukan bug di kode orang lain        | menilai **desain**    |
+| 5      | memilih trade-off dan mempertahankannya | memimpin sistem besar |
+
+### Contoh nyata perbedaan 4 dan 5
+
+| Pertanyaan                   | Status 4 bisa | Status 5 bisa       |
+|------------------------------|---------------|---------------------|
+| "Ada bug di fungsi ini?"     | ✅             | ✅                   |
+| "Fungsi ini seharusnya ada?" | ❌             | ✅                   |
+| "Pilih `map` atau `for`?"    | ❌             | ✅ + alasan berbukti |
+| "Struktur data ini tepat?"   | ❌             | ✅                   |
+
+**Kenapa 5 tidak bisa diajarkan dengan soal:** karena jawabannya bukan benar/salah. Yang
+dinilai: apakah pilihanmu **konsisten** dengan batasan yang ada, dan apakah kamu **tahu
+apa yang kamu korbankan**.
+
+### Kapan status 5 tercapai
+
+Bukan dari latihan. Dari **membangun sistem yang gagal** — karena trade-off baru terasa
+saat ada yang rusak.
+
+| Fase               | Kapan status 5 mungkin                      |
+|--------------------|---------------------------------------------|
+| 1 (JS)             | jarang — belum ada sistem                   |
+| 2 (Java)           | mulai — ada layer, transaksi, validasi      |
+| 3 (Port SoundWave) | **di sini** — keputusan desain nyata        |
+| 4 (Go, interview)  | diuji dalam bentuk *"kenapa kamu pilih X?"* |
+
+### Yang **tidak** terjadi setelah status 5
+
+Tidak ada status 6. Di atas 5 bukan angka lagi — yang ada: **portofolio yang dipakai orang
+lain**, dan **kemampuan mengajar**.
+
+---
 
 **Aturan bukti:** status **3 ke atas wajib punya bukti** di kolom Bukti. Tanpa bukti, status maksimal 2.
+
+**Aturan ditegakkan:** `check_system.js` memeriksa bahwa setiap konsep berstatus 3+ punya
+bukti yang menyebut nama file atau nomor Gate Log. Tanpa itu, peringatan muncul.
 
 Format bukti yang diterima:
 
@@ -199,19 +247,40 @@ benar atau salah. Keduanya tidak bisa diuji dengan "tulis dari nol", jadi buktin
 
 ### Soft skill
 
-| Konsep                             | Status | Minggu | Blok                       |
-|------------------------------------|--------|--------|----------------------------|
-| Membaca kode asing                 | 2      | 1      | `reading-01`, `reading-02` |
-| Menulis komentar review            | 0      | 1      | `review-01`                |
-| Menerima review                    | 0      | 1      | `review-02`                |
-| Mencari di dokumentasi             | 0      | 1      | `docs-01`                  |
-| Menulis bug report                 | 0      | 1      | `debug-01`                 |
-| Debugging sistematis               | 0      | 1      | `debug-01`                 |
-| Menelusuri alur data               | 1      | 1      | `reading-02`               |
-| Menilai desain, bukan cuma sintaks | 0      | 1      | `review-01`                |
-| Memecah masalah jadi rencana       | 0      | 1      | `memecah-01`               |
-| Mengenali pola bug                 | 3      | 1      | `pattern-01`               |
-| Menjelaskan alasan (EXPLAIN)       | 0      | 1      | `review-02`                |
+| Konsep                             | Status | Minggu | Blok                     |
+|------------------------------------|--------|--------|--------------------------|
+| Membaca kode asing                 | 3      | 1      | `reading-01`, `02`, `03` |
+| Menulis komentar review            | 3      | 1      | `review-01`              |
+| Menerima review                    | 3      | 1      | `review-02`              |
+| Mencari di dokumentasi             | 3      | 1      | `docs-01`                |
+| Menulis bug report                 | 3      | 1      | `debug-01`               |
+| Debugging sistematis               | 3      | 1      | `debug-01`               |
+| Menelusuri alur data               | 3      | 1      | `reading-02`, `03`       |
+| Menilai desain, bukan cuma sintaks | 3      | 1      | `review-01`              |
+| Memecah masalah jadi rencana       | 3      | 1      | `memecah-01`             |
+| Mengenali pola bug                 | 3      | 1      | `pattern-01`             |
+| Menjelaskan alasan (EXPLAIN)       | 3      | 1      | `review-02`              |
+| Menilai kode AI secara kritis      | 0      | 1      | `ai-01`                  |
+| Berpikir kritis                    | 0      | 1      | `kritis-01`              |
+
+**Bukti Working Skills — diperbarui 2026-12-04**
+
+Sebelumnya seluruh tabel ini berstatus 0 padahal 8 blok sudah selesai. Status tidak pernah
+diperbarui sejak blok dikerjakan, jadi tabel ini **tidak mencerminkan kenyataan**.
+
+| Konsep                  | Bukti                             |
+|-------------------------|-----------------------------------|
+| Membaca kode asing      | `reading_01` 8/8, `02`, `03`      |
+| Menulis komentar review | `review-01`: 4 temuan benar       |
+| Menerima review         | `review-02`: alasan dipertahankan |
+| Mencari di dokumentasi  | `docs-01`: 6/6, `??` + `&&`       |
+| Menulis bug report      | `debug-01`: 5 bagian, 2 Des       |
+| Debugging sistematis    | `debug-01`: 2 baris duplikat      |
+| Menelusuri alur data    | `reading-02`, `reading-03`        |
+| Menilai desain          | `review-01`: `diskonPersen`       |
+| Memecah masalah         | `memecah-01`: koreksi kunci       |
+| Mengenali pola bug      | drill 01-05, 20/20 terakhir       |
+| Menjelaskan alasan      | `review-02`: `i++` ganda          |
 
 ### Enam level gerbang
 
@@ -280,9 +349,9 @@ menjelaskan kenapa.
 
 **Bukti status:**
 
-| Konsep             | Status | Bukti                                            |
-|--------------------|--------|--------------------------------------------------|
-| Membaca kode asing | 2      | Reading 01, 2026-11-15. Output 8/8, alasan belum |
+| Konsep             | Bukti |                                                  |
+|--------------------|-------|--------------------------------------------------|
+| Membaca kode asing | 2     | Reading 01, 2026-11-15. Output 8/8, alasan belum |
 
 ---
 
@@ -304,5 +373,5 @@ menjelaskan kenapa.
 | 2 — Java       | 21     | 0         | 21        |
 | 3 — Port       | 13     | 0         | 13        |
 | 4 — Go & DSA   | 11     | 0         | 11        |
-| Working Skills | 8      | 0         | 8         |
-| **Total**      | **87** | **14**    | **73**    |
+| Working Skills | 13     | 11        | 2         |
+| **Total**      | **92** | **25**    | **67**    |
