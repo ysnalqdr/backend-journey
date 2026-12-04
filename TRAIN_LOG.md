@@ -1123,6 +1123,43 @@ lewat dengan `undefined`.
 
 ---
 
+## 2026-12-04 malam — latihan bug TDZ, dan pemeriksaan penuh
+
+| Item                     | Hasil                          |
+|--------------------------|--------------------------------|
+| Latihan bug TDZ (2 soal) | **lulus** setelah satu koreksi |
+| Health                   | **41/41 (100%)**               |
+| Sintaks 41 file `.js`    | **0 gagal**                    |
+| Commit                   | 9                              |
+
+Learner minta latihan **menemukan bug dan memperbaikinya**, bukan cuma menjawab hasil.
+Dua soal dibuat: shadowing di `tambahItem`, dan TDZ di `hitung`.
+
+**Soal 1:** learner benar menemukan bugnya (`0` bukan `35000`) dan benar menghapus `let`.
+Tapi perbaikannya memakai `=`, bukan `+=` — jadi `total` **diganti**, bukan **ditambah**.
+Hasilnya `15000`, bukan `35000`.
+
+Ditanya *"`total = harga * jumlah` itu menambah atau mengganti?"* — learner jawab
+**"menambah"**. Itu salah, dan **kesalahannya tidak terlihat di pemanggilan pertama**
+karena `total` awalnya `0`.
+
+**Soal 2:** learner benar menemukan TDZ, dan perbaikannya tepat: **hapus baris
+`let diskon = 5;`**. Satu baris dihapus, dua masalah selesai (TDZ hilang, `diskon` global
+tidak berubah).
+
+**Improvisasi sistem hari ini:**
+
+1. `Docs/Reference/SYMBOLS.md` ditambah **bagian 9: istilah yang sering ditanya** —
+   `hoisting`, `TDZ`, `scope`, `shadowing`, `pure function`, `side effect`, `dead store`.
+   Sebelumnya istilah-istilah ini hanya ada di percakapan, tidak di file. Kalau learner
+   lupa, tidak ada tempat mencari.
+2. `Docs/Learner/KESALAHAN.md` ditambah tiga pola baru: `=` dikira menambah, perbaikan
+   yang membuat bug baru, dan menebak hasil.
+3. `Catatan.md` Function Scope: bagian "catatan lama untuk konsep 2" dihapus — semua
+   soalnya sudah dijawab, jadi bagian itu menyesatkan.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
