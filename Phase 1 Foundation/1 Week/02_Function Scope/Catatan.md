@@ -37,7 +37,7 @@ berbeda**, dan ruang itu punya nama — **scope**.
 ## Topics
 
 - [x] Konsep 1 — scope itu apa: variabel hanya hidup di dalam kurung kurawal tempat dia dibuat
-- [ ] Konsep 2 — scope fungsi vs scope blok (`var` vs `let`) — **sedang di sini**
+- [x] Konsep 2 — scope fungsi vs scope blok (`var` vs `let`)
 - [ ] Konsep 3 — variabel luar bisa dibaca dari dalam fungsi
 - [ ] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
 - [ ] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
@@ -83,7 +83,45 @@ Sesi dihentikan di sini. **Konsep 2 dilanjutkan besok**, dimulai dari output itu
 
 ---
 
-## Catatan untuk konsep 2 besok
+## Kemajuan 2026-12-04 — konsep 2 lulus
+
+Dimulai dari **bukti**, bukan materi: learner sudah menjalankan `Experiment/4.js` dan
+melihat sendiri `Budi`, `5`, `ReferenceError`. Materi hanya **satu kalimat**:
+
+> `var` tidak peduli kurung kurawal. `let` peduli.
+
+**Hasil soal:**
+
+| #   | Yang diuji                                 | Jawaban learner                 |     |
+|-----|--------------------------------------------|---------------------------------|-----|
+| 2b  | `for (let i)` dibaca di luar               | `ReferenceError`                | ✅   |
+| 3a  | `var a` di dalam **fungsi** dibaca di luar | `ReferenceError`                | ✅   |
+| 3b  | kenapa beda dengan soal 1                  | fungsi = batas untuk `var` juga | ✅   |
+| 4a  | `var nama` dua kali                        | tidak error                     | ✅   |
+| 4b  | `let umur` dua kali                        | `SyntaxError`                   | ✅   |
+| 5a  | `console.log(x)` sebelum `var x`           | `undefined`                     | ✅   |
+| 5b  | `console.log(y)` sebelum `let y`           | `ReferenceError`                | ✅   |
+| 5c  | nama perilakunya                           | **hoisting** (setelah disebut)  | ✅   |
+
+**Learner menjalankan sendiri** uji `var`/`let` di dalam fungsi, dan menemukan bahwa
+**dua-duanya** terkurung. Itu memperbaiki kesan sebelumnya bahwa `var` selalu bocor.
+
+**Pertanyaan learner yang bagus:**
+
+> *"kenapa `var` selalu bisa berjalan? ini keren banget. dan apakah nanti saat bekerja
+> membuat assignment variabel menggunakan `var` atau `const` atau `let`? dan kapan
+> digunakan?"*
+
+Dijawab: `var` permisif karena dibuat 1995 dalam 10 hari untuk hal kecil — permisifnya
+**cacat desain**, bukan fitur. Aturan kerja: **`const` dulu, `let` kalau perlu, `var`
+jangan.** Cara memutuskan: tanya *"apakah variabel ini akan diisi ulang?"*
+
+**Cara mengajar yang berhasil hari ini:** satu kalimat, satu contoh, satu tabel. Learner
+langsung paham — beda jauh dengan 3 Desember yang materinya enam sub-bagian sekaligus.
+
+---
+
+## Catatan lama untuk konsep 2
 
 **Mulai dari `Experiment/4.js` yang sudah dijalankan learner.** Jangan ulang materi dari
 nol — tunjuk outputnya, lalu tanya kenapa.
