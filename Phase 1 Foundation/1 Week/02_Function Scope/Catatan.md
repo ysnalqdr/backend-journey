@@ -38,7 +38,7 @@ berbeda**, dan ruang itu punya nama — **scope**.
 
 - [x] Konsep 1 — scope itu apa: variabel hanya hidup di dalam kurung kurawal tempat dia dibuat
 - [x] Konsep 2 — scope fungsi vs scope blok (`var` vs `let`)
-- [ ] Konsep 3 — variabel luar bisa dibaca dari dalam fungsi
+- [x] Konsep 3 — variabel luar bisa dibaca dari dalam fungsi
 - [ ] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
 - [ ] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
 - [ ] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
@@ -118,6 +118,34 @@ jangan.** Cara memutuskan: tanya *"apakah variabel ini akan diisi ulang?"*
 
 **Cara mengajar yang berhasil hari ini:** satu kalimat, satu contoh, satu tabel. Learner
 langsung paham — beda jauh dengan 3 Desember yang materinya enam sub-bagian sekaligus.
+
+---
+
+## Kemajuan 2026-12-04 — konsep 3 lulus
+
+Materi satu contoh, satu tabel. Hasil: **13 dari 13 benar**, tanpa koreksi berarti.
+
+| #   | Yang diuji                               | Jawaban learner             |     |
+|-----|------------------------------------------|-----------------------------|-----|
+| 1   | baca variabel luar (`pajak`)             | `11000`                     | ✅   |
+| 2   | ubah variabel luar = side effect         | `10`, sebut side effect     | ✅   |
+| 3   | variabel dalam tidak bisa dibaca luar    | `42`, lalu `ReferenceError` | ✅   |
+| 4   | dibaca saat **dijalankan**, bukan dibuat | `Yasin` lalu `Budi`         | ✅   |
+| 5   | pure vs impure                           | pilih versi B               | ✅   |
+
+**Soal 4 adalah yang paling penting.** Learner menjawab benar dan alasannya tepat, tapi
+belum punya namanya. Ditambahkan: fungsi **tidak menyalin nilai** — dia mengingat
+**lokasi** variabel, lalu membaca isinya **saat dipanggil**.
+
+Itu fondasi untuk **closure** (konsep 6). Kalau learner tidak paham ini, closure akan
+terasa seperti sihir.
+
+**Soal 5:** learner menyebut sendiri *"tidak memakai side effect yang bisa membahayakan
+data di sistem"* dan *"di bagian ini lah kita bisa pakai function lebih efektif"*.
+Diberi istilahnya: **pure function** vs **impure function**.
+
+> Di backend nanti, hampir semua fungsi harus **pure** — karena fungsi yang mengubah data
+> luar adalah sumber bug terbesar di sistem besar.
 
 ---
 
