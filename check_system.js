@@ -614,14 +614,35 @@ if (dirty) {
             if (!fs.existsSync(path.join(ROOT, b.kunci))) hilang.push(b.id + " kunci");
         }
 
+        // CATATAN 2026-12-04: dulu pemeriksaan ini berhenti di "semua selesai" dan
+        // menganggap beres. Padahal "selesai" cuma berarti pernah dikerjakan sekali.
+        // reading-01 sudah 19 hari tidak disentuh dan tidak ada yang memberi tahu.
+        // Sekarang blok selesai yang lewat tanggal re-check dihitung sebagai peringatan.
+        const hariIni = new Date();
+        hariIni.setHours(0, 0, 0, 0);
+        const telat = selesai
+            .filter((b) => b.recheck_berikut)
+            .map((b) => {
+                const t = new Date(b.recheck_berikut + "T00:00:00");
+                return { ...b, lewat: Math.round((hariIni - t) / 86400000) };
+            })
+            .filter((b) => b.lewat >= 0)
+            .sort((a, b) => b.lewat - a.lewat);
+
         if (hilang.length) {
             hilang.forEach((h) => err(`Working Skills: file hilang (${h})`));
         } else if (selesai.length === 0) {
             warn(`Working Skills: 0 dari ${semua.length} blok pernah dikerjakan. Jalankan node working_skills.js`);
         } else if (belum.length || sedang.length) {
             warn(`Working Skills: ${belum.length + sedang.length} blok menunggu, ${selesai.length} selesai`);
-        } else {
+        } else if (telat.length) {
+            warn(`Working Skills: ${telat.length} blok lewat re-check ` +
+                `(paling lama: ${telat[0].id}, ${telat[0].lewat} hari). ` +
+                `Uji ulang dengan soal berbeda.`);
             ok(`Working Skills: ${selesai.length} dari ${semua.length} blok selesai`);
+        } else {
+            ok(`Working Skills: ${selesai.length} dari ${semua.length} blok selesai, ` +
+                `semua re-check dalam tanggal`);
         }
 
         // blok yang tertunda lebih dari 7 hari
