@@ -39,8 +39,8 @@ berbeda**, dan ruang itu punya nama — **scope**.
 - [x] Konsep 1 — scope itu apa: variabel hanya hidup di dalam kurung kurawal tempat dia dibuat
 - [x] Konsep 2 — scope fungsi vs scope blok (`var` vs `let`)
 - [x] Konsep 3 — variabel luar bisa dibaca dari dalam fungsi
-- [ ] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
-- [ ] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
+- [x] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
+- [x] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
 - [ ] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
 
 ---
@@ -146,6 +146,52 @@ Diberi istilahnya: **pure function** vs **impure function**.
 
 > Di backend nanti, hampir semua fungsi harus **pure** — karena fungsi yang mengubah data
 > luar adalah sumber bug terbesar di sistem besar.
+
+---
+
+## Kemajuan 2026-12-04 (malam) — konsep 4 dan 5 lulus
+
+### Konsep 4 — variabel dalam tidak bisa dibaca luar
+
+**14 dari 14 benar.** Yang diuji:
+
+| #   | Yang diuji                                    |     |
+|-----|-----------------------------------------------|-----|
+| 1   | `var`/`let`/`const` semua terkurung di fungsi | ✅   |
+| 2   | parameter juga lokal                          | ✅   |
+| 3   | tiap fungsi punya ruang sendiri               | ✅   |
+| 4   | hitung jumlah variabel nama sama              | ✅   |
+
+Learner menjawab **1b** dengan tepat: *"`var` dikunci di function, kecuali di blok
+kurawal"*. Dia tidak terjebak mengira `var` selalu bocor.
+
+### Konsep 5 — shadowing
+
+**14 dari 14 benar.** Yang diuji:
+
+| #   | Yang diuji                |     |
+|-----|---------------------------|-----|
+| 1   | dua variabel, dua ruang   | ✅   |
+| 2   | shadowing -> `undefined`  | ✅   |
+| 3   | tanpa `let` -> pakai luar | ✅   |
+| 4   | TDZ -> `ReferenceError`   | ✅   |
+
+**Soal 2b**, penjelasan learner:
+
+> *"di dalam function ada variabel bernama `total` di bawahnya `console.log(total)`.
+> Ini mengartikan variabel yang di bawah itu yang disebut `total`"*
+
+Itu tepat: shadowing berlaku **sejak awal fungsi**, bukan sejak baris `let`.
+
+**Soal 4** memperkenalkan **Temporal Dead Zone (TDZ)**. Learner menjawab
+`ReferenceError` dengan benar, tapi belum punya nama untuk mekanismenya. Ditambahkan:
+
+> `ReferenceError: Cannot access 'skor' before initialization` — bukan "not defined",
+> tapi "belum diinisialisasi". Untuk `let`/`const`, TDZ berlaku dari awal blok sampai
+> baris deklarasinya. `var` tidak punya TDZ — hasilnya `undefined`, dan bug lewat diam.
+
+**Pelajaran yang ditekankan:** `let` lebih baik dari `var` karena **menghentikan**
+program saat salah. `var` membiarkan bug lewat.
 
 ---
 
