@@ -250,6 +250,59 @@ Belum dipelajari, tapi akan muncul. Jangan dihafal dulu.
 
 ---
 
+## 9. Istilah yang sering ditanya
+
+**`hoisting`**
+- Dibaca: hoisting / "pengangkatan"
+- Arti: JavaScript mengangkat **deklarasi** variabel ke atas sebelum kode dijalankan
+- Akibat pada `var`: variabelnya sudah ada, tapi isinya `undefined`
+- Akibat pada `let`/`const`: **tidak diangkat** — akses sebelum deklarasi = `ReferenceError`
+- Contoh: `console.log(x); var x = 10;` mencetak `undefined`, bukan error
+
+**`Temporal Dead Zone` (TDZ)**
+- Dibaca: temporal dead zone / "wilayah mati sementara"
+- Arti: wilayah **waktu** di mana variabel `let`/`const` sudah ada tapi **belum boleh
+  dipakai**
+- Mulai: awal blok. Selesai: baris deklarasinya
+- Contoh:
+  ```javascript
+  console.log(x);    // ReferenceError: Cannot access 'x' before initialization
+  let x = 10;
+  ```
+- Kenapa ada: supaya bug **ketahuan**, bukan jadi `undefined` yang menyebar jadi `NaN`
+
+**`scope`**
+- Dibaca: scope / "ruang lingkup"
+- Arti: wilayah tempat variabel hidup dan bisa diakses
+- Jenis: blok `{ }`, fungsi, global
+
+**`shadowing`**
+- Dibaca: shadowing / "penutupan"
+- Arti: variabel dalam dengan **nama sama** menutupi variabel luar
+- Akibat: yang luar tidak terlihat selama di dalam blok itu
+- Contoh: `let skor = 100;` di luar, `let skor = 50;` di dalam fungsi
+
+**`pure function`**
+- Dibaca: pure function / "fungsi murni"
+- Arti: fungsi yang **tidak mengubah** apa pun di luar, dan hasilnya **selalu sama** untuk
+  input yang sama
+- Lawannya: **impure function** — mengubah data luar (side effect)
+
+**`side effect`**
+- Dibaca: side effect / "efek samping"
+- Arti: fungsi mengubah sesuatu **di luar dirinya** — variabel luar, file, database,
+  layar
+- Contoh: `total = total + 5;` di dalam fungsi mengubah `total` luar
+
+**`dead store`**
+- Dibaca: dead store / "simpanan mati"
+- Arti: variabel yang **diisi tapi tidak pernah dibaca**
+- Contoh: `let diskon = 5;` lalu tidak dipakai lagi
+- Cara menemukan: hitung berapa kali nama variabel muncul — kalau cuma sekali, itu dead
+  store
+
+---
+
 ## Cara cepat mengingat
 
 ```
