@@ -51,9 +51,23 @@ console.log(hasil);
 
 
 function hitung() {
-    let rahasia = 42;
-    return rahasia;
+    var a = 1;
+    let b = 2;
+    const c = 3;
 }
 
-console.log(hitung());
-console.log(rahasia);
+hitung();
+
+console.log(a);
+console.log(b);
+
+let skor = 100;
+
+function naikkan() {
+    skor = skor + 10;
+    let skor = 500;
+    return skor;
+}
+
+console.log(naikkan());
+console.log(skor);
