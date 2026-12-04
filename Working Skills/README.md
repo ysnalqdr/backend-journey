@@ -26,6 +26,8 @@ Sumber tiap aturan ada di README #29–#34.
 | `Review/`    | kode berisi bug untuk direview                  | #30      |
 | `Docs/`      | tugas mencari jawaban di dokumentasi resmi      | #31      |
 | `Debug/`     | bug report dan telusur                          | #32, #34 |
+| `AI/`        | kode dari AI yang kelihatan benar               | —        |
+| `Kritis/`    | menilai klaim, memisahkan bukti dari asumsi     | —        |
 
 ---
 
@@ -42,6 +44,53 @@ Selama `false`, file hanya mencetak STOP. Kode aslinya tidak dijalankan, output 
 **Ubah jadi `true` hanya setelah** kamu menulis jawaban di `Trace.md`. Itu satu-satunya cara menjalankan latihan ini dengan benar.
 
 Kalau dijalankan sebelum menjawab, latihan hangus — kamu melihat output, bukan memprediksinya.
+
+---
+
+## Re-check — ditambahkan 2026-12-04
+
+Sebelum 4 Desember, blok berstatus **selesai** tidak pernah ditagih lagi. Akibatnya
+"8 dari 8 selesai" jadi **klaim tanpa bukti** — `reading-01` sudah **19 hari** tidak
+disentuh dan tidak ada yang memberi tahu.
+
+Konsep punya `REVIEW_QUEUE.md`. Working Skills sebelumnya **tidak punya padanannya**.
+
+### Cara kerjanya
+
+| #   | Aturan                                                                 |
+|-----|------------------------------------------------------------------------|
+| 1   | Setiap blok punya `recheck_berikut` di `status.json`                   |
+| 2   | Jeda **4 hari** setelah selesai — sama seperti aturan #38 untuk konsep |
+| 3   | Re-check memakai soal **BERBEDA**, bukan soal awal                     |
+| 4   | Kalau lupa, status turun dan blok masuk antrean lagi                   |
+
+`node working_skills.js` menampilkan blok yang lewat re-check, dan **keluar dengan
+kode 1** — jadi hook pre-commit menolak commit sampai blok itu diuji ulang.
+
+### Kenapa 4 hari
+
+Sama dengan konsep: lulus bersih = jeda 4 hari. Kalau ternyata lupa, itu informasi
+penting — bukan kegagalan.
+
+---
+
+## Level per blok
+
+Sebelum 4 Desember, semua blok hanya punya **satu level**. "Selesai" berarti
+"sudah mengerjakan satu latihan", bukan "sudah mahir".
+
+| Blok      | Level       |
+|-----------|-------------|
+| `reading` | 1, 2, **3** |
+| `review`  | 1, 2        |
+| `pattern` | 1           |
+| `docs`    | 1           |
+| `memecah` | 1           |
+| `debug`   | 1           |
+| `ai`      | 1           |
+| `kritis`  | 1           |
+
+Level baru dibuat kalau level lama sudah lulus **dan** ada celah yang belum tertutup.
 
 ---
 
