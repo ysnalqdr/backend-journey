@@ -720,3 +720,50 @@ A running list of things I do not want to forget.
 
     Why: a plan has many decisions inside it. Asking for all of them at once measures
     working memory, not understanding.
+
+---
+
+## Batas aturan — dibekukan di 63 (2026-12-04)
+
+**Aturan baru tidak langsung masuk ke file ini.**
+
+Sampai 2026-12-04, file ini bertambah setiap kali ada satu kejadian. Hasilnya 63 aturan
+dalam 33 hari. Dua di antaranya lahir dari **satu** teguran saja.
+
+Kalau dibiarkan, dalam 48 minggu jumlahnya akan mencapai ±200 — dan aturan yang tidak
+diingat sama saja tidak ada.
+
+### Cara menambah aturan sekarang
+
+```
+Ide muncul
+    ↓
+Tulis di Docs/System/IMPROVEMENTS.md
+    ↓
+Muncul lagi? (2×)  -> tetap catatan, ditandai
+    ↓
+Muncul lagi? (3×)  -> baru naik jadi aturan README di sini
+```
+
+| Berapa kali | Perlakuan                       |
+|-------------|---------------------------------|
+| 1×          | catatan saja di IMPROVEMENTS.md |
+| 2×          | catatan, ditandai "hampir naik" |
+| **3×**      | **naik jadi aturan resmi**      |
+
+**Kenapa 3:** satu kejadian bisa kebetulan. Dua bisa kebetulan. Tiga itu pola.
+
+### Yang tetap berlaku
+
+Semua **63 aturan di atas tetap berlaku penuh.** Dibekukan bukan berarti dimatikan —
+artinya pintunya dipersempit supaya isinya tetap bisa dibaca dan diingat.
+
+### Contoh yang sudah benar
+
+| Pola                           | Muncul | Status                         |
+|--------------------------------|--------|--------------------------------|
+| Menebak padahal punya terminal | 4×     | sudah jadi aturan              |
+| `.length` dikira isi elemen    | 3×     | sudah jadi aturan              |
+| Menjawab "yang seharusnya"     | 2×     | **belum** — tunggu sekali lagi |
+
+Baris terakhir itu contoh aturan yang **belum** naik. Benar, tapi baru 2 kali.
