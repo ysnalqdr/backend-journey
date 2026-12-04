@@ -195,26 +195,6 @@ program saat salah. `var` membiarkan bug lewat.
 
 ---
 
-## Catatan lama untuk konsep 2
-
-**Mulai dari `Experiment/4.js` yang sudah dijalankan learner.** Jangan ulang materi dari
-nol — tunjuk outputnya, lalu tanya kenapa.
-
-Soal yang belum dijawab, dan harus dijawab besok:
-
-| #   | Soal                                    | Kunci                           |
-|-----|-----------------------------------------|---------------------------------|
-| 2b  | `for (let i...)` lalu `console.log(i)`  | `ReferenceError`                |
-| 3a  | `var a` di dalam fungsi, dibaca di luar | `ReferenceError`                |
-| 3b  | kenapa beda dengan soal 1               | fungsi = batas untuk `var` juga |
-| 4a  | `var nama` dua kali                     | tidak error                     |
-| 4b  | `let umur` dua kali                     | `SyntaxError`                   |
-| 5a  | `console.log(x)` sebelum `var x = 10`   | `undefined`                     |
-| 5b  | `console.log(y)` sebelum `let y = 20`   | `ReferenceError`                |
-| 5c  | nama perilakunya                        | **hoisting**                    |
-
----
-
 ## Batas folder ini
 
 **Diajarkan di sini:** scope blok, scope fungsi, shadowing, closure dasar.
