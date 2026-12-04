@@ -1092,6 +1092,37 @@ dua konsep yang masing-masing butuh satu artefak. Commit ketiga menyusul setelah
 
 ---
 
+## 2026-12-04 (malam) — konsep 4 dan 5 lulus
+
+| Item                                               | Hasil           |
+|----------------------------------------------------|-----------------|
+| Function Scope konsep 4 (dalam tidak terbaca luar) | **lulus** 14/14 |
+| Function Scope konsep 5 (shadowing)                | **lulus** 14/14 |
+| Commit                                             | 4               |
+
+**Dua konsep lulus dalam satu sesi, keduanya tanpa koreksi berarti.** Ini sesi terbaik
+sejauh ini untuk Function Scope.
+
+**Yang membedakan:** materi satu contoh, satu tabel, lalu soal. Bukan materi panjang.
+
+**Konsep 5 memperkenalkan TDZ.** Learner menjawab `ReferenceError` dengan benar untuk
+`skor = skor + 10` sebelum `let skor = 500`. Tapi dia menyebutnya "shadowing", padahal
+nama mekanismenya **Temporal Dead Zone**.
+
+Dijelaskan bedanya:
+
+| Pesan error                           | Artinya                                |
+|---------------------------------------|----------------------------------------|
+| `is not defined`                      | variabel tidak ada sama sekali         |
+| `Cannot access before initialization` | variabel ada, tapi belum boleh dipakai |
+
+Dan yang ditekankan: `let` **menghentikan** program saat salah; `var` membiarkan bug
+lewat dengan `undefined`.
+
+**Sisa Function Scope: hanya konsep 6 (closure).**
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
