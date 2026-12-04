@@ -1221,6 +1221,96 @@ Pemeriksaan #32 memastikan hal itu tidak terjadi diam-diam.
 
 ---
 
+## 2026-12-04 (lanjutan) — Working Skills diperbaiki menyeluruh
+
+Learner bertanya: *"apakah tidak ada lanjutan blok? blok untuk bangun critical thinking
+dan problem solve apakah sudah ada? kenapa tidak ada update materi dan soal baru?"*
+
+Ketiga pertanyaannya menunjuk **cacat desain yang nyata**. Kucek dengan data.
+
+---
+
+## Tiga cacat yang ditemukan
+
+**1. Tidak ada re-check.** Blok berstatus selesai tidak pernah ditagih lagi. Konsep punya
+`REVIEW_QUEUE.md`; Working Skills tidak punya padanannya. Akibatnya `reading-01` sudah
+**15 hari** lewat tanggal dan tidak ada yang memberi tahu. "8 dari 8 selesai" jadi klaim
+tanpa bukti.
+
+**2. Empat dari enam kemampuan hanya punya 1 level.** `pattern`, `docs`, `memecah`,
+`debug` — masing-masing satu latihan, lalu selesai. Bandingkan dengan konsep yang punya
+**enam level**. Working Skills diperlakukan sebagai daftar tugas, bukan kemampuan yang
+tumbuh.
+
+**3. Tidak ada blok critical thinking.** Nol. Padahal Dev Barometer Q2 2026:
+critical thinking **52%** (senior, paling tidak tergantikan), skor **4,11/5** tertinggi
+dari 11 kemampuan, **48% vs 18%** dibanding AI tools.
+
+---
+
+## Yang dikerjakan
+
+**A. Re-check ditambahkan**
+
+| Perubahan           | Isi                                               |
+|---------------------|---------------------------------------------------|
+| `status.json`       | setiap blok dapat `recheck_berikut` (jeda 4 hari) |
+| `working_skills.js` | menampilkan blok lewat re-check, keluar kode 1    |
+| `check_system.js`   | blok lewat re-check jadi peringatan               |
+
+Diuji: memundurkan semua tanggal recheck → peringatan hilang. Dikembalikan → muncul lagi.
+
+**B. Blok `ai-01` — Menilai kode AI**
+
+Alasan: 85% junior bilang AI meningkatkan pemahaman, hanya **16%** senior yang percaya
+junior paham kode AI mereka. Jurang 69 poin.
+
+Lima soal, **semuanya jalan tanpa error**:
+
+| #   | Bug                               | Output asli   |
+|-----|-----------------------------------|---------------|
+| 1   | salah satuan (persen vs rupiah)   | `-1900000`    |
+| 2   | off-by-one                        | `NaN`         |
+| 3   | truthy/falsy (`0` dianggap false) | kalimat salah |
+| 4   | jalur data salah                  | `undefined`   |
+| 5   | kasus batas (array kosong)        | `NaN`         |
+
+**C. Blok `reading-03` — file ~120 baris**
+
+Alasan: 20% junior menyebut codebase besar/legacy sebagai celah paling mengejutkan.
+Level 1–2 hanya 20–50 baris.
+
+Yang diukur bukan "bisa membaca semua" — tapi **berapa lama menemukan satu nama**.
+Engineer berpengalaman mencari, bukan membaca berurutan.
+
+Soal 4 blok ini menemukan bug yang **sama seperti `debug-01`**: `pesan()` punya side
+effect dan dipanggil berulang = stok berkurang dua kali.
+
+**D. Blok `kritis-01` — Berpikir kritis**
+
+Lima soal: dua laporan bertentangan, klaim tanpa bukti, yang tidak ada, kapan berhenti,
+angka yang menipu.
+
+Soal 5 punya angka nyata: bug turun **40%**, tapi fitur turun **75%** — bug per fitur naik
+dari **2,5** ke **6,0**.
+
+Soal 4 wajib benar: berani menjawab **"tidak cukup informasi"** dan menyebut apa yang
+perlu diminta. Itu yang paling sulit dan paling sering dilanggar.
+
+---
+
+## Hasil
+
+| Item                   | Sebelum   | Sesudah          |
+|------------------------|-----------|------------------|
+| Blok                   | 8         | **11**           |
+| Re-check               | tidak ada | ada, jeda 4 hari |
+| Blok critical thinking | 0         | **1**            |
+| Blok menilai AI        | 0         | **1**            |
+| Level membaca          | 2         | **3**            |
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
