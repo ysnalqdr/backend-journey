@@ -320,12 +320,21 @@ if (fs.existsSync(wsDir)) {
 }
 
 // ---------- 12. Jumlah aturan README ----------
+// CATATAN 2026-12-04: learner meminta aturan DIBEKUKAN di 63. Sebelumnya pemeriksaan ini
+// hanya memastikan jumlahnya >= 30 — jadi menambah aturan ke-64 lolos tanpa peringatan.
+// "Beku" yang tidak ditegakkan sama saja dengan tulisan.
+// Aturan baru sekarang harus lewat Docs/System/IMPROVEMENTS.md dulu.
+const BATAS_ATURAN = 63;
 const mainRules = (readme.match(/^\d+\. /gm) || []).length;
 const subRules = (readme.match(/^\d+[a-g]\. /gm) || []).length;
 if (mainRules < 30) {
     warn(`aturan README hanya ${mainRules}, seharusnya ≥ 30`);
+} else if (mainRules > BATAS_ATURAN) {
+    warn(`aturan README ${mainRules}, melewati batas ${BATAS_ATURAN}. ` +
+        `Aturan baru harus lewat Docs/System/IMPROVEMENTS.md dulu (3× baru naik).`);
 } else {
-    ok(`aturan README: ${mainRules} utama + ${subRules} sub = ${mainRules + subRules}`);
+    ok(`aturan README: ${mainRules} utama + ${subRules} sub = ${mainRules + subRules} ` +
+        `(batas ${BATAS_ATURAN})`);
 }
 
 // ---------- 13. Gate log ada isinya ----------
@@ -945,6 +954,42 @@ if (dirty) {
                 mingguArray + ": " + f));
         } else {
             ok("bahan soal: tidak ada yang memakai array di luar jadwal");
+        }
+    }
+}
+
+// ---------- 32. Program yang benar-benar bisa dijalankan ----------
+// Ditambahkan 2026-12-04 atas permintaan learner.
+//
+// Alasan: 33 hari belajar, 7.284 baris kode, tapi SEMUA masih file latihan.
+// Belum ada satu program pun yang menerima input dan menyimpan data.
+// Latihan mengajarkan sintaks; program mengajarkan cara kerja.
+//
+// Yang dihitung: file .js di folder Program/ yang:
+//   - memakai process.argv (menerima input dari pengguna)
+//   - memakai fs (menyimpan atau membaca data)
+// Keduanya wajib, karena itu yang membedakan "program" dari "latihan".
+{
+    const progDir = path.join(ROOT, "Program");
+
+    if (!fs.existsSync(progDir)) {
+        warn("Program/: belum ada folder program. Latihan saja tidak cukup.");
+    } else {
+        const files = walk(progDir, ".js");
+        const nyata = [];
+
+        for (const f of files) {
+            const src = fs.readFileSync(f, "utf8");
+            const adaInput = /process\.argv/.test(src);
+            const adaSimpan = /require\(["']fs["']\)/.test(src);
+            if (adaInput && adaSimpan) nyata.push(rel(f));
+        }
+
+        if (nyata.length === 0) {
+            warn("Program/: belum ada program yang menerima input DAN menyimpan data");
+        } else {
+            ok(`Program/: ${nyata.length} program yang menerima input dan menyimpan data`);
+            nyata.forEach((f) => ok(`  program: ${f}`));
         }
     }
 }
