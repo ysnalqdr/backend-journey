@@ -46,6 +46,25 @@ function urutPrioritas(blok) {
     });
 }
 
+// Blok yang sudah lewat tanggal re-check.
+// Ditambahkan 2026-12-04: sebelumnya blok berstatus "selesai" tidak pernah ditagih lagi.
+// Akibatnya "8 dari 8 selesai" jadi klaim tanpa bukti — reading-01 sudah 19 hari
+// tidak disentuh dan tidak ada yang memberi tahu. Konsep punya REVIEW_QUEUE; blok
+// Working Skills sebelumnya tidak punya padanannya.
+function lewatRecheck(blok) {
+    const hari = new Date();
+    hari.setHours(0, 0, 0, 0);
+
+    return blok
+        .filter((b) => b.status === "selesai" && b.recheck_berikut)
+        .map((b) => {
+            const t = new Date(b.recheck_berikut + "T00:00:00");
+            return { ...b, lewat: Math.round((hari - t) / 86400000) };
+        })
+        .filter((b) => b.lewat >= 0)
+        .sort((a, b) => b.lewat - a.lewat);
+}
+
 const arg = process.argv.slice(2);
 
 if (arg[0] === "--selesai") {
@@ -67,9 +86,16 @@ if (arg[0] === "--selesai") {
     const hari = new Date().toISOString().slice(0, 10);
     blok.status = "selesai";
     blok.terakhir = hari;
+
+    // re-check berikutnya = hari ini + 4 hari (sama seperti aturan #38 untuk konsep)
+    const berikut = new Date();
+    berikut.setDate(berikut.getDate() + 4);
+    blok.recheck_berikut = berikut.toISOString().slice(0, 10);
+
     simpan(data);
 
     console.log("Ditandai selesai: " + blok.nama + " (" + hari + ")");
+    console.log("Re-check berikutnya: " + blok.recheck_berikut);
     const sisa = data.blok.filter((b) => b.status !== "selesai");
     console.log(sisa.length ? "Sisa " + sisa.length + " blok." : "Semua blok selesai.");
     process.exit(0);
@@ -96,6 +122,21 @@ console.log("  Belum   : " + belum.length);
 console.log("  Sedang  : " + sedang.length);
 console.log("");
 
+// re-check yang sudah lewat — blok selesai yang kemampuannya mungkin sudah hilang
+const telat = lewatRecheck(semua);
+
+if (telat.length) {
+    console.log("  RE-CHECK TERLEWAT (" + telat.length + " blok)");
+    console.log("  Blok ini sudah selesai, tapi sudah lewat tanggal re-check.");
+    console.log("  Uji ulang dengan soal BERBEDA. Kalau lupa, statusnya turun.");
+    console.log("");
+    telat.forEach((b) => {
+        console.log("    ! " + b.id.padEnd(14) + b.nama);
+        console.log("      recheck " + b.recheck_berikut + "  (" + b.lewat + " hari lewat)");
+    });
+    console.log("");
+}
+
 // peringatan blok yang tertunda
 const tertunda = semua
     .filter((b) => b.status !== "selesai" && b.terakhir)
@@ -110,6 +151,16 @@ if (tertunda.length) {
 
 if (belum.length === 0 && sedang.length === 0) {
     console.log("  Semua blok sudah selesai.");
+
+    if (telat.length) {
+        console.log("  Tapi " + telat.length + " blok sudah lewat re-check — kerjakan itu dulu.");
+        console.log("");
+        console.log("    node working_skills.js --selesai " + telat[0].id + "   (setelah diuji ulang)");
+        console.log("");
+        process.exit(1);
+    }
+
+    console.log("  Semua re-check juga masih dalam tanggal.");
     console.log("  Buat blok baru, atau naikkan level soal yang sudah ada.");
     console.log("");
     process.exit(0);

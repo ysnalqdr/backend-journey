@@ -1,6 +1,6 @@
 {
-  "keterangan": "Status tiap blok Working Skills. Diperiksa otomatis oleh check_system.js.",
-  "aturan": "Setiap sesi wajib mengerjakan blok berstatus belum atau sedang. Blok yang tertunda lebih dari 7 hari muncul sebagai peringatan.",
+  "keterangan": "Status tiap blok Working Skills. Diperiksa otomatis oleh check_system.js. Setiap blok punya recheck_berikut — sama seperti REVIEW_QUEUE untuk konsep. Blok yang lewat tanggal recheck muncul sebagai peringatan.",
+  "aturan": "Setiap sesi wajib mengerjakan blok berstatus belum atau sedang. Blok berstatus selesai WAJIB di-recheck setiap 4 hari — kalau lupa, kemampuannya hilang tanpa ketahuan. Re-check memakai soal BERBEDA dari soal awal.",
   "blok": [
     {
       "id": "pattern-01",
@@ -13,7 +13,10 @@
       ],
       "status": "selesai",
       "terakhir": "2026-11-23",
-      "catatan": "Selesai 2026-11-18. Drill 01-04: 16/19, 17/20, 15/20, 20/20. Drill 05 (2026-11-23): 14/15. Dua pola yang jadi alasan drill 05 dibuat (const dikira bisa berubah, baris di dalam kurung dikira jalan tiap putaran) SUDAH PULIH. Yang tersisa: `i !== 1` dibaca sebagai 'i sama dengan 2' (P12)."
+      "catatan": "Selesai 2026-11-18. Drill 01-04: 16/19, 17/20, 15/20, 20/20. Drill 05 (2026-11-23): 14/15. Dua pola yang jadi alasan drill 05 dibuat (const dikira bisa berubah, baris di dalam kurung dikira jalan tiap putaran) SUDAH PULIH. Yang tersisa: `i !== 1` dibaca sebagai 'i sama dengan 2' (P12).",
+      "recheck_berikut": "2026-11-27",
+      "level": 1,
+      "hari_sejak": 11
     },
     {
       "id": "reading-01",
@@ -26,7 +29,10 @@
       ],
       "status": "selesai",
       "terakhir": "2026-11-15",
-      "catatan": "Selesai 2026-11-15. 8/8 output benar. Yang meleset: alasan belum bisa dipertahankan, asal data belum, valid tidak dipakai terlewat."
+      "catatan": "Selesai 2026-11-15. 8/8 output benar. Yang meleset: alasan belum bisa dipertahankan, asal data belum, valid tidak dipakai terlewat.",
+      "recheck_berikut": "2026-11-19",
+      "level": 1,
+      "hari_sejak": 19
     },
     {
       "id": "reading-02",
@@ -40,7 +46,10 @@
       ],
       "status": "selesai",
       "terakhir": "2026-11-22",
-      "catatan": "Selesai 2026-11-22. Awal 57%, di bawah batas 70%. Uji ulang terarah pada konsep nomor 3 (sebuah nilai hanya mempengaruhi baris yang memakainya) menjawab tepat -> 74%. Yang dikuasai: telusur break dan continue, empat baris output. Yang masih rapuh: const dikira bisa berubah; catatan++ di dalam if dikira jalan tiap putaran."
+      "catatan": "Selesai 2026-11-22. Awal 57%, di bawah batas 70%. Uji ulang terarah pada konsep nomor 3 (sebuah nilai hanya mempengaruhi baris yang memakainya) menjawab tepat -> 74%. Yang dikuasai: telusur break dan continue, empat baris output. Yang masih rapuh: const dikira bisa berubah; catatan++ di dalam if dikira jalan tiap putaran.",
+      "recheck_berikut": "2026-11-26",
+      "level": 1,
+      "hari_sejak": 12
     },
     {
       "id": "review-01",
@@ -54,7 +63,10 @@
       ],
       "status": "selesai",
       "terakhir": "2026-11-21",
-      "catatan": "Selesai 2026-11-21. D1 diskonPersen ditimpa (240000 vs 210000), D2 promo selain HEMAT tidak dikenali (300000, tanpa error/log), F1 diskonPersen tidak dibatasi (150 -> tercetak 'gratis', bukan -150000), N2 potongan tanpa satuan. Satu false positive: mengusulkan ganti nama totalPesanan padahal sudah dinyatakan bukan masalah. Cacat soal: kunci N1 bertentangan dengan daftar bukan-masalah."
+      "catatan": "Selesai 2026-11-21. D1 diskonPersen ditimpa (240000 vs 210000), D2 promo selain HEMAT tidak dikenali (300000, tanpa error/log), F1 diskonPersen tidak dibatasi (150 -> tercetak 'gratis', bukan -150000), N2 potongan tanpa satuan. Satu false positive: mengusulkan ganti nama totalPesanan padahal sudah dinyatakan bukan masalah. Cacat soal: kunci N1 bertentangan dengan daftar bukan-masalah.",
+      "recheck_berikut": "2026-11-25",
+      "level": 1,
+      "hari_sejak": 13
     },
     {
       "id": "review-02",
@@ -68,7 +80,10 @@
       ],
       "status": "selesai",
       "terakhir": "2026-11-23",
-      "catatan": "Selesai 2026-11-23. Diagnosis E1 tepat: continue melewati i++ sehingga infinite loop di i=5. Perbaikan benar (i++ di dalam if + kurung kurawal), tapi ditulis dengan satu `{` nyasar yang membuat SyntaxError. Pola baru dicatat: kurung kurawal tidak berpasangan."
+      "catatan": "Selesai 2026-11-23. Diagnosis E1 tepat: continue melewati i++ sehingga infinite loop di i=5. Perbaikan benar (i++ di dalam if + kurung kurawal), tapi ditulis dengan satu `{` nyasar yang membuat SyntaxError. Pola baru dicatat: kurung kurawal tidak berpasangan.",
+      "recheck_berikut": "2026-11-27",
+      "level": 1,
+      "hari_sejak": 11
     },
     {
       "id": "docs-01",
@@ -81,7 +96,10 @@
       ],
       "status": "selesai",
       "terakhir": "2026-11-25",
-      "catatan": "Selesai 2026-11-25, tugas 3 dan 4 saja. Tugas 1, 2, 5 ditunda ke minggu 3 karena butuh array. Tugas 3 (Number.isNaN vs isNaN): 6/6 hasil benar, penjelasan dikoreksi (langkah konversi tipe). Tugas 4 (??): nama benar, jenis error benar (SyntaxError), tapi kutipan MDN yang diambil tidak mendukung jawaban."
+      "catatan": "Selesai 2026-11-25, tugas 3 dan 4 saja. Tugas 1, 2, 5 ditunda ke minggu 3 karena butuh array. Tugas 3 (Number.isNaN vs isNaN): 6/6 hasil benar, penjelasan dikoreksi (langkah konversi tipe). Tugas 4 (??): nama benar, jenis error benar (SyntaxError), tapi kutipan MDN yang diambil tidak mendukung jawaban.",
+      "recheck_berikut": "2026-11-29",
+      "level": 1,
+      "hari_sejak": 9
     },
     {
       "id": "memecah-01",
@@ -94,7 +112,10 @@
       ],
       "status": "selesai",
       "terakhir": "2026-11-28",
-      "catatan": "Selesai 2026-11-28, soal 2 dan 3. Soal 1 ditunda ke minggu 3 karena butuh array of object. Soal 2: learner mengoreksi KUNCI — kunci bilang 'berhenti kalau stok 0', padahal harus lanjut supaya totalGagal lengkap. Soal 3: urutan periksa-terkunci sempat salah (ditaruh setelah password), dan sempat mau memberi tahu 'email tidak terdaftar' (username enumeration). Keduanya sudah benar setelah dituntun."
+      "catatan": "Selesai 2026-11-28, soal 2 dan 3. Soal 1 ditunda ke minggu 3 karena butuh array of object. Soal 2: learner mengoreksi KUNCI — kunci bilang 'berhenti kalau stok 0', padahal harus lanjut supaya totalGagal lengkap. Soal 3: urutan periksa-terkunci sempat salah (ditaruh setelah password), dan sempat mau memberi tahu 'email tidak terdaftar' (username enumeration). Keduanya sudah benar setelah dituntun.",
+      "recheck_berikut": "2026-12-02",
+      "level": 1,
+      "hari_sejak": 6
     },
     {
       "id": "debug-01",
@@ -108,7 +129,59 @@
       ],
       "status": "selesai",
       "terakhir": "2026-12-02",
-      "catatan": "Lima langkah wajib. Bug report dulu, perbaikan kemudian."
+      "catatan": "Lima langkah wajib. Bug report dulu, perbaikan kemudian.",
+      "recheck_berikut": "2026-12-06",
+      "level": 1,
+      "hari_sejak": 2
+    },
+    {
+      "id": "ai-01",
+      "nama": "Menilai kode AI",
+      "folder": "Working Skills/AI",
+      "soal": "Working Skills/AI/01_Menilai Kode AI.md",
+      "kunci": "Working Skills/Kunci/AI 01.md",
+      "kemampuan": [
+        "Menilai kode AI",
+        "Membedakan kode benar dan kode yang kelihatan benar"
+      ],
+      "status": "belum",
+      "terakhir": null,
+      "recheck_berikut": null,
+      "level": 1,
+      "catatan": "Dibuat 2026-12-04. Alasan: Dev Barometer Q2 2026 — 85% junior bilang AI meningkatkan pemahaman, tapi hanya 16% senior yang percaya junior paham kode AI mereka. Lima soal, semuanya jalan tanpa error."
+    },
+    {
+      "id": "reading-03",
+      "nama": "Baca kode asing, level 3",
+      "folder": "Working Skills/Reading",
+      "soal": "Working Skills/Reading/03_Sistem Tiket.md",
+      "kunci": "Working Skills/Kunci/Reading 03.md",
+      "kemampuan": [
+        "Membaca file besar",
+        "Mencari tanpa membaca semua"
+      ],
+      "status": "belum",
+      "terakhir": null,
+      "recheck_berikut": null,
+      "level": 3,
+      "catatan": "Dibuat 2026-12-04. Alasan: 20% junior menyebut codebase besar/legacy sebagai celah paling mengejutkan. Level 1-2 hanya 20-50 baris; ini ~120 baris. Yang diukur: berapa lama menemukan satu nama, bukan apakah bisa membaca semua."
+    },
+    {
+      "id": "kritis-01",
+      "nama": "Berpikir kritis",
+      "folder": "Working Skills/Kritis",
+      "soal": "Working Skills/Kritis/01_Berpikir Kritis.md",
+      "kunci": "Working Skills/Kunci/Kritis 01.md",
+      "kemampuan": [
+        "Menilai klaim",
+        "Memisahkan bukti dari asumsi",
+        "Tahu kapan berhenti"
+      ],
+      "status": "belum",
+      "terakhir": null,
+      "recheck_berikut": null,
+      "level": 1,
+      "catatan": "Dibuat 2026-12-04. Alasan: Dev Barometer Q2 2026 — critical thinking 52% (senior, paling tidak tergantikan), skor 4.11/5 tertinggi dari 11 kemampuan, 48% vs 18% dibanding AI tools. Selama 33 hari kemampuan ini TIDAK PUNYA BLOK SAMA SEKALI."
     }
   ]
 }
