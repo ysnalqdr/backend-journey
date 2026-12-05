@@ -46,13 +46,13 @@ hari habis    : 4
 
 ## Telusuran lengkap
 
-| Hari | `kebutuhan` | `bensin` sebelum | Cukup?    | `bensin` sesudah | `totalTerpakai` | Peringatan?                      |
-|------|-------------|------------------|-----------|------------------|-----------------|----------------------------------|
-| 1    | 2           | 12               | ya        | 10               | 2               | tidak — `10 < 5` salah           |
-| 2    | 3           | 10               | ya        | 7                | 5               | tidak — `7 < 5` salah            |
-| 3    | 4           | 7                | ya        | **3**            | 9               | **ya** — `3 < 5` benar           |
-| 4    | 5           | 3                | **tidak** | **0**            | **12**          | tidak — `continue` melewati sisa |
-| 5    | 6           | 0                | —         | —                | —               | `break` di atas                  |
+| Hari | Butuh | Sisa awal | Cukup     | Sisa akhir | Terpakai |
+|------|-------|-----------|-----------|------------|----------|
+| 1    | 2     | 12        | ya        | 10         | 2        |
+| 2    | 3     | 10        | ya        | 7          | 5        |
+| 3    | 4     | 7         | ya        | **3**      | 9        |
+| 4    | 5     | 3         | **tidak** | **0**      | **12**   |
+| 5    | 6     | 0         | —         | —          | —        |
 
 ---
 
@@ -83,17 +83,17 @@ peringatan tidak tercetak.
 
 ## Soal 4 — baris paling rapuh
 
-| Baris                                          | Yang dilakukan                                                       |
-|------------------------------------------------|----------------------------------------------------------------------|
-| `if (bensin <= 0) { break; }`                  | **berhenti memproses** sisa hari — keluar dari loop sepenuhnya       |
-| `continue;` di dalam `if (kebutuhan > bensin)` | **melewati** sisa proses **di hari itu** — lanjut ke hari berikutnya |
+| Baris                     | Yang dilakukan       |
+|---------------------------|----------------------|
+| `if (bensin <= 0) break;` | berhenti total       |
+| `continue;` di dalam `if` | lewati sisa hari itu |
 
 **Bedanya menurut posisi:**
 
-|            | Posisi                                                     | Akibat                                                 |
-|------------|------------------------------------------------------------|--------------------------------------------------------|
-| `break`    | di **atas** loop, sebelum proses apa pun                   | semua hari sesudahnya **tidak diproses**               |
-| `continue` | di **tengah**, setelah `totalTerpakai` dan `bensin` diubah | hari itu **selesai**, tapi hari berikutnya tetap jalan |
+|            | Posisi                         | Akibat                      |
+|------------|--------------------------------|-----------------------------|
+| `break`    | di atas loop                   | hari sesudahnya tidak jalan |
+| `continue` | di tengah, setelah data diubah | hari berikutnya tetap jalan |
 
 **Yang harus disebut:** `continue` ada **setelah** `totalTerpakai += bensin` dan
 `bensin = 0`. Kalau `continue` ditaruh **sebelum** dua baris itu, sisa bensin **tidak
