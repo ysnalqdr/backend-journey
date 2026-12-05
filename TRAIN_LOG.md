@@ -1345,6 +1345,58 @@ dua re-check yang masing-masing butuh satu artefak.
 
 ---
 
+## 2026-12-05 (malam) — Dicoding modul 5 selesai, kurikulum dikunci
+
+Learner menyelesaikan **modul 5** Dicoding di sesi lain:
+
+| Hari | Modul                 | Hasil           |
+|------|-----------------------|-----------------|
+| 7    | 5.2 array             | lulus           |
+| 8    | 5.3-5.4 map & set     | lulus           |
+| 9    | 5.5-5.7 spread & rest | lulus           |
+| 10   | 5.8-5.10 kuis         | **lulus, 100%** |
+
+**Kuis modul butuh 7 percobaan:** 68% (tidak lulus), 75, 87, 75, 81, 81, lalu 100%.
+Progres materi: **44 dari 111 (39%)**.
+
+---
+
+## Keputusan learner — kurikulum Journey TIDAK BOLEH DIPOTONG
+
+> *"jangan mengubah kurikulum kita. Jika kita sudah belajar di Dicoding, kurikulum akan
+> tetap kita pelajari walaupun di Dicoding aku juga belajar. Itu akan menjadi bahan
+> belajarku untuk paham."*
+
+**Artinya:** arah pemotongan hanya satu arah.
+
+| Boleh dilewati                   | Tidak boleh dilewati                      |
+|----------------------------------|-------------------------------------------|
+| modul Dicoding yang sudah tuntas | materi Journey karena "sudah di Dicoding" |
+
+Alasannya: kuis Dicoding itu **pilihan ganda**. Tidak ada VERIFY, EXPLAIN, atau WRITE.
+Lulus kuis tidak membuktikan bisa menulis kode.
+
+Ditulis permanen di `Course/Dicoding/README.md` bagian **"Kurikulum Journey TIDAK BOLEH
+DIPOTONG"**, dengan tabel "Yang TIDAK boleh terjadi".
+
+---
+
+## Re-check `reading-02` — soal dibuat dulu, baru dipakai
+
+Pelajaran dari INSTAN ke-11: soal tidak boleh dikarang di tengah sesi.
+
+Yang dibuat **sebelum** dipakai, dan di-commit:
+
+| File                                            | Isi                                  |
+|-------------------------------------------------|--------------------------------------|
+| `Working Skills/Reading/02b_Simulasi Bensin.md` | soal, 5 pertanyaan                   |
+| `Working Skills/Reading/reading_02b.js`         | kode, dengan penjaga `sudahMenjawab` |
+| `Working Skills/Kunci/Reading 02b.md`           | kunci, diverifikasi `node`           |
+
+Domain berbeda (bensin, bukan stok), kemampuan sama: `break`, `continue`, akumulasi.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
