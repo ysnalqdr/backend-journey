@@ -7,20 +7,22 @@
 | Progres materi       | **44 / 111 (39%)**                              |
 | Modul selesai        | 1, 2, 3, 4, 5                                   |
 | **Modul terakhir**   | **5 — Bukan Sembarang Data (10/10, kuis 100%)** |
-| **Modul berikutnya** | **6 — Sang Pengatur Program (6.1-6.3)**         |
+| **Modul berikutnya** | **6 — Sang Pengatur Program**                   |
 | Hari jadwal          | 11 dari 40 (fase 1)                             |
 | Kelas kedua (SQL)    | belum dimulai                                   |
-| Working Skills       | **8 dari 8 tuntas**                             |
+| Working Skills       | **8 dari 11** — 3 blok baru                     |
 | Health check         | **43/44 (98%)**                                 |
 
-**Lanjutkan dari:** `Jadwal 60 Hari.md` baris **hari 11** — modul **6.1-6.3**,
-lalu catat di `Progress.md`.
+**Lanjutkan dari:** `Jadwal 60 Hari.md` baris **hari 11** — modul **6.1-6.3**.
 
 **Catatan penting:** modul 6.1-6.3 berisi `if`, `for`, `while` — **sudah dikuasai
 di Backend Journey**. Lewati materinya, langsung kerjakan kuis.
 
 **Yang benar-benar baru di modul 6:** hanya **6.4 Error Handling** dan
 **6.5 Implementasi Flow Control**. Sisanya ulangan.
+
+**Modul 5 selesai 2026-12-05.** Kuis butuh **7 percobaan**: 68%, 75, 87, 75, 81, 81,
+lalu **100%**. Progres materi 44 dari 111 (39%).
 
 ---
 
@@ -88,6 +90,46 @@ menggantung dihitung sebagai utang.
 
 Kuis Dicoding itu **pilihan ganda**. Lulus kuis tidak berarti bisa menulis kode.
 Karena itu gerbang Journey tetap wajib.
+
+---
+
+## Kurikulum Journey TIDAK BOLEH DIPOTONG — dikunci 2026-12-05
+
+Keputusan learner:
+
+> *"jangan mengubah kurikulum kita. Jika kita sudah belajar di Dicoding, kurikulum akan
+> tetap kita pelajari walaupun di Dicoding aku juga belajar. Itu akan menjadi bahan
+> belajarku untuk paham."*
+
+### Artinya
+
+| Situasi                  | Yang dilakukan                    |
+|--------------------------|-----------------------------------|
+| Dicoding ajarkan topik X | Journey tetap ajarkan, enam level |
+| Topik terasa mudah       | jangan lewati gerbang Journey     |
+| Journey ajarkan topik Y  | Dicoding modul Y boleh dilewati   |
+
+**Arahnya satu: yang boleh dilewati adalah modul Dicoding, bukan materi Journey.**
+
+### Kenapa
+
+| Alasan                  | Penjelasan                           |
+|-------------------------|--------------------------------------|
+| Kuis pilihan ganda      | tidak buktikan bisa menulis kode     |
+| Dicoding tanpa gerbang  | tidak ada VERIFY, EXPLAIN, WRITE     |
+| Pengulangan disengaja   | dua sudut pandang, bukan buang waktu |
+| Journey yang menentukan | target magang, bukan sertifikat      |
+
+### Yang TIDAK boleh terjadi
+
+| Jangan                                            | Kenapa                               |
+|---------------------------------------------------|--------------------------------------|
+| Hapus konsep Journey karena "sudah di Dicoding"   | Journey punya gerbang                |
+| Tandai lulus karena kuis Dicoding                 | bukti berbeda                        |
+| Memotong level gerbang jadi 3 karena "sudah tahu" | enam level itu syarat, bukan pilihan |
+
+**Satu-satunya yang boleh dilewati: modul Dicoding yang materinya sudah tuntas di
+Journey.** Bukan sebaliknya.
 
 ---
 
