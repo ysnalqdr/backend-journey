@@ -28,9 +28,9 @@
         "Membaca kode asing"
       ],
       "status": "selesai",
-      "terakhir": "2026-11-15",
+      "terakhir": "2026-12-05",
       "catatan": "Selesai 2026-11-15. 8/8 output benar. Yang meleset: alasan belum bisa dipertahankan, asal data belum, valid tidak dipakai terlewat.",
-      "recheck_berikut": "2026-11-19",
+      "recheck_berikut": "2026-12-09",
       "level": 1,
       "hari_sejak": 19
     },
@@ -62,9 +62,9 @@
         "Menilai desain, bukan cuma sintaks"
       ],
       "status": "selesai",
-      "terakhir": "2026-11-21",
+      "terakhir": "2026-12-05",
       "catatan": "Selesai 2026-11-21. D1 diskonPersen ditimpa (240000 vs 210000), D2 promo selain HEMAT tidak dikenali (300000, tanpa error/log), F1 diskonPersen tidak dibatasi (150 -> tercetak 'gratis', bukan -150000), N2 potongan tanpa satuan. Satu false positive: mengusulkan ganti nama totalPesanan padahal sudah dinyatakan bukan masalah. Cacat soal: kunci N1 bertentangan dengan daftar bukan-masalah.",
-      "recheck_berikut": "2026-11-25",
+      "recheck_berikut": "2026-12-09",
       "level": 1,
       "hari_sejak": 13
     },

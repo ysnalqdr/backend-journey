@@ -81,6 +81,43 @@ if (hargaAkhir < 0) {
 
 ---
 
+## Re-check 2026-12-05 — soal berbeda
+
+Re-check pertama (5 Des) memakai kode berbeda: voucher `DISKON50`, `pelangganBaru`, total
+`400000`. Empat masalah, tiga di antaranya **ketiadaan**.
+
+**Percobaan 1:** learner menemukan **1 dari 4** (yang ditimpa). Tiga terlewat karena
+semuanya berbentuk "tidak ada": tidak ada `else`, tidak ada `if` pembatas, tidak ada kata
+satuan.
+
+Assistant lalu mengarang soal tambahan (`bayar()`) — **learner menolak**, dan itu benar.
+Soal yang tidak ada di repo tidak bisa diverifikasi. Dicatat sebagai INSTAN ke-11.
+
+**Percobaan 2:** kembali ke soal **asli** dari file ini. Learner mencari sendiri di
+`Experiment/6.js` dan menjawab ulang. Hasil:
+
+| #   | Masalah                               |     |
+|-----|---------------------------------------|-----|
+| 1   | `diskonPersen` ditimpa                | ✅   |
+| 2   | voucher lain tidak ditangani          | ✅   |
+| 3   | `diskonPersen` tidak dibatasi         | ✅   |
+| 4   | `potongan` -> `potonganRupiah`        | ✅   |
+| 5   | `pelangganBaru` -> `adaPelangganBaru` | ✅   |
+
+**Lulus 5 dari 5.**
+
+**Yang menarik dari percobaan 2:** saat ditanya `diskonPersen = 150`, learner awalnya
+menjawab `potongan = 60000` dan `totalBayar = 340000` — memakai angka `15` dari kode
+sebelumnya, bukan `150`. Tapi dia menjawab `gratis` untuk output, dan **dua jawabannya
+bertentangan**. Setelah diminta menghitung ulang, hasilnya `600000` dan `-200000`.
+
+Pelajaran: jawaban yang saling bertentangan adalah **petunjuk** bahwa ada yang salah —
+dan learner menemukannya sendiri setelah ditanya, bukan diberi tahu.
+
+**Re-check berikutnya:** 2026-12-09
+
+---
+
 ## Format jawaban
 
 ```
