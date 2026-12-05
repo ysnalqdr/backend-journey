@@ -10,11 +10,17 @@
 | **Modul berikutnya** | **6 — Sang Pengatur Program (6.1-6.3)**         |
 | Hari jadwal          | 11 dari 40 (fase 1)                             |
 | Kelas kedua (SQL)    | belum dimulai                                   |
+| Working Skills       | **8 dari 8 tuntas**                             |
+| Health check         | **43/44 (98%)**                                 |
 
-**Lanjutkan dari:** `Jadwal 60 Hari.md` baris **hari 11**, lalu catat di `Progress.md`.
+**Lanjutkan dari:** `Jadwal 60 Hari.md` baris **hari 11** — modul **6.1-6.3**,
+lalu catat di `Progress.md`.
 
 **Catatan penting:** modul 6.1-6.3 berisi `if`, `for`, `while` — **sudah dikuasai
 di Backend Journey**. Lewati materinya, langsung kerjakan kuis.
+
+**Yang benar-benar baru di modul 6:** hanya **6.4 Error Handling** dan
+**6.5 Implementasi Flow Control**. Sisanya ulangan.
 
 ---
 
