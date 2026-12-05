@@ -1311,6 +1311,40 @@ perlu diminta. Itu yang paling sulit dan paling sering dilanggar.
 
 ---
 
+## 2026-12-05 — dua re-check selesai
+
+| Item                  | Hasil         |
+|-----------------------|---------------|
+| Re-check `reading-01` | **lulus** 6/6 |
+| Re-check `review-01`  | **lulus** 5/5 |
+| Commit                | 2             |
+
+**`reading-01`:** soal berbeda (parkir, bukan tiket). Learner menjawab 6/6. Temuan
+tambahan: dia menunjuk baris `valid` sebagai titik rapuh — dan setelah diperiksa, `valid`
+**dihitung tapi tidak pernah dipakai** (dead store).
+
+**`review-01`:** percobaan 1 hanya **1 dari 4** — tiga yang terlewat semuanya berbentuk
+"tidak ada" (tidak ada `else`, tidak ada `if` pembatas, tidak ada kata satuan).
+Percobaan 2 kembali ke soal asli, learner mencari sendiri di `Experiment/6.js`, hasil
+**5 dari 5**.
+
+**Kesalahan assistant hari ini:**
+
+1. **INSTAN ke-11** — mengarang soal `bayar()` yang tidak ada di repo. Learner menolak,
+   dan itu benar. Aturan baru: soal wajib berasal dari file yang ada.
+2. **INSTAN ke-12** — dua artefak dalam satu commit, melanggar #51. Learner yang
+   mengoreksi. Commit dipecah.
+
+**Pelajaran dari learner:** saat ditanya `diskonPersen = 150`, dia menjawab
+`potongan = 60000` dan `totalBayar = 340000` tapi output `gratis`. Dua jawaban
+**bertentangan**, dan dia tidak sadar sampai ditanya. Jawaban yang tidak cocok satu sama
+lain adalah petunjuk adanya kesalahan.
+
+**`commit hari ini 2, di bawah batas 3` (aturan #53).** Alasannya: sesi ini dipakai untuk
+dua re-check yang masing-masing butuh satu artefak.
+
+---
+
 ## Rencana sesi berikutnya
 
 **2026-11-15 — belum dikerjakan**
