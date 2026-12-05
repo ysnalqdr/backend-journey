@@ -1,5 +1,23 @@
 # Course/Dicoding
 
+## POSISI SEKARANG — 2026-12-05
+
+| Item                 | Nilai                                           |
+|----------------------|-------------------------------------------------|
+| Progres materi       | **44 / 111 (39%)**                              |
+| Modul selesai        | 1, 2, 3, 4, 5                                   |
+| **Modul terakhir**   | **5 — Bukan Sembarang Data (10/10, kuis 100%)** |
+| **Modul berikutnya** | **6 — Sang Pengatur Program (6.1-6.3)**         |
+| Hari jadwal          | 11 dari 40 (fase 1)                             |
+| Kelas kedua (SQL)    | belum dimulai                                   |
+
+**Lanjutkan dari:** `Jadwal 60 Hari.md` baris **hari 11**, lalu catat di `Progress.md`.
+
+**Catatan penting:** modul 6.1-6.3 berisi `if`, `for`, `while` — **sudah dikuasai
+di Backend Journey**. Lewati materinya, langsung kerjakan kuis.
+
+---
+
 Kelas Dicoding dari program **Bangun Negeri (DBN) 2026**, dikerjakan berdampingan
 dengan Backend Journey.
 
