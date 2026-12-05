@@ -111,3 +111,30 @@ Pilih **satu** dan jelaskan hasilnya:
 | memikirkan input tidak normal           | 3          |
 | melihat logika yang saling menimpa      | 4          |
 | menilai kualitas nama                   | 5          |
+
+---
+
+## Re-check 2026-12-05 — soal berbeda
+
+Kode berbeda, domain berbeda (parkir, bukan tiket). Kemampuan yang diuji sama: membaca kode
+asing level 1.
+
+| #   | Yang diuji                            | Hasil                    |
+|-----|---------------------------------------|--------------------------|
+| 1   | dua `if` terpisah, yang kedua menimpa | ✅                        |
+| 2   | hitung `subtotal`                     | ✅ `15000`                |
+| 3   | hitung `total`                        | ✅ `12000`                |
+| 4   | ternary                               | ✅ `parkir sebentar`      |
+| 5   | ubah kondisi, hitung ulang            | ✅ `13500`                |
+| 6   | titik paling rapuh                    | ✅ `Number()` dan `valid` |
+
+**Lulus 6 dari 6.**
+
+**Temuan tambahan learner:** dia menunjuk baris `valid` sebagai titik rapuh. Setelah
+diperiksa, `valid` **dihitung tapi tidak pernah dipakai** — tidak ada `if (valid)` di
+mana pun. Jadi kalau `tarif` = `NaN`, program tetap menghitung dan mencetak `NaN`, tanpa
+menghentikan apa pun.
+
+Itu **dead store**: variabel yang diisi tapi tidak dipakai untuk apa pun.
+
+**Re-check berikutnya:** 2026-12-09
