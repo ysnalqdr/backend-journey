@@ -33,11 +33,11 @@ bukan di kepala.
 | 3    | 24 Nov  | 4.5             | lulus | return value, baca dua kali      |
 | 4    | 24 Nov  | 4.6-4.7         | lulus | function expression, arrow       |
 | 5    | 24 Nov  | 4.8-4.11        | lulus | rangkuman + kuis                 |
-| 6    | 24 Nov  | 5.1             | mulai | object — sedang dikerjakan       |
-| 7    |         | 5.2             |       |                                  |
-| 8    |         | 5.3-5.4         |       |                                  |
-| 9    |         | 5.5-5.7         |       |                                  |
-| 10   |         | 5.8-5.10        |       |                                  |
+| 6    | 24 Nov  | 5.1             | lulus | object                           |
+| 7    | 5 Des   | 5.2             | lulus | array, push, splice, shift, pop  |
+| 8    | 5 Des   | 5.3-5.4         | lulus | map dan set                      |
+| 9    | 5 Des   | 5.5-5.7         | lulus | spread dan rest operator         |
+| 10   | 5 Des   | 5.8-5.10        | lulus | kuis coding + kuis modul, 100%   |
 | 11   |         | 6.1-6.3         |       |                                  |
 | 12   |         | 6.4-6.5         |       |                                  |
 | 13   |         | 6.6-6.9         |       |                                  |
@@ -68,6 +68,10 @@ bukan di kepala.
 | 38   |         | 12.2 ujian      |       |                                  |
 | 39   |         | 13.1 submission |       |                                  |
 | 40   |         | cadangan        |       |                                  |
+
+**Modul 5 selesai 2026-12-05.** Kuis modul butuh 7 percobaan:
+68% (tidak lulus), lalu 75, 87, 75, 81, 81, dan akhirnya **100%**.
+Progres materi saat itu: 44 dari 111 (39%).
 
 ---
 
