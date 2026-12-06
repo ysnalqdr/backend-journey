@@ -822,26 +822,38 @@ if (dirty) {
     }
 }
 
-// ---------- 27. Setiap level EXPLAIN menunjuk file review ----------
+// ---------- 27. Setiap level EXPLAIN punya tugas ----------
+// CATATAN 2026-12-06: dulu pemeriksaan ini menuntut baris
+//   // Tulis komentarmu di Working Skills/Review/XX.md
+// Learner menolak: "buat apa aku tanya? ribet beda file". Tugasnya sudah ada
+// di file .js itu sendiri — penunjuk ke file lain hanya menyuruh pindah tempat.
+//
+// Sekarang yang diperiksa: blok EXPLAIN punya daftar tugas bernomor.
 {
-    const dir = "Phase 1 Foundation/1 Week/01_Js Basic/Exercises";
-    const files = fs.existsSync(path.join(ROOT, dir))
-        ? fs.readdirSync(path.join(ROOT, dir)).filter((f) => f.endsWith(".js"))
-        : [];
+    const dirs = [
+        "Phase 1 Foundation/1 Week/01_Js Basic/Exercises",
+        "Phase 1 Foundation/1 Week/02_Function Scope/Exercises",
+    ];
 
     const hilang = [];
     let diperiksa = 0;
 
-    for (const f of files) {
-        const src = fs.readFileSync(path.join(ROOT, dir, f), "utf8");
-        if (!src.includes("//!GERBANG: EXPLAIN") && !src.includes("=== EXPLAIN ===")) continue;
-        diperiksa++;
+    for (const dir of dirs) {
+        const full = path.join(ROOT, dir);
+        if (!fs.existsSync(full)) continue;
+        for (const f of fs.readdirSync(full).filter((x) => x.endsWith(".js"))) {
+            const src = fs.readFileSync(path.join(full, f), "utf8");
+            const i = src.indexOf("//!GERBANG: EXPLAIN");
+            if (i < 0) continue;
+            diperiksa++;
 
-        const m = src.match(/Working Skills\/Review\/([^"\n]+\.md)/);
-        if (!m) {
-            hilang.push(`${f}: EXPLAIN tidak menunjuk file review`);
-        } else if (!exists(`Working Skills/Review/${m[1]}`)) {
-            hilang.push(`${f}: file review tidak ada (${m[1]})`);
+            const blok = src.slice(i);
+            // harus ada "Tugas:" dan minimal dua butir bernomor
+            const adaTugas = /\/\/\s*Tugas:/.test(blok);
+            const butir = (blok.match(/^\/\/\s*\d+\.\s+\S/gm) || []).length;
+            if (!adaTugas || butir < 2) {
+                hilang.push(`${f}: EXPLAIN tanpa daftar tugas (${butir} butir)`);
+            }
         }
     }
 
@@ -850,7 +862,7 @@ if (dirty) {
     } else if (hilang.length) {
         hilang.forEach((h) => warn(h));
     } else {
-        ok(`level EXPLAIN: ${diperiksa} file, semua menunjuk file review yang ada`);
+        ok(`level EXPLAIN: ${diperiksa} file, semua punya daftar tugas`);
     }
 }
 

@@ -236,7 +236,6 @@ function hitungTotal() {
 // 2. Kapan rusaknya terjadi?
 // 3. Bagaimana memperbaikinya?
 //
-// Tulis komentarmu di Working Skills/Review/02_Komentar While.md
 // `continue` di baris `if (i === 5)` melompat ke atas sebelum `i++` sempat jalan, jadi saat `i` mencapai 5 nilainya tidak pernah bertambah dan loop berputar selamanya di 5.
 // Perbaikannya: tambahkan `i++` di dalam `if` sebelum `continue`, dan bungkus dengan kurung kurawal supaya `continue` tidak jalan di putaran lain.
 // **Catatan:** perbaikan pertama yang ditulis learner membungkus `if` tanpa `{ }`, sehingga `continue` jalan di setiap putaran dan loop berhenti di `i = 1`, bukan `5`.

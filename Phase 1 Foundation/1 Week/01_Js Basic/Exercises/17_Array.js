@@ -208,6 +208,5 @@ const rata = total / nilai.length;
 // 2. Apa yang terjadi kalau array kosong?
 // 3. Apakah itu error?
 //
-// Tulis komentarmu di Working Skills/Review/06_Komentar Array.md
 // Kode ini menjumlahkan semua isi `nilai` lalu membaginya dengan jumlah elemen, jadi untuk `[80, 90, 70]` hasilnya **80**.
 // Yang rapuh: kalau `nilai` kosong, `total` tetap `0` dan `nilai.length` juga `0`, sehingga `0 / 0` menghasilkan **`NaN`** — bukan error, tapi angka yang tidak bisa dipakai.

@@ -206,6 +206,5 @@ for (let i = 1; i <= 5; i++) {
 // 2. Berapa hasil akhirnya?
 // 3. Kenapa total harus di luar loop?
 //
-// Tulis komentarmu di Working Skills/Review/04_Komentar For.md
 // Kode ini menghitung `i * 5` di setiap putaran lalu mengakumulasikannya ke `total`, jadi hasil akhirnya `5 + 10 + 15` = **30**.
 // `total` harus dideklarasikan di luar loop karena kalau ditulis di dalam, variabelnya dibuat baru setiap putaran sehingga nilai putaran sebelumnya ter-reset dan hanya putaran terakhir yang tersisa.

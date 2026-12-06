@@ -180,7 +180,6 @@ if (pesanan.diskon) {
 // 2. Apa yang terjadi kalau diskon berisi 10?
 // 3. Kenapa hasilnya salah padahal tidak error?
 //
-// Tulis komentarmu di Working Skills/Review/07_Komentar Object.md
 // Kode ini mengalikan `harga` dengan `jumlah` untuk mendapat total, lalu memeriksa apakah ada `diskon`.
 // Untuk data ini hasilnya **16000000**.
 // Yang rapuh: `diskon` dipakai sebagai **angka rupiah** langsung, bukan sebagai **persen**.

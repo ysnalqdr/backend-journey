@@ -221,6 +221,5 @@ function tarik(jumlah) {
 // 1. Apa yang terjadi saat tarik(200) dipanggil?
 // 2. Kenapa fungsi ini berbahaya?
 // 3. Bagaimana memperbaikinya supaya tidak mengubah variabel luar?
-//
-// Tulis komentarmu di Working Skills/Review/08_Komentar Scope.md
+
 // Jawaban:
