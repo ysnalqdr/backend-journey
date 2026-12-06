@@ -6,7 +6,7 @@
 Jawaban dipindah dari file latihan supaya `.js` bersih. Jawaban yang
 pernah salah tetap disimpan, sesuai README #10.
 
-## `13_While.js` — 10 dari 11 terjawab
+## `13_While.js` — 15 dari 16 terjawab
 
 - **E1** Akumulasi dengan while.
   - Jawabanku: 15
@@ -30,6 +30,17 @@ pernah salah tetap disimpan, sesuai README #10.
   - Jawabanku: 6
 - **E1** Tulis komentar review untuk kode ini.
   - Jawabanku: jawab
+
+- **B1** while yang sama dengan for, 1 sampai 6. Berapa totalnya?
+  - Jawabanku: 21
+- **B2** Kondisi salah sejak awal (i=7, i>10). Berapa putaran?
+  - Jawabanku: 0
+- **B3** Tiap putaran menambah i * 10, i 1 sampai 4.
+  - Jawabanku: 100
+- **B4** Urutan i++ dulu baru total += i, i 1 sampai 5.
+  - Jawabanku: 20
+- **B5** while (i) berhenti saat i = 0. i mulai 6, langkah -2.
+  - Jawabanku: 3
 
 ## `14_DoWhile.js` — 8 dari 9 terjawab
 
