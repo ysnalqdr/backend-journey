@@ -11,7 +11,6 @@
     } while (i < 3);
 
     console.log(deret);
-    // Jawaban:
 }
 
 // E2 Soal 2 kondisi gagal sejak awal, tapi badan tetap jalan
@@ -25,7 +24,6 @@
     } while (i < 5);
 
     console.log(jalan);
-    // Jawaban:
 }
 
 // E3 Soal 3 akumulasi
@@ -39,7 +37,6 @@
     } while (i <= 4);
 
     console.log(total);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: do...while vs while
@@ -54,7 +51,6 @@
     } while (i < 50);
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // M2 Soal 5 sama seperti while, tapi pakai do...while
@@ -68,7 +64,6 @@
     } while (i <= 5);
 
     console.log(total);
-    // Jawaban:
 }
 
 // M3 Soal 6 break di tengah do...while
@@ -83,7 +78,6 @@
     } while (i <= 10);
 
     console.log(total);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: do...while dengan logika lain
@@ -103,7 +97,6 @@
     } while (n !== 1);
 
     console.log(langkah);
-    // Jawaban:
 }
 
 // H2 Soal 8 dua kondisi di while, salah satunya soal total
@@ -118,7 +111,6 @@
 
     console.log(total);
     console.log(i);
-    // Jawaban:
 }
 
 //!GERBANG: EASY
@@ -134,7 +126,6 @@
     } while (i <= 6);
 
     console.log(deret);
-    // Jawaban:
 }
 
 // Easy Soal 10 do...while yang berhenti karena isi variabel
@@ -149,7 +140,6 @@
 
     console.log(hari);
     console.log(saldo);
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -173,7 +163,6 @@
 
     console.log(hitungWhile);
     console.log(hitungDo);
-    // Jawaban:
 }
 
 // Medium Soal 12 do...while dengan i++ di awal badan
@@ -187,7 +176,6 @@
     } while (i <= 4);
 
     console.log(total);
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -199,7 +187,6 @@
     // do {
     //     console.log(i);
     // } while (i <= 5);
-    // Jawaban:
 }
 
 // Hard Soal 14 do...while dengan dua variabel yang berubah bersamaan
@@ -217,7 +204,6 @@
     console.log(a);
     console.log(b);
     console.log(putaran);
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -233,8 +219,6 @@ console.log(hasil);
 // Mulai dari 2, naik 4, berhenti saat nilainya melebihi n.
 // n = 14 hasilnya [2, 6, 10, 14]. n = 3 hasilnya [2].
 // n = 0 hasilnya [2] — do...while selalu jalan sekali.
-// Jawaban:
-
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "cetak angka 1 sampai 3".
@@ -244,8 +228,6 @@ do {
     angka++;
 } while (angka < 1);
 // Berapa baris yang tercetak, dan apa isinya?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -256,5 +238,11 @@ function cetakDeret() {
         i += 2;
     } while (i <= 6);
 }
+//
+// Tugas:
+// 1. Berapa baris yang tercetak?
+// 2. Apa bedanya dengan while biasa?
+// 3. Kapan kode ini berbahaya?
+//
 // Tulis komentarmu di Working Skills/Review/09_Komentar DoWhile.md
 // Jawaban:

@@ -11,7 +11,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // E2 Soal 2 isi array
@@ -25,7 +24,6 @@
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 // E3 Soal 3 batas loop dalam memakai i
@@ -39,7 +37,6 @@
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: break dan variabel di loop dalam
@@ -56,7 +53,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // M2 Soal 5 break yang memakai hasil kali
@@ -71,7 +67,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // M3 Soal 6 variabel penampung di dalam loop dalam
@@ -83,7 +78,6 @@
         }
         console.log(total);
     }
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: continue dan ternary di loop dalam
@@ -100,7 +94,6 @@
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 // H2 Soal 8 ternary di loop dalam
@@ -114,7 +107,6 @@
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 //!GERBANG: EASY
@@ -130,7 +122,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // Easy Soal 10 nested dengan langkah 2 di loop dalam
@@ -144,7 +135,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -161,7 +151,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // Medium Soal 12 variabel total di luar dua loop
@@ -175,7 +164,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -189,7 +177,6 @@
         }
         console.log(baris);
     }
-    // Jawaban:
 }
 
 // Hard Soal 14 nested dengan break bersyarat di kedua loop
@@ -205,7 +192,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -221,8 +207,6 @@ for (let i = 1; i <= 3; i++) {
 }
 console.log(hasil);
 // n = 3 hasilnya ["*1", "**2", "***3"]. n = 1 hasilnya ["*1"]. n = 0 hasilnya [].
-// Jawaban:
-
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "hitung total putaran nested 3 x 4".
@@ -234,8 +218,6 @@ for (let i = 1; i <= 3; i++) {
 }
 console.log(hitung);
 // Berapa hasilnya, dan apakah itu yang dimaksud?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -248,5 +230,13 @@ function isiGrid() {
     }
     return hasil;
 }
+//
+// Tugas:
+// 1. Berapa isi array hasil?
+// 2. Kenapa j kembali ke 1 setiap putaran luar?
+// 3. Apakah ada bug?
+//
 // Tulis komentarmu di Working Skills/Review/03_Komentar Nested.md
-// Jawaban:
+// Kode ini benar, tidak ada bug.
+// Dia mencetak semua pasangan `i` dan `j` sebagai teks: `"1-1" "1-2" "1-3" "2-1" "2-2" "2-3" "3-1" "3-2" "3-3"`, jadi total isi `hasil` ada 9.
+// Saat `i` naik ke 2, `j` kembali menghitung dari `j1` lalu `j2` dan seterusnya, karena `let j = 1` ditulis di dalam loop luar sehingga `j` dibuat baru setiap putaran.

@@ -9,7 +9,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // E2 Soal 2 mundur dengan langkah 4
@@ -21,7 +20,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // E3 Soal 3 perubahan berlipat, dikali 3
@@ -33,7 +31,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: batas dan variabel
@@ -48,7 +45,6 @@
     }
 
     console.log(keluar);
-    // Jawaban:
 }
 
 // M2 Soal 5 variabel penampung ditulis ulang di dalam loop
@@ -60,7 +56,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // M3 Soal 6 continue pada putaran tertentu
@@ -73,7 +68,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: break, continue, ternary
@@ -89,7 +83,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // H2 Soal 8 ternary di dalam loop
@@ -101,7 +94,6 @@
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 //!GERBANG: EASY
@@ -119,7 +111,6 @@
     }
 
     console.log(totalA - totalB);
-    // Jawaban:
 }
 
 // Easy Soal 10 i mulai 1, dikali 2 terus, selama di bawah 50
@@ -130,7 +121,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -142,7 +132,6 @@
     for (let i = 0; i <= angka.length; i++) {
         console.log(angka[i]);
     }
-    // Jawaban:
 }
 
 // Medium Soal 12 total di dalam loop menutupi total di luar
@@ -154,7 +143,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -171,7 +159,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // Hard Soal 14 jumlahkan hanya yang ganjil, tapi berhenti di kelipatan 5
@@ -185,7 +172,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -197,8 +183,6 @@ for (let i = 1; i <= 7; i++) {
 }
 console.log(totalN);
 // n = 7 hasilnya 28. n = 1 hasilnya 1. n = 0 hasilnya 0.
-// Jawaban:
-
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "jumlahkan semua isi array".
@@ -209,8 +193,6 @@ for (let i = 1; i <= angka16.length; i++) {
 }
 console.log(total16);
 // Ada dua hal salah. Berapa hasil sebenarnya?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -218,5 +200,12 @@ let totalE = 0;
 for (let i = 1; i <= 5; i++) {
     totalE += i * i;
 }
+//
+// Tugas:
+// 1. Apa yang dihitung kode ini?
+// 2. Berapa hasil akhirnya?
+// 3. Kenapa total harus di luar loop?
+//
 // Tulis komentarmu di Working Skills/Review/04_Komentar For.md
-// Jawaban:
+// Kode ini menghitung `i * 5` di setiap putaran lalu mengakumulasikannya ke `total`, jadi hasil akhirnya `5 + 10 + 15` = **30**.
+// `total` harus dideklarasikan di luar loop karena kalau ditulis di dalam, variabelnya dibuat baru setiap putaran sehingga nilai putaran sebelumnya ter-reset dan hanya putaran terakhir yang tersisa.
