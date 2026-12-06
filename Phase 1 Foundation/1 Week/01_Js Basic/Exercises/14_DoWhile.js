@@ -1,6 +1,6 @@
 //!BELAJAR KONSEP 1: badan jalan minimal sekali
 
-// E1 Soal 1 do...while biasa
+// Konsep soal 1 do...while biasa
 {
     let i = 0;
     const deret = [];
@@ -13,7 +13,7 @@
     console.log(deret);
 }
 
-// E2 Soal 2 kondisi gagal sejak awal, tapi badan tetap jalan
+// Konsep soal 2 kondisi gagal sejak awal, tapi badan tetap jalan
 {
     let i = 10;
     let jalan = 0;
@@ -26,7 +26,7 @@
     console.log(jalan);
 }
 
-// E3 Soal 3 akumulasi
+// Konsep soal 3 akumulasi
 {
     let i = 1;
     let total = 0;
@@ -41,7 +41,7 @@
 
 //!BELAJAR KONSEP 2: do...while vs while
 
-// M1 Soal 4 kondisi salah sejak awal, tapi badan jalan sekali
+// Konsep soal 1 kondisi salah sejak awal, tapi badan jalan sekali
 {
     let i = 100;
     let hitung = 0;
@@ -53,7 +53,7 @@
     console.log(hitung);
 }
 
-// M2 Soal 5 sama seperti while, tapi pakai do...while
+// Konsep soal 2 sama seperti while, tapi pakai do...while
 {
     let i = 1;
     let total = 0;
@@ -66,7 +66,7 @@
     console.log(total);
 }
 
-// M3 Soal 6 break di tengah do...while
+// Konsep soal 3 break di tengah do...while
 {
     let i = 1;
     let total = 0;
@@ -82,7 +82,7 @@
 
 //!BELAJAR KONSEP 3: do...while dengan logika lain
 
-// H1 Soal 7 deret Collatz, berhenti saat angka jadi 1
+// Konsep soal 1 deret Collatz, berhenti saat angka jadi 1
 {
     let n = 6;
     let langkah = 0;
@@ -99,7 +99,7 @@
     console.log(langkah);
 }
 
-// H2 Soal 8 dua kondisi di while, salah satunya soal total
+// Konsep soal 2 dua kondisi di while, salah satunya soal total
 {
     let i = 1;
     let total = 0;
@@ -115,7 +115,7 @@
 
 //!GERBANG: EASY
 
-// Easy Soal 9 do...while dengan langkah 2
+// Easy 1 do...while dengan langkah 2
 {
     let i = 0;
     const deret = [];
@@ -128,7 +128,7 @@
     console.log(deret);
 }
 
-// Easy Soal 10 do...while yang berhenti karena isi variabel
+// Easy 2 do...while yang berhenti karena isi variabel
 {
     let saldo = 50;
     let hari = 0;
@@ -144,7 +144,7 @@
 
 //!GERBANG: MEDIUM
 
-// Medium Soal 11 kenapa hasil do...while beda dengan while di sini?
+// Medium 1 kenapa hasil do...while beda dengan while di sini?
 {
     let i = 10;
     let hitungWhile = 0;
@@ -165,7 +165,7 @@
     console.log(hitungDo);
 }
 
-// Medium Soal 12 do...while dengan i++ di awal badan
+// Medium 2 do...while dengan i++ di awal badan
 {
     let i = 1;
     let total = 0;
@@ -180,7 +180,7 @@
 
 //!GERBANG: HARD
 
-// Hard Soal 13 do...while yang tidak pernah berhenti kalau salah tulis
+// Hard 1 do...while yang tidak pernah berhenti kalau salah tulis
 {
     // Tidak dijalankan. Baca saja.
     // let i = 1;
@@ -189,7 +189,7 @@
     // } while (i <= 5);
 }
 
-// Hard Soal 14 do...while dengan dua variabel yang berubah bersamaan
+// Hard 2 do...while dengan dua variabel yang berubah bersamaan
 {
     let a = 10;
     let b = 0;
@@ -219,6 +219,7 @@ console.log(hasil);
 // Mulai dari 2, naik 4, berhenti saat nilainya melebihi n.
 // n = 14 hasilnya [2, 6, 10, 14]. n = 3 hasilnya [2].
 // n = 0 hasilnya [2] — do...while selalu jalan sekali.
+
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "cetak angka 1 sampai 3".
@@ -228,6 +229,7 @@ do {
     angka++;
 } while (angka < 1);
 // Berapa baris yang tercetak, dan apa isinya?
+
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini

@@ -1,13 +1,13 @@
 //!BELAJAR KONSEP 1: for dasar
 
-// Soal 1 i dari 0 sampai 3
+// Konsep soal 1 i dari 0 sampai 3
 {
     for (let i = 0; i < 4; i++) {
         console.log(i);
     }
 }
 
-// Soal 2 i dari 1 sampai 4. Bedanya dengan soal 1?
+// Konsep soal 2 i dari 1 sampai 4. Bedanya dengan soal 1?
 {
     for (let i = 1; i <= 4; i++) {
         console.log(i);
@@ -16,7 +16,7 @@
 
 //!BELAJAR KONSEP 2: while dan do...while
 
-// Soal 3 while dengan langkah -2
+// Konsep soal 1 while dengan langkah -2
 {
     let i3 = 5;
 
@@ -26,7 +26,7 @@
     }
 }
 
-// Soal 4 while yang kondisinya salah sejak awal
+// Konsep soal 2 while yang kondisinya salah sejak awal
 {
     let i4 = 10;
     let jalan = 0;
@@ -38,7 +38,7 @@
     console.log(jalan);
 }
 
-// Soal 5 do...while yang kondisinya salah sejak awal
+// Konsep soal 3 do...while yang kondisinya salah sejak awal
 {
     let i5 = 10;
     let jalan = 0;
@@ -52,7 +52,7 @@
 
 //!BELAJAR KONSEP 3: break dan continue
 
-// Soal 6 continue di i = 2, break di i = 4
+// Konsep soal 1 continue di i = 2, break di i = 4
 {
     for (let i = 0; i < 5; i++) {
         if (i === 2) continue;
@@ -61,7 +61,7 @@
     }
 }
 
-// Soal 7 nested 2 x 2
+// Konsep soal 2 nested 2 x 2
 {
     for (let i = 1; i <= 2; i++) {
         for (let j = 1; j <= 2; j++) {
@@ -70,14 +70,14 @@
     }
 }
 
-// Soal 8 i dari 0 sampai 3 dengan <=
+// Konsep soal 3 i dari 0 sampai 3 dengan <=
 {
     for (let i = 0; i <= 3; i++) {
         console.log(i);
     }
 }
 
-// Soal 9 nested dengan break di loop dalam
+// Konsep soal 4 nested dengan break di loop dalam
 {
     for (let i = 1; i <= 3; i++) {
         for (let j = 1; j <= 3; j++) {
@@ -89,7 +89,7 @@
 
 //!BELAJAR KONSEP 4: if di dalam loop
 
-// Soal 10 cetak yang genap saja
+// Konsep soal 1 cetak yang genap saja
 {
     for (let i = 0; i < 10; i++) {
         if (i % 2 === 0) {
@@ -98,7 +98,7 @@
     }
 }
 
-// Soal 11 cara lain cetak yang genap
+// Konsep soal 2 cara lain cetak yang genap
 {
     for (let i = 0; i < 10; i++) {
         if (i % 2 !== 0) continue;
@@ -108,7 +108,7 @@
 
 //!BELAJAR KONSEP 5: loop pada array
 
-// Soal 12 jumlahkan semua harga
+// Konsep soal 1 jumlahkan semua harga
 {
     const daftarHarga = [50000, 75000, 120000];
     let totalHarga = 0;
@@ -120,7 +120,7 @@
     console.log(totalHarga);
 }
 
-// Soal 13 loop mundur, tiap nilai dikali 2
+// Konsep soal 2 loop mundur, tiap nilai dikali 2
 {
     for (let i = 3; i > 0; i--) {
         console.log(i * 2);
@@ -129,7 +129,7 @@
 
 //!BELAJAR KONSEP 6: akumulasi
 
-// Soal 14 jumlahkan 1 sampai 4
+// Konsep soal 1 jumlahkan 1 sampai 4
 {
     let total = 0;
 
@@ -140,7 +140,7 @@
     console.log(total);
 }
 
-// Soal 15 nested dengan continue saat j === i
+// Konsep soal 2 nested dengan continue saat j === i
 {
     let hitung = 0;
 

@@ -1,6 +1,6 @@
 //!BELAJAR KONSEP 1: argumen masuk, satu nilai keluar
 
-// E1 Soal 1 fungsi paling dasar
+// Konsep soal 1 fungsi paling dasar
 {
     function kali(a, b) {
         return a * b;
@@ -11,7 +11,7 @@
     console.log(hasil);
 }
 
-// E2 Soal 2 modulus di dalam fungsi
+// Konsep soal 2 modulus di dalam fungsi
 {
     function sisa(bagi, pembagi) {
         return bagi % pembagi;
@@ -22,7 +22,7 @@
     console.log(x);
 }
 
-// E3 Soal 3 fungsi memanggil fungsi, dipanggil dua kali
+// Konsep soal 3 fungsi memanggil fungsi, dipanggil dua kali
 {
     function dua(x) {
         return x * 2;
@@ -39,7 +39,7 @@
 
 //!BELAJAR KONSEP 2: apa yang KELUAR dari fungsi
 
-// M1 Soal 4 fungsi tanpa return
+// Konsep soal 1 fungsi tanpa return
 {
     function hitung(x) {
         const hasil = x * 3;
@@ -50,7 +50,7 @@
     console.log(a);
 }
 
-// M2 Soal 5 console.log di dalam fungsi
+// Konsep soal 2 console.log di dalam fungsi
 {
     function tampil(x) {
         console.log(x + 10);
@@ -61,7 +61,7 @@
     console.log(b);
 }
 
-// M3 Soal 6 parameter tidak diisi
+// Konsep soal 3 parameter tidak diisi
 {
     function sapa(nama) {
         return "Halo, " + nama;
@@ -74,7 +74,7 @@
 
 //!BELAJAR KONSEP 3: return menghentikan fungsi, parameter itu lokal
 
-// H1 Soal 7 return menghentikan fungsi
+// Konsep soal 1 return menghentikan fungsi
 {
     function cek(n) {
         if (n > 10) {
@@ -91,7 +91,7 @@
     console.log(b);
 }
 
-// H2 Soal 2 parameter dikira variabel global
+// Konsep soal 2 parameter dikira variabel global
 {
 function tambahLima(x) {
 return x + 5;
@@ -106,7 +106,7 @@ console.log(hasil);
 
 //!GERBANG: EASY
 
-// Easy Soal 9 dua fungsi, satu memanggil yang lain
+// Easy 1 dua fungsi, satu memanggil yang lain
 {
     function kuadrat(n) {
         return n * n;
@@ -119,7 +119,7 @@ console.log(hasil);
     console.log(kuadratLaluTambah(4));
 }
 
-// Easy Soal 10 fungsi dengan tiga parameter
+// Easy 2 fungsi dengan tiga parameter
 {
     function rata3(a, b, c) {
         return (a + b + c) / 3;
@@ -130,7 +130,7 @@ console.log(hasil);
 
 //!GERBANG: MEDIUM
 
-// Medium Soal 11 return di tengah, kode setelahnya tidak jalan
+// Medium 1 return di tengah, kode setelahnya tidak jalan
 {
     function cekUmur(umur) {
         if (umur < 17) {
@@ -144,7 +144,7 @@ console.log(hasil);
     console.log(cekUmur(10));
 }
 
-// Medium Soal 12 fungsi mengubah parameter di dalam
+// Medium 2 fungsi mengubah parameter di dalam
 {
     let angka = 10;
 
@@ -159,7 +159,7 @@ console.log(hasil);
 
 //!GERBANG: HARD
 
-// Hard Soal 13 fungsi yang memanggil dirinya sendiri
+// Hard 1 fungsi yang memanggil dirinya sendiri
 {
     function faktorial(n) {
         if (n <= 1) {
@@ -171,7 +171,7 @@ console.log(hasil);
     console.log(faktorial(5));
 }
 
-// Hard Soal 14 return tanpa nilai, lalu dipakai di perhitungan
+// Hard 2 return tanpa nilai, lalu dipakai di perhitungan
 {
     function kosong() {
         return;
@@ -205,6 +205,7 @@ console.log(hitungDiskonSalah(50000, 10));
 console.log(hitungDiskonSalah(50000, 50));
 console.log(hitungDiskonSalah(50000, 0));
 // Outputnya benar untuk persen = 20, tapi ada yang salah
+
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
