@@ -1,7 +1,3 @@
-// Dikerjakan 2026-11-28.
-//
-// Cara pakai: isi `jawab` untuk tiap soal, lalu jalankan.
-
 //!GERBANG: EASY
 
 // Soal 1 length dan indeks

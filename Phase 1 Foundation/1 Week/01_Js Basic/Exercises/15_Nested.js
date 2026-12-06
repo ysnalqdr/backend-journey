@@ -1,5 +1,4 @@
 //!GERBANG: EASY
-console.log("Loop dalam jalan penuh setiap kali loop luar jalan satu kali.");
 
 // Soal 1 hitung total putaran
 {
@@ -84,7 +83,6 @@ console.log("Loop dalam jalan penuh setiap kali loop luar jalan satu kali.");
 }
 
 //!GERBANG: HARD
-console.log("Nested loop digabung dengan ternary, continue, dan akumulasi.");
 
 // Soal 7 continue di loop dalam
 {

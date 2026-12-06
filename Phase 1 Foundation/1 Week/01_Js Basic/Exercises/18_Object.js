@@ -1,7 +1,3 @@
-// Dikerjakan 2026-12-01.
-//
-// Cara pakai: isi `jawab` untuk tiap soal, lalu jalankan.
-
 //!GERBANG: EASY
 
 // Soal 1 titik dan kurung siku
@@ -25,7 +21,7 @@
     const hp = { merek: "Samsung", spek: { ram: 8, storage: 128 } };
 
     console.log(hp.spek.ram);
-    console.log(hp.ram === undefined ? "undefined" : hp.ram);
+    console.log(hp.ram);
 }
 
 // Soal 4 ubah dan tambah
@@ -106,8 +102,7 @@
     console.log(total);
     console.log(jumlahMapel);
     console.log(rata);
-    const h2d = nilai.length === undefined ? "undefined" : nilai.length;
-    console.log(h2d);
+    console.log(nilai.length);
 }
 
 //!GERBANG: WRITE
