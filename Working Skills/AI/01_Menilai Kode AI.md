@@ -2,7 +2,8 @@
 
 **Level:** 1
 **Kemampuan:** menilai kode AI secara kritis
-**Dikerjakan:** -
+**Dikerjakan:** 2026-12-06
+**Hasil:** lulus 5 dari 5
 
 ---
 
@@ -188,3 +189,49 @@ Lima soal ini adalah **lima bug yang paling sering lolos** dari kode AI, karena 
 
 AI tidak menulis kode yang rusak. AI menulis kode yang **kelihatan benar**.
 Yang membedakan engineer dari penyalin adalah bisa melihat bedanya.
+
+---
+
+## Hasil 2026-12-06
+
+| Soal | Bug          | Jawaban learner                 |                     |
+|------|--------------|---------------------------------|---------------------|
+| 1    | salah satuan | `-1900000`, tunjuk `harga * 20` | ✅                   |
+| 2    | off-by-one   | `NaN`, tunjuk `i <= length`     | ✅ setelah dikoreksi |
+| 3    | falsy        | `Stok tersedia`, sebut "falsy"  | ✅                   |
+| 4    | jalur data   | `undefined`, tunjuk `user.nama` | ✅                   |
+| 5    | kasus batas  | `80` dan `NaN`                  | ✅ setelah dikoreksi |
+
+### Yang meleset
+
+**Soal 2a:** dijawab `Infinity`. Seharusnya `NaN`. Learner sudah tahu `0 + undefined`
+= `NaN` dari dua sesi sebelumnya, tapi di sini lupa. `Infinity` muncul dari **pembagian**
+dengan nol, bukan penjumlahan.
+
+**Soal 5a:** dijawab `120`. Seharusnya `80`. Learner menghitung `240 / 2`, bukan `240 / 3`.
+Dan **`80` sudah pernah dia jawab benar** untuk soal yang sama pada 29 November.
+
+**Soal 5d:** learner menjawab *"hanya memanggil fungsinya saja tidak dengan parameternya"* —
+padahal kodenya memanggil dengan parameter. **Dia membaca kode yang tidak ada di layar.**
+
+### Kenapa kejadian terakhir itu penting
+
+Itu **persis** yang diuji blok ini. Bukan "bisa menghitung" — tapi **apakah kamu membaca
+kode yang benar-benar ada**, bukan yang kamu kira ada.
+
+AI menulis kode yang kelihatan benar. Yang membedakan engineer dari penyalin: bisa
+membaca **apa yang tertulis**, bukan **apa yang diharapkan tertulis**.
+
+### Pertanyaan penutup yang membuktikan paham
+
+```javascript
+const nilai = [80, 90, 70];
+let total = 0;
+for (let i = 0; i < nilai.length; i++) total += nilai[i];
+console.log(total / nilai.length);
+```
+
+Dijawab `240`, `3`, `80` — **tiga-tiganya benar**, dan learner memeriksa balik dengan
+perkalian (`80 × 3 = 240`).
+
+**Re-check berikutnya:** 2026-12-10

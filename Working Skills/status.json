@@ -144,9 +144,9 @@
         "Menilai kode AI",
         "Membedakan kode benar dan kode yang kelihatan benar"
       ],
-      "status": "belum",
-      "terakhir": null,
-      "recheck_berikut": null,
+      "status": "selesai",
+      "terakhir": "2026-12-06",
+      "recheck_berikut": "2026-12-10",
       "level": 1,
       "catatan": "Dibuat 2026-12-04. Alasan: Dev Barometer Q2 2026 — 85% junior bilang AI meningkatkan pemahaman, tapi hanya 16% senior yang percaya junior paham kode AI mereka. Lima soal, semuanya jalan tanpa error."
     },
