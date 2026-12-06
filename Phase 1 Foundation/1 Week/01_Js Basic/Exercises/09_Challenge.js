@@ -1,4 +1,3 @@
-//
 // PENTING: file ini TIDAK boleh dijalankan sebelum menjawab.
 
 const sudahMenjawab = false;

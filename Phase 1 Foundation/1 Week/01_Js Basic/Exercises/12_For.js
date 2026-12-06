@@ -71,7 +71,6 @@
 }
 
 //!GERBANG: HARD
-console.log("Menggabung for dengan break, continue, modulus, dan ternary.");
 
 // Soal 7 break dan continue dalam satu loop
 {
