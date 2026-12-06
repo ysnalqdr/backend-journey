@@ -1,6 +1,3 @@
-// 08_Loops.js
-// Hari 4 - loop
-
 // for
 
 for (let i = 0; i < 3; i++) {

@@ -1,5 +1,3 @@
-// 11_BreakContinue.js
-// Hari 4 - break, continue, dan modulus.
 // Dibuat 2026-11-12. Soal dan jawaban, dijalankan untuk memeriksa sendiri.
 // Jawaban salah tidak dihapus, dikoreksi di bawahnya.
 
@@ -10,25 +8,11 @@
 //   i % 2 === 1  -> ganjil
 //   i % 3 === 0  -> kelipatan 3
 
-console.log("=== Modulus ===");
 console.log("7 % 3  =", 7 % 3);
 console.log("9 % 3  =", 9 % 3);
 console.log("10 % 3 =", 10 % 3);
-console.log("");
 
-function periksa(nomor, jawab, benar, satuan) {
-    if (jawab === null) {
-        console.log(nomor + ": belum dijawab");
-    } else if (JSON.stringify(jawab) === JSON.stringify(benar)) {
-        console.log(nomor + ": benar, " + JSON.stringify(benar) + " " + satuan);
-    } else {
-        console.log(nomor + ": salah, jawabanmu " + JSON.stringify(jawab) + ", seharusnya " + JSON.stringify(benar));
-    }
-}
-
-console.log("=== Soal break dan continue ===");
-
-// S1. Berapa nilai total.
+// Soal 1 berapa nilai total
 {
     let total = 0;
 
@@ -37,12 +21,10 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    const jawab = 6;
-
-    periksa("S1", jawab, total, "total");
+    console.log(total);
 }
 
-// S2. Berapa nilai total.
+// Soal 2 berapa nilai total
 {
     let total = 0;
 
@@ -51,12 +33,10 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    const jawab = 12;
-
-    periksa("S2", jawab, total, "total");
+    console.log(total);
 }
 
-// S3. Apa isi array hasil.
+// Soal 3 apa isi array hasil
 {
     const hasil = [];
 
@@ -65,12 +45,10 @@ console.log("=== Soal break dan continue ===");
         hasil.push(i);
     }
 
-    const jawab = [1, 3, 5];
-
-    periksa("S3", jawab, hasil, "array");
+    console.log(hasil);
 }
 
-// S4. Berapa nilai total. Ini yang salah, diulang di akhir sesi.
+// Soal 4 berapa nilai total. Ini yang salah, diulang di akhir sesi
 {
     let total = 0;
 
@@ -79,12 +57,10 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    const jawab = 3;
-
-    periksa("S4", jawab, total, "total");
+    console.log(total);
 }
 
-// S5. Berapa nilai hitung.
+// Soal 5 berapa nilai hitung
 {
     let hitung = 0;
 
@@ -93,12 +69,10 @@ console.log("=== Soal break dan continue ===");
         hitung += i;
     }
 
-    const jawab = 20;
-
-    periksa("S5", jawab, hitung, "hitung");
+    console.log(hitung);
 }
 
-// S6. Apa isi array out. Dua if dalam satu loop.
+// Soal 6 apa isi array out. Dua if dalam satu loop
 {
     const out = [];
 
@@ -108,12 +82,10 @@ console.log("=== Soal break dan continue ===");
         out.push(i);
     }
 
-    const jawab = [1, 3, 4];
-
-    periksa("S6", jawab, out, "array");
+    console.log(out);
 }
 
-// S7. Soal pendek setelah koreksi.
+// Soal 7 soal pendek setelah koreksi
 {
     const hasil = [];
 
@@ -122,12 +94,10 @@ console.log("=== Soal break dan continue ===");
         hasil.push(i);
     }
 
-    const jawab = [1, 2, 4, 5];
-
-    periksa("S7", jawab, hasil, "array");
+    console.log(hasil);
 }
 
-// S8. break dengan % 5.
+// Soal 8 break dengan % 5
 {
     let total = 0;
 
@@ -136,12 +106,10 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    const jawab = 10;
-
-    periksa("S8", jawab, total, "total");
+    console.log(total);
 }
 
-// S9. continue dengan % 3. Ini yang salah.
+// Soal 9 continue dengan % 3. Ini yang salah
 {
     let total = 0;
 
@@ -150,9 +118,7 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    const jawab = 37;
-
-    periksa("S9", jawab, total, "total");
+    console.log(total);
 }
 
 {
@@ -162,13 +128,8 @@ console.log("=== Soal break dan continue ===");
         total += i * 2;
     }
 
-    const jawab = 30;
-
-    periksa("cek", jawab, total, "total");
+    console.log(total);
 }
-
-console.log("");
-console.log("=== Nested loop ===");
 
 {
     let hitung = 0;
@@ -179,9 +140,7 @@ console.log("=== Nested loop ===");
         }
     }
 
-    const jawab = 12;
-
-    periksa("Q1", jawab, hitung, "putaran");
+    console.log(hitung);
 }
 
 {
@@ -193,9 +152,7 @@ console.log("=== Nested loop ===");
         }
     }
 
-    const jawab = ["1-1", "1-2", "1-3", "2-1", "2-2", "2-3"];
-
-    periksa("Q2", jawab, daftar, "array");
+    console.log(daftar);
 }
 
 {
@@ -207,7 +164,5 @@ console.log("=== Nested loop ===");
         }
     }
 
-    const jawab = 10;
-
-    periksa("Q3", jawab, total, "total");
+    console.log(total);
 }

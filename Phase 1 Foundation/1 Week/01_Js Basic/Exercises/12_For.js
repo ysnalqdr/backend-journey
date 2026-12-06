@@ -1,23 +1,6 @@
-// 12_For.js
-// Konsep: for loop. Empat level: EASY, MEDIUM, HARD, WRITE.
-// Isi jawabanmu di baris "const jawab", ganti null dengan jawabanmu.
-// Untuk WRITE, tulis fungsinya di bagian paling bawah.
+//!GERBANG: EASY
 
-function periksa(nomor, jawab, benar, satuan) {
-    if (jawab === null) {
-        console.log(nomor + ": belum dijawab");
-    } else if (JSON.stringify(jawab) === JSON.stringify(benar)) {
-        console.log(nomor + ": benar, " + JSON.stringify(benar) + " " + satuan);
-    } else {
-        console.log(nomor + ": salah, jawabanmu " + JSON.stringify(jawab) + ", seharusnya " + JSON.stringify(benar));
-    }
-}
-
-console.log("=== EASY ===");
-console.log("Prediksi hasil. Tulis deret i dulu, jangan di kepala.");
-console.log("");
-
-// E1. Akumulasi sederhana.
+// Soal 1 akumulasi sederhana
 {
     let total = 0;
 
@@ -25,12 +8,10 @@ console.log("");
         total += i;
     }
 
-    const jawab = null;
-
-    periksa("E1", jawab, total, "total");
+    console.log(total);
 }
 
-// E2. Mundur dengan langkah 4.
+// Soal 2 mundur dengan langkah 4
 {
     let hitung = 0;
 
@@ -38,12 +19,10 @@ console.log("");
         hitung++;
     }
 
-    const jawab = null;
-
-    periksa("E2", jawab, hitung, "putaran");
+    console.log(hitung);
 }
 
-// E3. Perubahan berlipat.
+// Soal 3 perubahan berlipat
 {
     let hitung = 0;
 
@@ -51,17 +30,12 @@ console.log("");
         hitung++;
     }
 
-    const jawab = null;
-
-    periksa("E3", jawab, hitung, "putaran");
+    console.log(hitung);
 }
 
-console.log("");
-console.log("=== MEDIUM ===");
-console.log("Kode di bawah punya bug. Cari dulu, lalu tulis outputnya.");
-console.log("");
+//!GERBANG: MEDIUM
 
-// M1. Batas terlalu longgar pada array.
+// Soal 4 batas terlalu longgar pada array
 {
     const buah = ["apel", "jeruk", "mangga", "pisang"];
     const keluar = [];
@@ -70,12 +44,10 @@ console.log("");
         keluar.push(String(buah[i]));
     }
 
-    const jawab = null;
-
-    periksa("M1", jawab, keluar, "array");
+    console.log(keluar);
 }
 
-// M2. Variabel penampung ditulis ulang di dalam loop.
+// Soal 5 variabel penampung ditulis ulang di dalam loop
 {
     let total = 0;
 
@@ -83,12 +55,10 @@ console.log("");
         let total = i * 10;
     }
 
-    const jawab = null;
-
-    periksa("M2", jawab, total, "total");
+    console.log(total);
 }
 
-// M3. continue pada putaran tertentu.
+// Soal 6 continue pada putaran tertentu
 {
     let total = 0;
 
@@ -97,17 +67,13 @@ console.log("");
         total += i;
     }
 
-    const jawab = null;
-
-    periksa("M3", jawab, total, "total");
+    console.log(total);
 }
 
-console.log("");
-console.log("=== HARD ===");
+//!GERBANG: HARD
 console.log("Menggabung for dengan break, continue, modulus, dan ternary.");
-console.log("");
 
-// H1. break dan continue dalam satu loop.
+// Soal 7 break dan continue dalam satu loop
 {
     let total = 0;
 
@@ -117,12 +83,10 @@ console.log("");
         total += i;
     }
 
-    const jawab = 12;
-
-    periksa("H1", jawab, total, "total");
+    console.log(total);
 }
 
-// H2. Ternary di dalam loop.
+// Soal 8 ternary di dalam loop
 {
     const hasil = [];
 
@@ -130,17 +94,12 @@ console.log("");
         hasil.push(i % 2 === 0 ? i * 10 : i);
     }
 
-    const jawab = [1, 20, 3, 40, 5];
-
-    periksa("H2", jawab, hasil, "array");
+    console.log(hasil);
 }
 
-console.log("");
-console.log("=== WRITE ===");
-console.log("Tulis sendiri, tanpa contoh. Bagian paling bawah file ini.");
-console.log("");
+//!GERBANG: WRITE
 
-// W1. Tulis loop yang menjumlahkan 1 sampai n.
+// Soal 9 tulis loop yang menjumlahkan 1 sampai n
 //     Untuk n = 7 hasilnya 28, karena 1+2+3+4+5+6+7 = 28.
 //     Untuk n = 1 hasilnya 1.
 //     Untuk n = 0 hasilnya 0.
@@ -174,12 +133,9 @@ for (let i = 1; i <= n; i++) {
 
 console.log("totalN:", totalN);
 
-console.log("");
-console.log("=== VERIFY ===");
-console.log("Kode di bawah ditulis AI. Ada satu bug. Temukan dulu, jangan diperbaiki.");
-console.log("");
+//!GERBANG: VERIFY
 
-// V1. AI menulis ini untuk "jumlahkan semua isi array".
+// Soal 10 aI menulis ini untuk "jumlahkan semua isi array"
 //   const angka = [10, 20, 30];
 //   let total = 0;
 //   for (let i = 1; i <= angka.length; i++) {
@@ -190,17 +146,12 @@ console.log("");
 //   b) Ada DUA hal salah. Sebut keduanya.
 
 {
-    const jawabA = "NaN";
-    periksa("V1a hasil sebenarnya", jawabA, "NaN", "nilai");
 
 }
 
-console.log("");
-console.log("=== EXPLAIN ===");
-console.log("Tulis komentar review maksimal 3 kalimat.");
-console.log("");
+//!GERBANG: EXPLAIN
 
-// E1. Tulis komentar review untuk kode ini.
+// Soal 11 tulis komentar review untuk kode ini
 //   let total = 0;
 //   for (let i = 1; i <= 5; i++) {
 //       total += i * i;

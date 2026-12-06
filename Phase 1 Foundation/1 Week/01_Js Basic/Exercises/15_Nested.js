@@ -1,23 +1,9 @@
-// 15_Nested.js
-// Konsep: nested loop. Empat level: EASY, MEDIUM, HARD, WRITE.
-// Isi jawabanmu di baris "const jawab", ganti null dengan jawabanmu.
 // Lalu jalankan: node 15_Nested.js
 
-function periksa(nomor, jawab, benar, satuan) {
-    if (jawab === null) {
-        console.log(nomor + ": belum dijawab");
-    } else if (JSON.stringify(jawab) === JSON.stringify(benar)) {
-        console.log(nomor + ": benar, " + JSON.stringify(benar) + " " + satuan);
-    } else {
-        console.log(nomor + ": salah, jawabanmu " + JSON.stringify(jawab) + ", seharusnya " + JSON.stringify(benar));
-    }
-}
-
-console.log("=== EASY ===");
+//!GERBANG: EASY
 console.log("Loop dalam jalan penuh setiap kali loop luar jalan satu kali.");
-console.log("");
 
-// E1. Hitung total putaran.
+// Soal 1 hitung total putaran
 {
     let hitung = 0;
 
@@ -27,12 +13,10 @@ console.log("");
         }
     }
 
-    const jawab = 15;
-
-    periksa("E1", jawab, hitung, "putaran");
+    console.log(hitung);
 }
 
-// E2. Isi array.
+// Soal 2 isi array
 {
     const deret = [];
 
@@ -42,12 +26,10 @@ console.log("");
         }
     }
 
-    const jawab = [11, 12, 21, 22];
-
-    periksa("E2", jawab, deret, "array");
+    console.log(deret);
 }
 
-// E3. Batas loop dalam memakai i.
+// Soal 3 batas loop dalam memakai i
 {
     let total = 0;
 
@@ -57,17 +39,12 @@ console.log("");
         }
     }
 
-    const jawab = 30;
-
-    periksa("E3", jawab, total, "total");
+    console.log(total);
 }
 
-console.log("");
-console.log("=== MEDIUM ===");
-console.log("Cari dulu di mana masalahnya, lalu tulis hasilnya.");
-console.log("");
+//!GERBANG: MEDIUM
 
-// M1. break di loop dalam, loop luar tetap jalan.
+// Soal 4 break di loop dalam, loop luar tetap jalan
 {
     const deret = [];
 
@@ -78,12 +55,10 @@ console.log("");
         }
     }
 
-    const jawab = ["11", "21", "22", "31", "32", "33"];
-
-    periksa("M1", jawab, deret, "array");
+    console.log(deret);
 }
 
-// M2. break yang memakai hasil kali.
+// Soal 5 break yang memakai hasil kali
 {
     let total = 0;
 
@@ -94,12 +69,10 @@ console.log("");
         }
     }
 
-    const jawab = 15;
-
-    periksa("M2", jawab, total, "total");
+    console.log(total);
 }
 
-// M3. Variabel penampung di dalam loop dalam.
+// Soal 6 variabel penampung di dalam loop dalam
 {
     let total = 0;
 
@@ -109,17 +82,13 @@ console.log("");
         }
     }
 
-    const jawab = 0;
-
-    periksa("M3", jawab, total, "total");
+    console.log(total);
 }
 
-console.log("");
-console.log("=== HARD ===");
+//!GERBANG: HARD
 console.log("Nested loop digabung dengan ternary, continue, dan akumulasi.");
-console.log("");
 
-// H1. continue di loop dalam.
+// Soal 7 continue di loop dalam
 {
     let total = 0;
 
@@ -130,12 +99,10 @@ console.log("");
         }
     }
 
-    const jawab = 22;
-
-    periksa("H1", jawab, total, "total");
+    console.log(total);
 }
 
-// H2. Ternary di loop dalam.
+// Soal 8 ternary di loop dalam
 {
     const deret = [];
 
@@ -145,17 +112,12 @@ console.log("");
         }
     }
 
-    const jawab = ["1-ganjil", "1-genap", "1-ganjil", "2-ganjil", "2-genap", "2-ganjil"];
-
-    periksa("H2", jawab, deret, "array");
+    console.log(deret);
 }
 
-console.log("");
-console.log("=== WRITE ===");
-console.log("Tulis sendiri, tanpa contoh. Bagian paling bawah file ini.");
-console.log("");
+//!GERBANG: WRITE
 
-// W1. Tulis dua loop bersarang yang menghasilkan array pola segitiga.
+// Soal 9 tulis dua loop bersarang yang menghasilkan array pola segitiga
 //     Untuk n = 3 hasilnya ["*1", "**2", "***3"].
 //     Untuk n = 1 hasilnya ["*1"].
 //     Untuk n = 0 hasilnya [].
@@ -199,12 +161,9 @@ console.log("");
     }
 }
 
-console.log("");
-console.log("=== VERIFY ===");
-console.log("Kode di bawah ditulis AI. Ada satu bug. Temukan dulu.");
-console.log("");
+//!GERBANG: VERIFY
 
-// V1. AI menulis ini untuk "hitung total putaran nested 3 x 4".
+// Soal 10 aI menulis ini untuk "hitung total putaran nested 3 x 4"
 //   let hitung = 0;
 //   for (let i = 1; i <= 3; i++) {
 //       for (let j = 1; j <= 4; j++) {
@@ -214,17 +173,12 @@ console.log("");
 //   console.log(hitung);
 
 {
-    const jawab = 12;
-    periksa("V1 total putaran", jawab, 12, "putaran");
 
 }
 
-console.log("");
-console.log("=== EXPLAIN ===");
-console.log("Tulis komentar review maksimal 3 kalimat.");
-console.log("");
+//!GERBANG: EXPLAIN
 
-// E1. Tulis komentar review untuk kode ini.
+// Soal 11 tulis komentar review untuk kode ini
 //   const hasil = [];
 //   for (let i = 1; i <= 3; i++) {
 //       for (let j = 1; j <= 3; j++) {

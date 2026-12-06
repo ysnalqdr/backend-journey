@@ -1,6 +1,4 @@
-// _scratch.js
 // Semua simbol JavaScript: nama, cara pakai, dan fungsinya
-// Jalankan dengan: node _scratch.js
 // File ini untuk latihan, bukan latihan Day 3
 
 const a = 10;
