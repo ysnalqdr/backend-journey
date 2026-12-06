@@ -249,10 +249,12 @@ do {
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
-// let i = 1;
-// do {
-//     console.log(i);
-//     i += 2;
-// } while (i <= 6);
+function cetakDeret() {
+    let i = 1;
+    do {
+        console.log(i);
+        i += 2;
+    } while (i <= 6);
+}
 // Tulis komentarmu di Working Skills/Review/09_Komentar DoWhile.md
 // Jawaban:

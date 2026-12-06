@@ -187,11 +187,10 @@ console.log("Halo, " + nama);
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
-// const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
-// let total = pesanan.harga * pesanan.jumlah;
-// if (pesanan.diskon) {
-//     total = total - pesanan.diskon;
-// }
-// console.log(total);
+const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
+let total = pesanan.harga * pesanan.jumlah;
+if (pesanan.diskon) {
+    total = total - pesanan.diskon;
+}
 // Tulis komentarmu di Working Skills/Review/07_Komentar Object.md
 // Jawaban:

@@ -229,12 +229,10 @@ try {
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
-// let saldo = 1000;
-// function tarik(jumlah) {
-//     saldo = saldo - jumlah;
-//     return saldo;
-// }
-// console.log(tarik(200));
-// console.log(saldo);
+let saldo = 1000;
+function tarik(jumlah) {
+    saldo = saldo - jumlah;
+    return saldo;
+}
 // Tulis komentarmu di Working Skills/Review/08_Komentar Scope.md
 // Jawaban:

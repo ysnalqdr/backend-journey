@@ -239,11 +239,14 @@ console.log(hitung);
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
-// const hasil = [];
-// for (let i = 1; i <= 3; i++) {
-//     for (let j = 1; j <= 3; j++) {
-//         hasil.push(i + "-" + j);
-//     }
-// }
+function isiGrid() {
+    const hasil = [];
+    for (let i = 1; i <= 3; i++) {
+        for (let j = 1; j <= 3; j++) {
+            hasil.push(i + "-" + j);
+        }
+    }
+    return hasil;
+}
 // Tulis komentarmu di Working Skills/Review/03_Komentar Nested.md
 // Jawaban:

@@ -214,11 +214,11 @@ console.log(totalV);
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
-// const nilai = [80, 90, 70];
-// let total = 0;
-// for (let i = 0; i < nilai.length; i++) {
-//     total += nilai[i];
-// }
-// const rata = total / nilai.length;
+const nilai = [80, 90, 70];
+let total = 0;
+for (let i = 0; i < nilai.length; i++) {
+    total += nilai[i];
+}
+const rata = total / nilai.length;
 // Tulis komentarmu di Working Skills/Review/06_Komentar Array.md
 // Jawaban:
