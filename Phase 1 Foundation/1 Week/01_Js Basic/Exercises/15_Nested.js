@@ -57,9 +57,6 @@ console.log("");
         }
     }
 
-    // i dijumlahkan sebanyak panjang barisnya:
-    // i=1 -> +1 (1 kali), i=2 -> +2,+2 (2 kali), i=3 -> +3,+3,+3, i=4 -> +4 x4
-    // 1 + 4 + 9 + 16 = 30
     const jawab = 30;
 
     periksa("E3", jawab, total, "total");
@@ -162,9 +159,6 @@ console.log("");
 //     Untuk n = 3 hasilnya ["*1", "**2", "***3"].
 //     Untuk n = 1 hasilnya ["*1"].
 //     Untuk n = 0 hasilnya [].
-//
-// Catatan 2026-11-17: versi asli soal ini meminta FUNGSI, padahal fungsi materi
-// minggu 2. Diganti jadi loop saja supaya sesuai README #42.
 
 {
     const n = 3;
@@ -211,26 +205,18 @@ console.log("Kode di bawah ditulis AI. Ada satu bug. Temukan dulu.");
 console.log("");
 
 // V1. AI menulis ini untuk "hitung total putaran nested 3 x 4".
-//
 //   let hitung = 0;
-//
 //   for (let i = 1; i <= 3; i++) {
 //       for (let j = 1; j <= 4; j++) {
 //           hitung++;
 //       }
 //   }
 //   console.log(hitung);
-//
-// AI mengaku hasilnya 7, karena "3 + 4".
-//
-// Yang ditanyakan: berapa hasil sebenarnya?
 
 {
     const jawab = 12;
     periksa("V1 total putaran", jawab, 12, "putaran");
 
-    // Alasan: loop luar 3, loop dalam 4, jadi 3 x 4 = 12, bukan 3 + 4.
-    // Loop dalam jalan PENUH setiap kali loop luar jalan sekali.
 }
 
 console.log("");
@@ -239,19 +225,11 @@ console.log("Tulis komentar review maksimal 3 kalimat.");
 console.log("");
 
 // E1. Tulis komentar review untuk kode ini.
-//
 //   const hasil = [];
-//
 //   for (let i = 1; i <= 3; i++) {
 //       for (let j = 1; j <= 3; j++) {
 //           hasil.push(i + "-" + j);
 //       }
 //   }
-//
-// Kode ini BENAR. Tapi ada yang perlu dikomentari: apa yang terjadi
-// kalau i naik ke 2, dan berapa total isi array?
-//
-// Ini latihan menulis komentar untuk kode yang tidak rusak —
-// bagian tersulit dari review.
 
 console.log("E1: tulis komentarmu di Working Skills/Review/03_Komentar Nested.md");

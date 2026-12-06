@@ -2,7 +2,6 @@
 // Dikerjakan 2026-11-25.
 //
 // Cara pakai: isi `jawab` untuk tiap soal, lalu jalankan.
-// Jangan jalankan sebelum menjawab.
 
 let benar = 0;
 let salah = 0;
@@ -221,19 +220,12 @@ console.log("Kode ini BENAR, tapi tetap harus dikomentari.");
 console.log("");
 
 // E1. Tulis komentar review untuk kode ini.
-// Komentar learner 2026-11-25, disimpan di
-// "Working Skills/Review/05_Komentar Fungsi.md"
-//
 //   function hitungRata(nilai1, nilai2, nilai3) {
 //       const jumlah = nilai1 + nilai2 + nilai3;
 //       const rata = jumlah / 3;
 //       return rata;
 //   }
-//
-// Yang ditanyakan:
-//   1. Apa yang dilakukan fungsi ini
 //   2. Berapa hasilnya untuk hitungRata(10, 20, 30)
-//   3. Satu hal yang membuat fungsi ini rapuh kalau datanya berubah
 
 {
     function hitungRata(nilai1, nilai2, nilai3) {
@@ -252,3 +244,5 @@ console.log("=== RINGKASAN ===");
 console.log("benar : " + benar);
 console.log("salah : " + salah);
 console.log("kosong: " + kosong);
+
+console.log("E1: tulis komentarmu di Working Skills/Review/05_Komentar Fungsi.md");
