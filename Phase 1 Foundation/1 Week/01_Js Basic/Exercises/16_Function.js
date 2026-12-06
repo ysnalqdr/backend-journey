@@ -142,26 +142,11 @@ console.log(hitungDiskonSalah(50000, 50));
 console.log(hitungDiskonSalah(50000, 0));
 
 //!GERBANG: EXPLAIN
-console.log("Kode ini BENAR, tapi tetap harus dikomentari.");
 
-// Soal 9 tulis komentar review untuk kode ini
-//   function hitungRata(nilai1, nilai2, nilai3) {
-//       const jumlah = nilai1 + nilai2 + nilai3;
-//       const rata = jumlah / 3;
-//       return rata;
-//   }
-//   2. Berapa hasilnya untuk hitungRata(10, 20, 30)
-
-{
-    function hitungRata(nilai1, nilai2, nilai3) {
-        const jumlah = nilai1 + nilai2 + nilai3;
-        const rata = jumlah / 3;
-        return rata;
-    }
-
-    console.log("E1 hitungRata(10, 20, 30) =", hitungRata(10, 20, 30));
-    console.log("E1 rapuh di: const rata = jumlah / 3;");
-    console.log("   angka 3 ditulis mati. Kalau nilai jadi 4, baris ini tetap membagi 3.");
-}
-
-console.log("E1: tulis komentarmu di Working Skills/Review/05_Komentar Fungsi.md");
+// Soal 11 tulis komentar review untuk kode ini
+// function hitungRata(nilai1, nilai2, nilai3) {
+//     const jumlah = nilai1 + nilai2 + nilai3;
+//     const rata = jumlah / 3;
+//     return rata;
+// }
+// Tulis komentarmu di Working Skills/Review/05_Komentar Fungsi.md

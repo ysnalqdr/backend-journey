@@ -145,11 +145,10 @@ console.log(hitung);
 //!GERBANG: EXPLAIN
 
 // Soal 11 tulis komentar review untuk kode ini
-//   const hasil = [];
-//   for (let i = 1; i <= 3; i++) {
-//       for (let j = 1; j <= 3; j++) {
-//           hasil.push(i + "-" + j);
-//       }
-//   }
-
-console.log("E1: tulis komentarmu di Working Skills/Review/03_Komentar Nested.md");
+// const hasil = [];
+// for (let i = 1; i <= 3; i++) {
+//     for (let j = 1; j <= 3; j++) {
+//         hasil.push(i + "-" + j);
+//     }
+// }
+// Tulis komentarmu di Working Skills/Review/03_Komentar Nested.md

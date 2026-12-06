@@ -203,13 +203,11 @@ while (angka >= 0) {
 //!GERBANG: EXPLAIN
 
 // Soal 11 tulis komentar review untuk kode ini
-//   let total = 0;
-//   let i = 1;
-//   while (i <= 10) {
-//       if (i === 5) continue;
-//       total += i;
-//       i++;
-//   }
-//   2. Kapan rusak (kondisi apa yang memicunya)
-
-console.log("E1: tulis komentarmu di Working Skills/Review/02_Komentar While.md");
+// let total = 0;
+// let i = 1;
+// while (i <= 10) {
+//     if (i === 5) continue;
+//     total += i;
+//     i++;
+// }
+// Tulis komentarmu di Working Skills/Review/02_Komentar While.md
