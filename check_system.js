@@ -1092,11 +1092,13 @@ if (dirty) {
     const exDirs = walk(path.join(ROOT, "Phase 1 Foundation"), ".js")
         .filter((f) => f.includes("Exercises"));
     const POLA_BOCOR = [
-        [/^\s*\/\/\s*Jawab(?:anku)?\s*:/i, "komentar Jawab:"],
+        // "// Jawaban:" SAH — itu tempat learner menulis jawaban (format 2026-12-06).
+        // Termasuk kalau sudah terisi: itu pekerjaan learner, bukan bocoran.
+        // Komentar di dalam blok juga SAH — itu penanda soal.
+        // Yang dilarang: komentar yang MEMBOCORKAN jawaban sebelum dijawab.
         [/^\s*\/\/\s*Trace\s*:/i, "komentar Trace:"],
         [/^\s*\/\/\s*Benar[.:]/i, "komentar Benar:"],
         [/^\s*\/\/\s*Jawaban pertamaku/i, "jawaban lama"],
-        [/^[ \t]+\/\//, "komentar di dalam blok"],
     ];
     const temuan = [];
     for (const f of exDirs) {

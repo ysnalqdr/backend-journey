@@ -1,124 +1,218 @@
-//!GERBANG: EASY
+//!BELAJAR KONSEP 1: hitung total putaran
 
-// Soal 1 hitung total putaran
+// E1 Soal 1 hitung total putaran
 {
     let hitung = 0;
 
     for (let i = 1; i <= 3; i++) {
-        for (let j = 1; j <= 5; j++) {
+        for (let j = 1; j <= 4; j++) {
             hitung++;
         }
     }
 
     console.log(hitung);
+    // Jawaban:
 }
 
-// Soal 2 isi array
+// E2 Soal 2 isi array
 {
-    const deret = [];
+    const hasil = [];
 
     for (let i = 1; i <= 2; i++) {
-        for (let j = 1; j <= 2; j++) {
-            deret.push(i * 10 + j);
+        for (let j = 1; j <= 3; j++) {
+            hasil.push(i + "-" + j);
         }
     }
 
-    console.log(deret);
+    console.log(hasil);
+    // Jawaban:
 }
 
-// Soal 3 batas loop dalam memakai i
+// E3 Soal 3 batas loop dalam memakai i
 {
-    let total = 0;
+    const hasil = [];
 
-    for (let i = 1; i <= 4; i++) {
+    for (let i = 1; i <= 3; i++) {
         for (let j = 1; j <= i; j++) {
-            total += i;
+            hasil.push(i + "-" + j);
         }
     }
 
-    console.log(total);
+    console.log(hasil);
+    // Jawaban:
 }
 
-//!GERBANG: MEDIUM
+//!BELAJAR KONSEP 2: break dan variabel di loop dalam
 
-// Soal 4 break di loop dalam, loop luar tetap jalan
+// M1 Soal 4 break di loop dalam, loop luar tetap jalan
 {
-    const deret = [];
+    let hitung = 0;
 
     for (let i = 1; i <= 3; i++) {
         for (let j = 1; j <= 3; j++) {
-            if (j > i) break;
-            deret.push("" + i + j);
+            if (j === 2) break;
+            hitung++;
         }
     }
 
-    console.log(deret);
+    console.log(hitung);
+    // Jawaban:
 }
 
-// Soal 5 break yang memakai hasil kali
+// M2 Soal 5 break yang memakai hasil kali
 {
-    let total = 0;
+    let hitung = 0;
 
     for (let i = 1; i <= 3; i++) {
         for (let j = 1; j <= 3; j++) {
             if (i * j === 6) break;
+            hitung++;
+        }
+    }
+
+    console.log(hitung);
+    // Jawaban:
+}
+
+// M3 Soal 6 variabel penampung di dalam loop dalam
+{
+    for (let i = 1; i <= 2; i++) {
+        let total = 0;
+        for (let j = 1; j <= 3; j++) {
+            total += j;
+        }
+        console.log(total);
+    }
+    // Jawaban:
+}
+
+//!BELAJAR KONSEP 3: continue dan ternary di loop dalam
+
+// H1 Soal 7 continue di loop dalam
+{
+    const hasil = [];
+
+    for (let i = 1; i <= 2; i++) {
+        for (let j = 1; j <= 4; j++) {
+            if (j % 2 === 0) continue;
+            hasil.push(i + "-" + j);
+        }
+    }
+
+    console.log(hasil);
+    // Jawaban:
+}
+
+// H2 Soal 8 ternary di loop dalam
+{
+    const hasil = [];
+
+    for (let i = 1; i <= 2; i++) {
+        for (let j = 1; j <= 2; j++) {
+            hasil.push(i === j ? "sama" : i + "-" + j);
+        }
+    }
+
+    console.log(hasil);
+    // Jawaban:
+}
+
+//!GERBANG: EASY
+
+// Easy Soal 9 dua loop, loop dalam 2 putaran, loop luar 3 putaran
+{
+    let hitung = 0;
+
+    for (let i = 1; i <= 3; i++) {
+        for (let j = 1; j <= 2; j++) {
+            hitung++;
+        }
+    }
+
+    console.log(hitung);
+    // Jawaban:
+}
+
+// Easy Soal 10 nested dengan langkah 2 di loop dalam
+{
+    let hitung = 0;
+
+    for (let i = 1; i <= 2; i++) {
+        for (let j = 1; j <= 6; j += 2) {
+            hitung++;
+        }
+    }
+
+    console.log(hitung);
+    // Jawaban:
+}
+
+//!GERBANG: MEDIUM
+
+// Medium Soal 11 break di loop luar, bukan loop dalam
+{
+    let hitung = 0;
+
+    for (let i = 1; i <= 5; i++) {
+        if (i === 3) break;
+        for (let j = 1; j <= 2; j++) {
+            hitung++;
+        }
+    }
+
+    console.log(hitung);
+    // Jawaban:
+}
+
+// Medium Soal 12 variabel total di luar dua loop
+{
+    let total = 0;
+
+    for (let i = 1; i <= 2; i++) {
+        for (let j = 1; j <= 3; j++) {
             total += i * j;
         }
     }
 
     console.log(total);
-}
-
-// Soal 6 variabel penampung di dalam loop dalam
-{
-    let total = 0;
-
-    for (let i = 1; i <= 3; i++) {
-        for (let j = 1; j <= 2; j++) {
-            let total = i * j;
-        }
-    }
-
-    console.log(total);
+    // Jawaban:
 }
 
 //!GERBANG: HARD
 
-// Soal 7 continue di loop dalam
+// Hard Soal 13 segitiga bintang, tiap baris bertambah satu
 {
-    let total = 0;
-
     for (let i = 1; i <= 3; i++) {
-        for (let j = 1; j <= 3; j++) {
-            if (j === i) continue;
-            total += i * j;
+        let baris = "";
+        for (let j = 1; j <= i; j++) {
+            baris += "*";
         }
+        console.log(baris);
     }
-
-    console.log(total);
+    // Jawaban:
 }
 
-// Soal 8 ternary di loop dalam
+// Hard Soal 14 nested dengan break bersyarat di kedua loop
 {
-    const deret = [];
+    let hitung = 0;
 
-    for (let i = 1; i <= 2; i++) {
+    for (let i = 1; i <= 4; i++) {
+        if (i === 3) break;
         for (let j = 1; j <= 3; j++) {
-            deret.push(j % 2 === 0 ? i + "-genap" : i + "-ganjil");
+            if (i + j === 4) break;
+            hitung++;
         }
     }
 
-    console.log(deret);
+    console.log(hitung);
+    // Jawaban:
 }
 
 //!GERBANG: WRITE
 
-// Soal 9 tulis dua loop bersarang yang menghasilkan array pola segitiga
-// n = 3 hasilnya ["*1", "**2", "***3"]. n = 1 hasilnya ["*1"]. n = 0 hasilnya [].
-
-const n = 3;
+// Write tulis dua loop bersarang yang menghasilkan array pola segitiga
 const hasil = [];
-for (let i = 1; i <= n; i++) {
+for (let i = 1; i <= 3; i++) {
     let bintang = "";
     for (let j = 1; j <= i; j++) {
         bintang += "*";
@@ -126,12 +220,12 @@ for (let i = 1; i <= n; i++) {
     hasil.push(bintang + i);
 }
 console.log(hasil);
+// n = 3 hasilnya ["*1", "**2", "***3"]. n = 1 hasilnya ["*1"]. n = 0 hasilnya [].
+// Jawaban:
 
 //!GERBANG: VERIFY
 
-// Soal 10 AI menulis ini untuk "hitung total putaran nested 3 x 4".
-// Berapa hasilnya, dan apakah itu yang dimaksud?
-
+// Verify AI menulis ini untuk "hitung total putaran nested 3 x 4".
 let hitung = 0;
 for (let i = 1; i <= 3; i++) {
     for (let j = 1; j <= 4; j++) {
@@ -139,10 +233,12 @@ for (let i = 1; i <= 3; i++) {
     }
 }
 console.log(hitung);
+// Berapa hasilnya, dan apakah itu yang dimaksud?
+// Jawaban:
 
 //!GERBANG: EXPLAIN
 
-// Soal 11 tulis komentar review untuk kode ini
+// Explain tulis komentar review untuk kode ini
 // const hasil = [];
 // for (let i = 1; i <= 3; i++) {
 //     for (let j = 1; j <= 3; j++) {
@@ -150,3 +246,4 @@ console.log(hitung);
 //     }
 // }
 // Tulis komentarmu di Working Skills/Review/03_Komentar Nested.md
+// Jawaban:

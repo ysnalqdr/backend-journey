@@ -1,75 +1,86 @@
-//!GERBANG: EASY
+//!BELAJAR KONSEP 1: length dan indeks
 
-// Soal 1 length dan indeks
+// E1 Soal 1 length dan indeks
 {
     const buah = ["apel", "jeruk", "mangga"];
 
     console.log(buah.length);
     console.log(buah[1]);
+    // Jawaban:
 }
 
-// Soal 2 push lalu ubah indeks
+// E2 Soal 2 push lalu ubah indeks
 {
     const angka = [10, 20, 30];
     angka.push(40);
     angka[0] = 99;
 
     console.log(angka);
+    // Jawaban:
 }
 
-// Soal 3 loop menjumlahkan
+// E3 Soal 3 loop menjumlahkan
 {
     const nilai = [5, 10, 15, 20];
     let total = 0;
+
     for (let i = 0; i < nilai.length; i++) {
         total += nilai[i];
     }
 
     console.log(total);
+    // Jawaban:
 }
 
-//!GERBANG: MEDIUM
+//!BELAJAR KONSEP 2: batas loop dan akumulasi
 
-// Soal 4 loop dengan syarat di dalam
+// M1 Soal 4 loop dengan syarat di dalam
 {
-    const angka = [4, 7, 2, 9, 5];
+    const angka = [3, 8, 2, 9, 5];
     let hitung = 0;
+
     for (let i = 0; i < angka.length; i++) {
-        if (angka[i] > 5) {
+        if (angka[i] > 4) {
             hitung++;
         }
     }
 
     console.log(hitung);
+    // Jawaban:
 }
 
-// Soal 5 total dikali indeks
+// M2 Soal 5 total dikali indeks
 {
-    const nilai = [2, 3, 4];
+    const angka = [2, 3, 4];
     let total = 0;
-    for (let i = 0; i < nilai.length; i++) {
-        total += nilai[i] * i;
+
+    for (let i = 0; i < angka.length; i++) {
+        total += angka[i] * i;
     }
 
     console.log(total);
+    // Jawaban:
 }
 
-// Soal 6 push di dalam loop
+// M3 Soal 6 push di dalam loop
 {
     const hasil = [];
-    for (let i = 1; i <= 3; i++) {
-        hasil.push(i * 10);
+
+    for (let i = 0; i < 3; i++) {
+        hasil.push((i + 1) * 10);
     }
 
     console.log(hasil);
+    // Jawaban:
 }
 
-//!GERBANG: HARD
+//!BELAJAR KONSEP 3: cari nilai dan loop mundur
 
-// Soal 7 cari nilai terbesar
+// H1 Soal 7 cari nilai terbesar
 {
-    const angka = [3, 9, 4, 11, 7];
+    const angka = [3, 11, 7, 2];
     let terbesar = angka[0];
+
     for (let i = 1; i < angka.length; i++) {
         if (angka[i] > terbesar) {
             terbesar = angka[i];
@@ -77,25 +88,104 @@
     }
 
     console.log(terbesar);
+    // Jawaban:
 }
 
-// Soal 8 loop dari belakang
+// H2 Soal 8 loop mundur lalu push
 {
     const angka = [1, 2, 3, 4];
     const hasil = [];
+
     for (let i = angka.length - 1; i >= 0; i--) {
         hasil.push(angka[i]);
     }
 
     console.log(hasil);
+    // Jawaban:
+}
+
+//!GERBANG: EASY
+
+// Easy Soal 9 array dua dimensi, ambil satu nilai
+{
+    const kelas = [
+        ["budi", 80],
+        ["ani", 90],
+    ];
+
+    console.log(kelas[1][1]);
+    // Jawaban:
+}
+
+// Easy Soal 10 length setelah push dan pop
+{
+    const angka = [1, 2, 3];
+    angka.push(4);
+    angka.pop();
+
+    console.log(angka.length);
+    // Jawaban:
+}
+
+//!GERBANG: MEDIUM
+
+// Medium Soal 11 kenapa loop ini mencetak undefined di akhir?
+{
+    const angka = [10, 20, 30];
+
+    for (let i = 0; i <= angka.length; i++) {
+        console.log(angka[i]);
+    }
+    // Jawaban:
+}
+
+// Medium Soal 12 hitung rata-rata
+{
+    const nilai = [80, 90, 70];
+    let total = 0;
+
+    for (let i = 0; i < nilai.length; i++) {
+        total += nilai[i];
+    }
+
+    console.log(total / nilai.length);
+    // Jawaban:
+}
+
+//!GERBANG: HARD
+
+// Hard Soal 13 cari nilai terkecil, mulai dari indeks 0
+{
+    const angka = [9, 4, 12, 1];
+    let terkecil = angka[0];
+
+    for (let i = 1; i < angka.length; i++) {
+        if (angka[i] < terkecil) {
+            terkecil = angka[i];
+        }
+    }
+
+    console.log(terkecil);
+    // Jawaban:
+}
+
+// Hard Soal 14 array kosong, apa yang terjadi?
+{
+    const kosong = [];
+    let total = 0;
+
+    for (let i = 0; i < kosong.length; i++) {
+        total += kosong[i];
+    }
+
+    console.log(total);
+    console.log(kosong[0]);
+    // Jawaban:
 }
 
 //!GERBANG: WRITE
 
-// Soal 9 tulis fungsi jumlahkanArray(daftar) yang mengembalikan jumlah semua isi
-// jumlahkanArray([1, 2, 3]) = 6. jumlahkanArray([]) = 0.
-// jumlahkanArray([5, -5]) = 0.
-
+// Write tulis fungsi jumlahkanArray(daftar) yang mengembalikan jumlah semua isi
 function jumlahkanArray(daftar) {
     let total = 0;
     for (let i = 0; i < daftar.length; i++) {
@@ -106,22 +196,24 @@ function jumlahkanArray(daftar) {
 console.log(jumlahkanArray([1, 2, 3]));
 console.log(jumlahkanArray([]));
 console.log(jumlahkanArray([5, -5]));
+// jumlahkanArray([1, 2, 3]) = 6. jumlahkanArray([]) = 0. jumlahkanArray([5, -5]) = 0.
+// Jawaban:
 
 //!GERBANG: VERIFY
 
-// Soal 10 AI menulis ini untuk "jumlahkan semua isi array".
-// Ada satu bug. Berapa hasil sebenarnya?
-
-const nilai = [10, 20, 30];
-let totalNilai = 0;
-for (let i = 0; i <= nilai.length; i++) {
-    totalNilai += nilai[i];
+// Verify AI menulis ini untuk "jumlahkan semua isi array".
+const nilaiV = [10, 20, 30];
+let totalV = 0;
+for (let i = 0; i <= nilaiV.length; i++) {
+    totalV += nilaiV[i];
 }
-console.log(totalNilai);
+console.log(totalV);
+// Ada satu bug. Berapa hasil sebenarnya?
+// Jawaban:
 
 //!GERBANG: EXPLAIN
 
-// Soal 11 tulis komentar review untuk kode ini
+// Explain tulis komentar review untuk kode ini
 // const nilai = [80, 90, 70];
 // let total = 0;
 // for (let i = 0; i < nilai.length; i++) {
@@ -129,3 +221,4 @@ console.log(totalNilai);
 // }
 // const rata = total / nilai.length;
 // Tulis komentarmu di Working Skills/Review/06_Komentar Array.md
+// Jawaban:
