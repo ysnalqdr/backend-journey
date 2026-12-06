@@ -1,6 +1,6 @@
 # Day 4 — Nested Loop
 
-Bahan bacaan. Lanjutan `Day4_While.md`.
+Bahan bacaan. Lanjutan `03_While.md`.
 
 Baca sampai habis sebelum soal. Jangan melompat ke gerbang.
 
@@ -73,7 +73,7 @@ Ini cara cepat. Untuk jawaban yang butuh isi, pakai tabel.
 
 # Bagian 3 — tabel dua kolom
 
-Untuk nested, tabel pemeriksaan dari `Day4_While.md` diperluas: satu kolom per variabel.
+Untuk nested, tabel pemeriksaan dari `03_While.md` diperluas: satu kolom per variabel.
 
 | `i` | `j` | tercetak  |
 |-----|-----|-----------|
