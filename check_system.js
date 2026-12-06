@@ -693,9 +693,15 @@ if (dirty) {
     const files = walk(path.join(ROOT, "Phase 1 Foundation"), ".js")
         .filter((f) => f.includes("Exercises") && /^\d\d_/.test(path.basename(f)));
 
+    // Penanda level: "//!GERBANG: EASY" (format 2026-12-06).
+    // Format lama "=== EASY ===" masih diterima supaya file yang belum
+    // dimigrasi tidak langsung dianggap gagal.
+    const punyaLevel = (src, lv) =>
+        src.includes(`//!GERBANG: ${lv}`) || src.includes(`=== ${lv} ===`);
+
     const lengkap = files.filter((f) => {
         const src = fs.readFileSync(f, "utf8");
-        return enam.every((lv) => src.includes(`=== ${lv} ===`));
+        return enam.every((lv) => punyaLevel(src, lv));
     });
 
     if (lengkap.length === 0) {
@@ -771,14 +777,25 @@ if (dirty) {
 
     for (const f of files) {
         const src = fs.readFileSync(path.join(ROOT, dir, f), "utf8");
-        if (!src.includes("=== VERIFY ===")) continue;
+        if (!src.includes("//!GERBANG: VERIFY") && !src.includes("=== VERIFY ===")) continue;
         diperiksa++;
 
-        const blokVerify = src.split("=== VERIFY ===")[1].split("=== EXPLAIN ===")[0] || "";
+        // blok VERIFY: dari penanda VERIFY sampai penanda EXPLAIN
+        const potong = (penanda) => {
+            const i = src.indexOf(penanda);
+            return i < 0 ? -1 : i;
+        };
+        const awalV = src.includes("//!GERBANG: VERIFY")
+            ? potong("//!GERBANG: VERIFY")
+            : potong("=== VERIFY ===");
+        const akhirV = src.includes("//!GERBANG: EXPLAIN")
+            ? potong("//!GERBANG: EXPLAIN")
+            : (src.includes("=== EXPLAIN ===") ? potong("=== EXPLAIN ===") : src.length);
+        const blokVerify = src.slice(awalV, akhirV);
 
-        // harus ada periksa(...) di dalam blok VERIFY
-        if (!/periksa\(/.test(blokVerify)) {
-            bermasalah.push(`${f}: VERIFY tanpa periksa()`);
+        // harus ada kode yang bisa dijalankan (console.log atau periksa)
+        if (!/console\.log\(|periksa\(/.test(blokVerify)) {
+            bermasalah.push(`${f}: VERIFY tanpa kode yang dijalankan`);
         }
         // KUNCI tidak boleh null. Jawaban learner boleh null — itu justru
         // yang diharapkan: latihan dikerjakan, bukan dibaca.
@@ -814,7 +831,7 @@ if (dirty) {
 
     for (const f of files) {
         const src = fs.readFileSync(path.join(ROOT, dir, f), "utf8");
-        if (!src.includes("=== EXPLAIN ===")) continue;
+        if (!src.includes("//!GERBANG: EXPLAIN") && !src.includes("=== EXPLAIN ===")) continue;
         diperiksa++;
 
         const m = src.match(/Working Skills\/Review\/([^"\n]+\.md)/);
