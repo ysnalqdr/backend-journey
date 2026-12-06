@@ -1,6 +1,6 @@
 # Day 4 — `do...while` mendalam
 
-Bahan bacaan. Lanjutan `Day4_While.md`. Bagian 6 di file itu hanya pengantar.
+Bahan bacaan. Lanjutan `03_While.md`. Bagian 6 di file itu hanya pengantar.
 
 Baca sampai habis sebelum soal.
 
