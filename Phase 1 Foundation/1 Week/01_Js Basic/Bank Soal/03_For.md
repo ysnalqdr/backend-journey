@@ -59,6 +59,29 @@ pernah salah tetap disimpan, sesuai README #10.
 - **Soal 25.** F4. Kenapa do...while jarang dipakai padahal menyelesaikan
   - Jawabanku: belum
 
+## `10_ForBuild.js` — 10 dari 10 terjawab
+
+- **A1** i mulai 2, dikali 2 terus, selama di bawah 20. Berapa putaran?
+  - Jawabanku: 4
+- **A2** Sama, tapi mulai 5 dan batas 100. Berapa putaran?
+  - Jawabanku: 5
+- **A3** i mulai 10, dikurangi 3 terus, selama di atas 0.
+  - Jawabanku: 4
+- **B1** i dari 5 sampai 25, langkah 5. Berapa totalnya?
+  - Jawabanku: 75
+- **B2** i dari 1 sampai 10, langkah 2. Berapa putaran?
+  - Jawabanku: 5
+- **B3** i mulai 10, syaratnya i < 5. Berapa totalnya?
+  - Jawabanku: 0
+- **B4** i dari 0 sampai 10, langkah 5. Berapa putaran?
+  - Jawabanku: 3
+- **C1** i dari 3 turun ke 1, tambah i * i. Berapa totalnya?
+  - Jawabanku: 14
+- **C2** i dari 1 sampai 4, tambah i * 100.
+  - Jawabanku: 1000
+- **C3** i dari 2 sampai 8 langkah 2, tambah i * 10.
+  - Jawabanku: 200
+
 ## `11_BreakContinue.js` — 9 dari 9 terjawab
 
 - **S1** Berapa nilai total.

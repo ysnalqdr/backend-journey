@@ -1,7 +1,6 @@
 // 13_While.js
-// Konsep: while loop. Empat level: EASY, MEDIUM, HARD, WRITE.
-// Isi jawabanmu di baris "const jawab", ganti null dengan jawabanmu.
-// Lalu jalankan: node 13_While.js
+// Level: EASY, MEDIUM, HARD, WRITE, BUILD, VERIFY, EXPLAIN
+// Ganti null dengan jawabanmu, LALU jalankan: node 13_While.js
 
 function periksa(nomor, jawab, benar, satuan) {
     if (jawab === null) {
@@ -27,7 +26,7 @@ console.log("");
         i++;
     }
 
-    const jawab = 15;
+    const jawab = null;
 
     periksa("E1", jawab, total, "total");
 }
@@ -42,7 +41,7 @@ console.log("");
         i++;
     }
 
-    const jawab = 0;
+    const jawab = null;
 
     periksa("E2", jawab, jalan, "kali jalan");
 }
@@ -57,7 +56,7 @@ console.log("");
         i -= 7;
     }
 
-    const jawab = 3;
+    const jawab = null;
 
     periksa("E3", jawab, hitung, "putaran");
 }
@@ -69,7 +68,7 @@ console.log("");
 
 // M1. Perubahan i tidak pernah terjadi.
 {
-    const jawab = "tak berujung";
+    const jawab = null;
 
     periksa("M1", jawab, "tak berujung", "keterangan");
 }
@@ -84,7 +83,7 @@ console.log("");
         i++;
     }
 
-    const jawab = 0;
+    const jawab = null;
 
     periksa("M2", jawab, total, "total");
 }
@@ -102,7 +101,7 @@ console.log("");
         i++;
     }
 
-    const jawab = 17;
+    const jawab = null;
 
     periksa("M3", jawab, total, "total");
 }
@@ -127,7 +126,7 @@ console.log("");
         i++;
     }
 
-    const jawab = 24;
+    const jawab = null;
 
     periksa("H1", jawab, total, "total");
 }
@@ -142,7 +141,7 @@ console.log("");
         langkah++;
     }
 
-    const jawab = 6;
+    const jawab = null;
 
     periksa("H2", jawab, langkah, "langkah");
 }
@@ -208,8 +207,8 @@ console.log("");
 //   b) Angka mana yang seharusnya TIDAK ikut tercetak? (tulis sebagai teks)
 
 {
-    const jawabA = 6;
-    const jawabB = "0";
+    const jawabA = null;
+    const jawabB = null;
 
     periksa("V1a jumlah angka tercetak", jawabA, 6, "angka");
 
@@ -225,11 +224,8 @@ console.log("");
 console.log("");
 console.log("");
 console.log("=== BUILD ===");
-console.log("Membangun while per konsep, sebelum gerbang.");
-console.log("");
 
-console.log("=== Konsep A - while sama dengan for ===");
-
+// B1. while yang sama dengan for. Berapa totalnya?
 {
     let i = 1;
     let total = 0;
@@ -239,14 +235,11 @@ console.log("=== Konsep A - while sama dengan for ===");
         i++;
     }
 
-    const jawab = 21;
-
-    periksa("A", jawab, total, "total");
+    const jawab = null;
+    periksa("B1", jawab, total, "total");
 }
 
-console.log("");
-console.log("=== Konsep B - kondisi gagal sejak awal ===");
-
+// B2. Kondisi sudah salah sejak awal. Berapa putaran?
 {
     let i = 7;
     let hitung = 0;
@@ -256,14 +249,11 @@ console.log("=== Konsep B - kondisi gagal sejak awal ===");
         i++;
     }
 
-    const jawab = 0;
-
-    periksa("B", jawab, hitung, "putaran");
+    const jawab = null;
+    periksa("B2", jawab, hitung, "putaran");
 }
 
-console.log("");
-console.log("=== Konsep C - bentuk perubahan ===");
-
+// B3. Tiap putaran menambah i * 10. Berapa totalnya?
 {
     let i = 1;
     let total = 0;
@@ -273,14 +263,11 @@ console.log("=== Konsep C - bentuk perubahan ===");
         i++;
     }
 
-    const jawab = 100;
-
-    periksa("C", jawab, total, "total");
+    const jawab = null;
+    periksa("B3", jawab, total, "total");
 }
 
-console.log("");
-console.log("=== Konsep D - deteksi bug ===");
-
+// B4. Perhatikan urutan i++ dan total += i. Berapa totalnya?
 {
     let i = 1;
     let total = 0;
@@ -290,33 +277,12 @@ console.log("=== Konsep D - deteksi bug ===");
         total += i;
     }
 
-    const jawabSalah = 20;
-    const jawabBenar = 15;
-
-    periksa("D nilai sebenarnya", jawabSalah, total, "total");
-    periksa("D nilai seharusnya", jawabBenar, 15, "total");
+    const jawab = null;
+    periksa("B4", jawab, total, "total");
 }
 
-console.log("");
-console.log("=== Bentuk yang benar ===");
-
+// B5. while (i) berhenti saat i bernilai 0. i mulai 6, langkah -2.
 {
-    let i = 1;
-    let total = 0;
-
-    while (i <= 5) {
-        total += i;
-        i++;
-    }
-
-    console.log("total dengan urutan benar:", total);
-}
-
-console.log("");
-console.log("=== Jebakan: while (i) dengan langkah 2 dari angka ganjil ===");
-
-{
-
     let i = 6;
     let hitung = 0;
 
@@ -325,7 +291,8 @@ console.log("=== Jebakan: while (i) dengan langkah 2 dari angka ganjil ===");
         i -= 2;
     }
 
-    periksa("Jebakan (versi genap)", 3, hitung, "putaran");
+    const jawab = null;
+    periksa("B5", jawab, hitung, "putaran");
 }
 
 console.log("=== EXPLAIN ===");
