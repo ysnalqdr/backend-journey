@@ -1,7 +1,7 @@
 # Functions & Scope
 
-**Status:** belum mulai
-**Mulai:** -
+**Status:** berjalan
+**Mulai:** 2026-12-03
 **Selesai:** -
 
 ## Goal
@@ -42,6 +42,9 @@ berbeda**, dan ruang itu punya nama — **scope**.
 - [x] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
 - [x] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
 - [ ] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
+
+**File latihan:** `Exercises/19_Function Scope.js` — dibuat 2026-12-06, enam level,
+11 soal. Jawaban dikosongkan: learner mengerjakan dari nol, bukan membaca kunci.
 
 ---
 
