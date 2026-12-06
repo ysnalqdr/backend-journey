@@ -1,5 +1,3 @@
-// Lalu jalankan: node 15_Nested.js
-
 //!GERBANG: EASY
 console.log("Loop dalam jalan penuh setiap kali loop luar jalan satu kali.");
 
@@ -118,63 +116,31 @@ console.log("Nested loop digabung dengan ternary, continue, dan akumulasi.");
 //!GERBANG: WRITE
 
 // Soal 9 tulis dua loop bersarang yang menghasilkan array pola segitiga
-//     Untuk n = 3 hasilnya ["*1", "**2", "***3"].
-//     Untuk n = 1 hasilnya ["*1"].
-//     Untuk n = 0 hasilnya [].
+// n = 3 hasilnya ["*1", "**2", "***3"]. n = 1 hasilnya ["*1"]. n = 0 hasilnya [].
 
-{
-    const n = 3;
-    const hasil = [];
-
-    for (let i = 1; i <= n; i++) {
-        let bintang = "";
-        for (let j = 1; j <= i; j++) {
-            bintang += "*";
-        }
-        hasil.push(bintang + i);
+const n = 3;
+const hasil = [];
+for (let i = 1; i <= n; i++) {
+    let bintang = "";
+    for (let j = 1; j <= i; j++) {
+        bintang += "*";
     }
-
-    console.log("W1 hasil untuk n = 3: " + JSON.stringify(hasil));
-
-    const uji = [
-        [3, ["*1", "**2", "***3"]],
-        [1, ["*1"]],
-        [0, []],
-        [4, ["*1", "**2", "***3", "****4"]],
-    ];
-    let lulus = 0;
-
-    for (const [masuk, harap] of uji) {
-        const keluar = [];
-        for (let i = 1; i <= masuk; i++) {
-            let b = "";
-            for (let j = 1; j <= i; j++) b += "*";
-            keluar.push(b + i);
-        }
-        if (JSON.stringify(keluar) === JSON.stringify(harap)) lulus++;
-    }
-
-    if (lulus === uji.length) {
-        console.log("W1: benar, lulus " + lulus + " dari " + uji.length + " kasus");
-    } else {
-        console.log("W1: salah, lulus " + lulus + " dari " + uji.length + " kasus");
-    }
+    hasil.push(bintang + i);
 }
+console.log(hasil);
 
 //!GERBANG: VERIFY
 
-// Soal 10 aI menulis ini untuk "hitung total putaran nested 3 x 4"
-//   let hitung = 0;
-//   for (let i = 1; i <= 3; i++) {
-//       for (let j = 1; j <= 4; j++) {
-//           hitung++;
-//       }
-//   }
-//   console.log(hitung);
+// Soal 10 AI menulis ini untuk "hitung total putaran nested 3 x 4".
+// Berapa hasilnya, dan apakah itu yang dimaksud?
 
-{
-
+let hitung = 0;
+for (let i = 1; i <= 3; i++) {
+    for (let j = 1; j <= 4; j++) {
+        hitung++;
+    }
 }
+console.log(hitung);
 
 //!GERBANG: EXPLAIN
 

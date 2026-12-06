@@ -96,52 +96,32 @@
 
 //!GERBANG: WRITE
 
-// Soal 9 tulis fungsi jumlahkanArray
-//   1. `const totalAbsen` lalu `+=` -> diubah jadi `let`
-//   2. `i <= nama.length` -> diubah jadi `i <`
-{
-    function absen(nama) {
-        let totalAbsen = 0;
-        for (let i = 0; i < nama.length; i++) {
-            totalAbsen += nama[i];
-        }
-        return totalAbsen;
+// Soal 9 tulis fungsi jumlahkanArray(daftar) yang mengembalikan jumlah semua isi
+// jumlahkanArray([1, 2, 3]) = 6. jumlahkanArray([]) = 0.
+// jumlahkanArray([5, -5]) = 0.
+
+function jumlahkanArray(daftar) {
+    let total = 0;
+    for (let i = 0; i < daftar.length; i++) {
+        total += daftar[i];
     }
-
-    const kasus = [
-        [[1, 2, 3], 6],
-        [[10], 10],
-        [[], 0],
-        [[5, -5], 0],
-    ];
-
-    let lulus = 0;
-    kasus.forEach(([masuk, harusnya]) => {
-        const hasil = absen(masuk);
-        const ok = hasil === harusnya;
-        if (ok) lulus++;
-        console.log("W1 absen(" + JSON.stringify(masuk) + ") = " + hasil +
-            (ok ? " benar" : " SALAH, harusnya " + harusnya));
-    });
-    console.log("W1: " + lulus + " dari " + kasus.length + " kasus lulus");
+    return total;
 }
+console.log(jumlahkanArray([1, 2, 3]));
+console.log(jumlahkanArray([]));
+console.log(jumlahkanArray([5, -5]));
 
 //!GERBANG: VERIFY
-console.log("Kode dari AI. Cek apakah benar.");
 
-// Soal 10 aI menulis loop dengan <=
-{
-    const nilai = [10, 20, 30];
-    let total = 0;
-    for (let i = 0; i <= nilai.length; i++) {
-        total += nilai[i];
-    }
+// Soal 10 AI menulis ini untuk "jumlahkan semua isi array".
+// Ada satu bug. Berapa hasil sebenarnya?
 
-    console.log(isNaN(total) ? "NaN" : total);
-    console.log("V1 catatan: i <= length membuat putaran terakhir nilai[3] = undefined");
-    console.log("V1 total sebenarnya =", total, "(NaN)");
-    console.log("           total = 10 + 20 + 30 + undefined = NaN");
+const nilai = [10, 20, 30];
+let totalNilai = 0;
+for (let i = 0; i <= nilai.length; i++) {
+    totalNilai += nilai[i];
 }
+console.log(totalNilai);
 
 //!GERBANG: EXPLAIN
 console.log("Kode ini BENAR. Tulis komentar review.");

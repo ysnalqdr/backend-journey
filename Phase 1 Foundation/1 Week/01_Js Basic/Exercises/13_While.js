@@ -111,59 +111,16 @@
 //!GERBANG: WRITE
 
 // Soal 9 tulis while yang mengisi array dengan angka dari n turun sampai 1
-//     Untuk n = 5 hasilnya [5, 4, 3, 2, 1].
-//     Untuk n = 1 hasilnya [1].
-//     Untuk n = 0 hasilnya [] (array kosong).
+// n = 5 hasilnya [5, 4, 3, 2, 1]. n = 1 hasilnya [1]. n = 0 hasilnya [].
 
-{
-    const n = 5;
-    let i = n;
-    const hasil = [];
-
-    while (i > 0) {
-        hasil.push(i);
-        i--;
-    }
-
-    const uji = [
-        [5, [5, 4, 3, 2, 1]],
-        [1, [1]],
-        [0, []],
-        [3, [3, 2, 1]],
-    ];
-    let lulus = 0;
-
-    for (const [masuk, harap] of uji) {
-        let j = masuk;
-        const keluar = [];
-        while (j > 0) {
-            keluar.push(j);
-            j--;
-        }
-        if (JSON.stringify(keluar) === JSON.stringify(harap)) lulus++;
-    }
-
-    if (lulus === uji.length) {
-        console.log("W1: benar, lulus " + lulus + " dari " + uji.length + " kasus");
-    } else {
-        console.log("W1: salah, lulus " + lulus + " dari " + uji.length + " kasus");
-    }
+const n = 5;
+let i = n;
+const hasil = [];
+while (i > 0) {
+    hasil.push(i);
+    i--;
 }
-
-//!GERBANG: VERIFY
-
-// Soal 10 aI menulis ini untuk "cetak angka 5 sampai 1"
-//   let i = 5;
-//   while (i >= 0) {
-//       console.log(i);
-//       i--;
-//   }
-//   a) Berapa angka yang tercetak? (satu nilai)
-//   b) Angka mana yang seharusnya TIDAK ikut tercetak? (tulis sebagai teks)
-
-// Tulis jawabanmu di sini, lalu jalankan.
-// a) Berapa angka yang tercetak?
-// b) Angka mana yang seharusnya tidak ikut tercetak?
+console.log(hasil);
 
 //!GERBANG: BUILD
 
@@ -230,6 +187,17 @@
     }
 
     console.log(hitung);
+}
+
+//!GERBANG: VERIFY
+
+// Soal 10 AI menulis ini untuk "cetak angka 5 sampai 1".
+// Ada satu bug. Berapa angka yang tercetak, dan angka mana yang berlebih?
+
+let angka = 5;
+while (angka >= 0) {
+    console.log(angka);
+    angka--;
 }
 
 //!GERBANG: EXPLAIN

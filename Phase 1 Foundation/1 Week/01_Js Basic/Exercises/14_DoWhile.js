@@ -1,7 +1,4 @@
-// Lalu jalankan: node 14_DoWhile.js
-
 //!GERBANG: EASY
-console.log("do...while memeriksa kondisi SETELAH badan, jadi badan jalan minimal sekali.");
 
 // Soal 1 do...while biasa
 {
@@ -84,7 +81,6 @@ console.log("do...while memeriksa kondisi SETELAH badan, jadi badan jalan minima
 }
 
 //!GERBANG: HARD
-console.log("do...while digabung dengan ternary, modulus, dan kondisi ganda.");
 
 // Soal 7 deret Collatz, berhenti saat angka jadi 1
 {
@@ -114,46 +110,37 @@ console.log("do...while digabung dengan ternary, modulus, dan kondisi ganda.");
 
 //!GERBANG: WRITE
 
-// Soal 9 tulis do...while yang mengisi array dengan angka 2, 6, 10, 14, ..
-//     Mulai dari 2, naik 4, sampai nilainya >= n.
-//     Untuk n = 14 hasilnya [2, 6, 10, 14].
-//     Untuk n = 22 hasilnya [2, 6, 10, 14, 18, 22].
-//     Untuk n = 3 hasilnya [2].
-//     Untuk n = 0 hasilnya [2]  <- minimal satu angka, itu sifat do...while.
+// Soal 9 tulis do...while yang mengisi array dengan angka 2, 6, 10, 14, ...
+// Mulai dari 2, naik 4, berhenti saat nilainya melebihi n.
+// n = 14 hasilnya [2, 6, 10, 14]. n = 22 hasilnya [2, 6, 10, 14, 18, 22].
+// n = 3 hasilnya [2]. n = 0 hasilnya [2] — do...while selalu jalan sekali.
 
-{
-    const n = 14;
-    const hasil = [];
-    let i = 2;
+const n = 14;
+const hasil = [];
+let i = 2;
+do {
+    hasil.push(i);
+    i += 4;
+} while (i <= n);
+console.log(hasil);
 
-    do {
-        hasil.push(i);
-        i += 4;
-    } while (i <= n);
+//!GERBANG: VERIFY
 
-    console.log("W1 hasil untuk n = 14: " + JSON.stringify(hasil));
+// Soal 10 AI menulis ini untuk "cetak angka 1 sampai 3".
+// Berapa baris yang tercetak, dan apa isinya?
 
-    const uji = [
-        [14, [2, 6, 10, 14]],
-        [22, [2, 6, 10, 14, 18, 22]],
-        [3, [2]],
-        [0, [2]],
-    ];
-    let lulus = 0;
+let angka = 1;
+do {
+    console.log(angka);
+    angka++;
+} while (angka < 1);
 
-    for (const [masuk, harap] of uji) {
-        let j = 2;
-        const keluar = [];
-        do {
-            keluar.push(j);
-            j += 4;
-        } while (j <= masuk);
-        if (JSON.stringify(keluar) === JSON.stringify(harap)) lulus++;
-    }
+//!GERBANG: EXPLAIN
 
-    if (lulus === uji.length) {
-        console.log("W1: benar, lulus " + lulus + " dari " + uji.length + " kasus");
-    } else {
-        console.log("W1: salah, lulus " + lulus + " dari " + uji.length + " kasus");
-    }
-}
+// Soal 11 tulis komentar review untuk kode ini.
+// let i = 1;
+// do {
+//     console.log(i);
+//     i += 2;
+// } while (i <= 6);
+// Tulis komentarmu di Working Skills/Review/09_Komentar DoWhile.md

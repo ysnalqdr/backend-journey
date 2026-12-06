@@ -113,53 +113,33 @@ console.log("return menghentikan fungsi, dan parameter itu lokal.");
 }
 
 //!GERBANG: WRITE
-console.log("Ditulis learner 2026-11-25, 3 dari 3 kasus lulus.");
 
-{
-    function hitungDiskon(harga, persen) {
-        const potongan = harga * persen / 100;
-        return harga - potongan;
-    }
+// Soal 9 tulis fungsi hitungDiskon(harga, persen) yang mengembalikan harga
+// setelah dipotong persen.
+// hitungDiskon(100000, 10) = 90000. hitungDiskon(50000, 20) = 40000.
+// hitungDiskon(75000, 0) = 75000.
 
-    const kasus = [
-        [100000, 10, 90000],
-        [50000, 20, 40000],
-        [75000, 0, 75000],
-    ];
-
-    let lulus = 0;
-    kasus.forEach(([h, p, harusnya]) => {
-        const hasil = hitungDiskon(h, p);
-        const ok = hasil === harusnya;
-        if (ok) lulus++;
-        console.log("W1 hitungDiskon(" + h + ", " + p + ") = " + hasil +
-            (ok ? " benar" : " SALAH, harusnya " + harusnya));
-    });
-    console.log("W1: " + lulus + " dari " + kasus.length + " kasus lulus");
+function hitungDiskon(harga, persen) {
+    const potongan = harga * persen / 100;
+    return harga - potongan;
 }
+console.log(hitungDiskon(100000, 10));
+console.log(hitungDiskon(50000, 20));
+console.log(hitungDiskon(75000, 0));
 
 //!GERBANG: VERIFY
-console.log("Kode dari AI. Output benar, tapi kodenya salah.");
 
-{
-    function hitungDiskonSalah(harga, persen) {
-        const potongan = harga * 20 / 100;
-        return harga - potongan;
-    }
+// Soal 10 AI menulis ini untuk "hitung harga setelah diskon".
+// Outputnya benar untuk persen = 20. Tapi ada yang salah.
+// Panggil dengan persen 10, 50, dan 0. Apa yang terjadi?
 
-    const hasil10 = hitungDiskonSalah(50000, 10);
-    const hasil50 = hitungDiskonSalah(50000, 50);
-    const hasil0 = hitungDiskonSalah(50000, 0);
-
-    console.log(hasil10);
-
-    console.log("V1 hitungDiskonSalah(50000, 10) =", hasil10);
-    console.log("V1 hitungDiskonSalah(50000, 50) =", hasil50);
-    console.log("V1 hitungDiskonSalah(50000, 0)  =", hasil0);
-    console.log("Hasil sebenarnya: 40000 (AI benar soal output)");
-    console.log("Tapi kodenya salah: 20 ditulis mati, parameter persen diabaikan.");
-    console.log("Tiga pemanggilan berbeda menghasilkan angka yang sama.");
+function hitungDiskonSalah(harga, persen) {
+    const potongan = harga * 20 / 100;
+    return harga - potongan;
 }
+console.log(hitungDiskonSalah(50000, 10));
+console.log(hitungDiskonSalah(50000, 50));
+console.log(hitungDiskonSalah(50000, 0));
 
 //!GERBANG: EXPLAIN
 console.log("Kode ini BENAR, tapi tetap harus dikomentari.");
