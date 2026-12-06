@@ -1,4 +1,6 @@
-// Soal 1. User punya saldo 150000, harga tiket 250000. Bisa bayar?
+//!BELAJAR KONSEP 1: if / else dan ternary
+
+// Soal 1 User punya saldo 150000, harga tiket 250000. Bisa bayar?
 
 const saldo = 150000;
 const hargaTiket = 250000;
@@ -9,7 +11,7 @@ if (saldo >= hargaTiket) {
   console.log("Saldo tidak cukup");
 }
 
-// Soal 2. Nilai 95, tentukan hurufnya.
+// Soal 2 Nilai 95, tentukan hurufnya.
 
 const nilai = 95;
 
@@ -23,7 +25,7 @@ if (nilai >= 90) {
   console.log("D");
 }
 
-// Soal 3. Nilai 85, tentukan hurufnya.
+// Soal 3 Nilai 85, tentukan hurufnya.
 
 const nilai2 = 85;
 
@@ -35,19 +37,21 @@ if (nilai2 >= 90) {
   console.log("C");
 }
 
-// Soal 4. Stok 0, tentukan labelnya pakai ternary.
+// Soal 4 Stok 0, tentukan labelnya pakai ternary.
 
 const stok = 0;
 const labelStok = stok > 0 ? "Tersedia" : "Habis";
 console.log(labelStok);
 
-// Soal 5. Stok -5, tentukan labelnya pakai ternary.
+// Soal 5 Stok -5, tentukan labelnya pakai ternary.
 
 const stokMinus = -5;
 const labelStokMinus = stokMinus > 0 ? "Tersedia" : "Habis";
 console.log(labelStokMinus);
 
-// Soal 6. Role "user", tentukan aksesnya pakai switch.
+//!BELAJAR KONSEP 2: switch
+
+// Soal 6 Role "user", tentukan aksesnya pakai switch.
 
 const role = "user";
 
@@ -62,7 +66,7 @@ switch (role) {
     console.log("Akses tamu");
 }
 
-// Soal 7. Level 2, tentukan aksesnya pakai switch.
+// Soal 7 Level 2, tentukan aksesnya pakai switch.
 
 const level = 2;
 let akses = "";
@@ -81,7 +85,7 @@ switch (level) {
 
 console.log(akses);
 
-// Soal 8. Ada bug di mana, dan untuk input apa bug ini muncul?
+// Soal 8 Ada bug di mana, dan untuk input apa bug ini muncul?
 
 const tier = "platinum";
 let benefit = "";
@@ -114,7 +118,7 @@ switch (tier2) {
 
 console.log(benefit2);
 
-// Soal 9. Tulis switch dari nol. Status "member" dapat potongan 10,
+// Soal 9 Tulis switch dari nol. Status "member" dapat potongan 10,
 
 const status = "member";
 let potongan = 0;
@@ -133,7 +137,7 @@ switch (status) {
 
 console.log(potongan);
 
-// Soal 10. Ada bug di mana?
+// Soal 10 Ada bug di mana?
 
 const role2 = "admin";
 
@@ -145,7 +149,9 @@ switch (role2) {
     break;
 }
 
-// Soal 11. Halaman login. email berisi teks, password berisi "".
+//!BELAJAR KONSEP 3: operator logika
+
+// Soal 11 Halaman login. email berisi teks, password berisi "".
 
 const email = "yasin@mail.com";
 const password = "";
@@ -156,9 +162,9 @@ if (email && password) {
   console.log("Lengkapi dulu");
 }
 
-// Soal 12. Dari kode di atas, sisi mana yang menentukan hasilnya, dan kenapa?
+// Soal 12 Dari kode di atas, sisi mana yang menentukan hasilnya, dan kenapa?
 
-// Soal 13. Kalau password diisi "123", apa yang berubah?
+// Soal 13 Kalau password diisi "123", apa yang berubah?
 
 const email2 = "yasin@mail.com";
 const password2 = "123";
@@ -169,41 +175,43 @@ if (email2 && password2) {
   console.log("Lengkapi dulu");
 }
 
-// Soal 14. kupon berisi "". Baris pertama mencetak apa?
+// Soal 14 kupon berisi "". Baris pertama mencetak apa?
 
 const kupon = "";
 
 console.log(kupon && "kupon dipakai");
 
-// Soal 15. Baris kedua mencetak apa?
+// Soal 15 Baris kedua mencetak apa?
 
 console.log(kupon || "tanpa kupon");
 
-// Soal 16. Kalau kupon diisi "HEMAT50", apa yang berubah di kedua baris?
+// Soal 16 Kalau kupon diisi "HEMAT50", apa yang berubah di kedua baris?
 
 const kupon2 = "HEMAT50";
 
 console.log(kupon2 && "kupon dipakai");
 console.log(kupon2 || "tanpa kupon");
 
-// Soal 17. stok berisi 0. Baris pertama mencetak apa?
+//!BELAJAR KONSEP 4: nilai falsy
+
+// Soal 17 stok berisi 0. Baris pertama mencetak apa?
 
 const stokToko = 0;
 
 console.log(stokToko && "stok ada");
 
-// Soal 18. Baris kedua mencetak apa?
+// Soal 18 Baris kedua mencetak apa?
 
 console.log(stokToko || "stok habis");
 
-// Soal 19. Mana yang benar dan mana yang menyesatkan?
+// Soal 19 Mana yang benar dan mana yang menyesatkan?
 
 const stokGudang = 0;
 
 console.log(stokGudang || 100);
 console.log(stokGudang ?? 100);
 
-// Soal 20. user bernilai null. Berapa baris tercetak, isinya apa?
+// Soal 20 user bernilai null. Berapa baris tercetak, isinya apa?
 
 const userA = null;
 
@@ -217,9 +225,9 @@ if (userA && userA.nama === "Yasin") {
 
 console.log("selesai");
 
-// Soal 21. Apakah user.nama === "Yasin" pernah dieksekusi?
+// Soal 21 Apakah user.nama === "Yasin" pernah dieksekusi?
 
-// Soal 22. Kalau user && dihapus, apa yang terjadi?
+// Soal 22 Kalau user && dihapus, apa yang terjadi?
 
 const userB = null;
 
@@ -236,7 +244,9 @@ try {
   console.log("ERROR:", e.message);
 }
 
-// Soal 23. user berisi { nama: "" }. Berapa baris tercetak?
+//!BELAJAR KONSEP 5: perbandingan
+
+// Soal 23 user berisi { nama: "" }. Berapa baris tercetak?
 
 const userC = { nama: "" };
 
@@ -250,9 +260,9 @@ if (userC && userC.nama) {
 
 console.log("selesai");
 
-// Soal 24. user truthy, tapi kenapa masuk else? Bagian mana yang menentukan?
+// Soal 24 user truthy, tapi kenapa masuk else? Bagian mana yang menentukan?
 
-// Soal 25. Kalau user.nama diisi "Yasin", apa yang berubah?
+// Soal 25 Kalau user.nama diisi "Yasin", apa yang berubah?
 
 const userD = { nama: "Yasin" };
 
@@ -269,18 +279,18 @@ console.log("selesai");
 console.log(userD && userD.nama);
 console.log(typeof (userD && userD.nama));
 
-// Soal 26. user truthy, nama "Yasin". tampilan = user && user.nama.
+// Soal 26 user truthy, nama "Yasin". tampilan = user && user.nama.
 
 const userE = { nama: "Yasin" };
 
 const tampilanE = userE && userE.nama;
 console.log(tampilanE);
 
-// Soal 27. typeof tampilan menghasilkan apa?
+// Soal 27 typeof tampilan menghasilkan apa?
 
 console.log(typeof tampilanE);
 
-// Soal 28. Kalau ditambah || "Tamu", apa yang berubah?
+// Soal 28 Kalau ditambah || "Tamu", apa yang berubah?
 
 const tampilanF = userE && userE.nama || "Tamu";
 console.log(tampilanF);
@@ -298,19 +308,21 @@ console.log(b && "jeruk");
 console.log(a || "jeruk");
 console.log(c || "jeruk");
 
-// Soal 29. nama berisi "". tampil1 = nama || "Tamu". Isinya apa?
+// Soal 29 nama berisi "". tampil1 = nama || "Tamu". Isinya apa?
 
 const namaKosong = "";
 
 const tampil1 = namaKosong || "Tamu";
 console.log(tampil1);
 
-// Soal 30. tampil2 = nama ?? "Tamu". Isinya apa?
+//!BELAJAR KONSEP 6: gabungan
+
+// Soal 30 tampil2 = nama ?? "Tamu". Isinya apa?
 
 const tampil2 = namaKosong ?? "Tamu";
 console.log(tampil2);
 
-// Soal 31. Mana yang lebih tepat untuk kasus ini?
+// Soal 31 Mana yang lebih tepat untuk kasus ini?
 
 const namaNull = null;
 console.log(namaNull || "Tamu");
@@ -320,7 +332,7 @@ const umur = 0;
 console.log(umur || 18);
 console.log(umur ?? 18);
 
-// Soal 32. Tulis dari nol. Guard 3 tingkat: pesanan bisa null,
+// Soal 32 Tulis dari nol. Guard 3 tingkat: pesanan bisa null,
 
 const pesanan = { user: { nama: "Yasin" } };
 
@@ -343,14 +355,14 @@ for (const p of kasus) {
   console.log(hasil);
 }
 
-// Soal 33. belumDibaca = 3. Apa hasil !x dan !!x?
+// Soal 33 belumDibaca = 3. Apa hasil !x dan !!x?
 
 const belumDibaca = 3;
 
 console.log(!belumDibaca);
 console.log(!!belumDibaca);
 
-// Soal 34. stok = 0. Apa hasil !stok, dan kenapa if jalan?
+// Soal 34 stok = 0. Apa hasil !stok, dan kenapa if jalan?
 
 const stokNol = 0;
 
@@ -360,7 +372,7 @@ if (!stokNol) {
   console.log("Stok habis");
 }
 
-// Soal 35. Kalau stok = 5, apakah "Stok habis" tetap tercetak?
+// Soal 35 Kalau stok = 5, apakah "Stok habis" tetap tercetak?
 
 const stokLima = 5;
 
@@ -372,7 +384,7 @@ if (!stokLima) {
   console.log("Stok tersedia");
 }
 
-// Soal 36. Ada bug di mana?
+// Soal 36 Ada bug di mana?
 
 const namaForm = "";
 
@@ -380,7 +392,7 @@ if (!namaForm) {
   console.log("Nama wajib diisi");
 }
 
-// Soal 37. Ada bug di mana?
+// Soal 37 Ada bug di mana?
 
 const stokTokoB = 10;
 const stokNolB = 0;
@@ -393,7 +405,7 @@ if (tersedia) {
   console.log("Kirim email restock");
 }
 
-// Soal 38. jumlah = 5, adaPesanan = !jumlah. Apa isinya, dan bug di mana?
+// Soal 38 jumlah = 5, adaPesanan = !jumlah. Apa isinya, dan bug di mana?
 
 const jumlahPesanan = 5;
 const adaPesanan = !!jumlahPesanan;
@@ -406,7 +418,7 @@ if (adaPesanan) {
   console.log("Belum ada pesanan");
 }
 
-// Soal 39. Gabung ! dengan &&.
+// Soal 39 Gabung ! dengan &&.
 
 const sudahLogin = true;
 const punyaTiket = false;
@@ -419,7 +431,9 @@ if (sudahLogin && !punyaTiket) {
   console.log("Silakan login");
 }
 
-// Soal 40. Prioritas ! vs &&.
+//!BELAJAR KONSEP 7: bug nyata
+
+// Soal 40 Prioritas ! vs &&.
 
 const x = true;
 const y = false;
@@ -427,7 +441,7 @@ const y = false;
 console.log(!x && y);
 console.log(!(x && y));
 
-// Soal 41. Tulis dari nol: tiga cabang pakai !
+// Soal 41 Tulis dari nol: tiga cabang pakai !
 
 const user = { nama: "Yasin" };
 
@@ -439,7 +453,7 @@ if (user && user.nama) {
   console.log("belum login");
 }
 
-// Soal 42. diskonA = 0, diskonB = null. Empat baris: || dan ??.
+// Soal 42 diskonA = 0, diskonB = null. Empat baris: || dan ??.
 
 const diskonA = 0;
 const diskonB = null;
@@ -449,14 +463,14 @@ console.log(diskonA ?? 10);
 console.log(diskonB || 10);
 console.log(diskonB ?? 10);
 
-// Soal 43. Ada bug di mana?
+// Soal 43 Ada bug di mana?
 
 const namaKosong2 = "";
 
 console.log(namaKosong2 ?? "Tamu");
 console.log(namaKosong2 || "Tamu");
 
-// Soal 44. limitDariClient = 0. limit pakai ??, lalu ternary.
+// Soal 44 limitDariClient = 0. limit pakai ??, lalu ternary.
 
 const limitDariClient = 0;
 const limitDefault = 10;
@@ -471,7 +485,7 @@ const limitDariClientNull = null;
 const limitNull = limitDariClientNull ?? limitDefault;
 console.log(limitNull);
 
-// Soal 45. jumlahNotif = 0, pengaturan = null. Rantai ?? lalu ||.
+// Soal 45 jumlahNotif = 0, pengaturan = null. Rantai ?? lalu ||.
 
 const jumlahNotif = 0;
 const pengaturan = null;
@@ -484,7 +498,7 @@ console.log(nilaiA);
 console.log(nilaiB);
 console.log(nilaiC);
 
-// Soal 46. Tulis dari nol. limit null -> 10, diskon 0 harus tetap 0.
+// Soal 46 Tulis dari nol. limit null -> 10, diskon 0 harus tetap 0.
 
 const limitDariDb = null;
 const diskonDariDb = 0;

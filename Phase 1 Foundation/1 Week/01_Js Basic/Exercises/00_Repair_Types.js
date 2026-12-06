@@ -1,5 +1,5 @@
-// DAY 2.5 REPAIR
-// Types and comparison
+//!BELAJAR KONSEP 1: perbandingan angka vs teks
+
 // Format tiap baris: GUESS (dugaan sebelum jalan) REALITY (hasil sebenarnya) RESULT
 // Dugaan yang salah sengaja disimpan, lihat README rule 10
 
@@ -13,58 +13,38 @@ console.log("9" < "60");            // GUESS true    REALITY false   WRONG
 
 console.log("2" > "10");            // GUESS false   REALITY true    WRONG
 
+//!BELAJAR KONSEP 2: angka vs teks
+
 console.log(90);                    // REALITY 90
 console.log("90");                  // REALITY 90, terlihat sama tapi ini teks
 console.log(typeof 90);             // REALITY number
 console.log(typeof "90");           // REALITY string
 
+//!BELAJAR KONSEP 3: operator memaksa tipe
+
 console.log("90" * 1);              // REALITY 90, number, operator kali hanya untuk hitung
 console.log("90" + 0);              // REALITY 900, STRING, operator tambah menggabungkan teks
 console.log("90" - 0);              // REALITY 90, number
 
+//!BELAJAR KONSEP 4: konversi tidak cukup
+
 //     konversi saja tidak cukup, karena Number("abc") menghasilkan NaN,
+console.log(Number("abc"));         // REALITY NaN
+console.log(Number.isNaN(Number("abc")));
 
-console.log(0 == "");               // GUESS true    REALITY true    OK
-console.log(0 === "");              // GUESS false   REALITY false   OK
-console.log(false == 0);            // GUESS true    REALITY true    OK
-console.log(false === 0);           // GUESS false   REALITY false   OK
-console.log(null == undefined);     // GUESS true    REALITY true    OK
-console.log(null === undefined);    // GUESS false   REALITY false   OK
-console.log("5" == 5);              // GUESS true    REALITY true    OK
-console.log("5" === 5);             // GUESS false   REALITY false   OK
-
-console.log(NaN == NaN);            // GUESS false   REALITY false   OK tapi alasannya salah
-//        kedua sisi tipenya sama, jadi == membandingkan langsung,
-
-console.log(Number.isNaN(NaN));     // REALITY true
-
-//       == true, langkah 3 algoritma, angka vs teks, teks jadi angka
-//       === false, hanya satu langkah, tipe berbeda jadi langsung berhenti
-//       == true, langkah 3, angka vs teks, "" jadi Number("") yaitu 0
-//       === false, tipe berbeda, angka vs teks
-//     cek pakai Number.isNaN(value), yang memeriksa nilai bukan membandingkan
+//!BELAJAR KONSEP 5: falsy di dalam if
 
 const stok = 0;
-console.log(Boolean(stok));         // GUESS false   REALITY false   OK
-if (stok) {
-  console.log("Tiket tersedia");    // GUESS true    REALITY tidak jalan   WRONG
-} else {
-  console.log("Tiket habis");       // GUESS true    REALITY jalan   OK
-}
-
 const saldoA = 0;
-const saldoB = undefined;
-
-if (!saldoA) console.log("A dianggap kosong");  // GUESS true    REALITY jalan   OK
-if (!saldoB) console.log("B dianggap kosong");  // GUESS true    REALITY jalan   OK
-
-if (stok > 0) console.log("C: tersedia");
-if (stok === 0) console.log("C: habis");
-if (saldoA !== undefined) console.log("C: saldo diketahui");
+const diskon = 0;
 
 if (stok === 0) console.log("Habis");
-
 if (saldoA === 0) console.log("Saldo kosong");
-
-const diskon = 0;
 if (diskon === 0) console.log("Tanpa diskon");
+
+const tiket = 1;
+if (tiket) {
+    console.log("Tiket tersedia");    // GUESS true    REALITY jalan   OK
+} else {
+    console.log("Tiket habis");
+}

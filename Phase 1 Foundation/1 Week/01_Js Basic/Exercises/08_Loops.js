@@ -1,118 +1,61 @@
-// for
+//!BELAJAR KONSEP 1: for
 
-for (let i = 0; i < 3; i++) {
+for (let i = 1; i <= 3; i++) {
     console.log(i);
 }
 
-for (let i = 0; i < 3; i++) {
-    console.log("kurang dari:", i);
+//!BELAJAR KONSEP 2: variasi batas
+
+for (let i = 1; i <= 4; i++) {
+    console.log(i);
 }
 
-for (let i = 0; i <= 3; i++) {
-    console.log("kurang atau sama:", i);
+//!BELAJAR KONSEP 3: mundur
+
+for (let i = 3; i >= 1; i--) {
+    console.log(i);
 }
 
-for (let i = 3; i > 0; i--) {
-    console.log("mundur:", i);
+//!BELAJAR KONSEP 4: langkah 2
+
+for (let i = 0; i <= 6; i += 2) {
+    console.log(i);
 }
 
-for (let i = 0; i < 6; i += 2) {
-    console.log("langkah 2:", i);
+//!BELAJAR KONSEP 5: while
+
+let j = 1;
+while (j <= 3) {
+    console.log(j);
+    j++;
 }
 
-let a = 0;
+//!BELAJAR KONSEP 6: while yang tidak pernah jalan
 
-while (a < 3) {
-    console.log("while:", a);
-    a++;
+let k = 10;
+while (k < 5) {
+    console.log(k);
+    k++;
 }
 
-let b = 10;
+//!BELAJAR KONSEP 7: nested
 
-while (b < 5) {
-    console.log("tidak pernah jalan");
-}
-
-let c = 3;
-
-while (c) {
-    console.log("truthy:", c);
-    c--;
-}
-
-let d = 0;
-
-do {
-    console.log("do:", d);
-    d++;
-} while (d < 3);
-
-let e = 10;
-
-do {
-    console.log("do tetap jalan sekali");
-} while (e < 5);
-
-for (let i = 0; i < 6; i++) {
-    if (i === 3) {
-        break;
-    }
-    console.log("break:", i);
-}
-
-for (let i = 0; i < 6; i++) {
-    if (i === 3) {
-        continue;
-    }
-    console.log("continue:", i);
-}
-
-let f = 0;
-
-while (f < 5) {
-    f++;
-    if (f === 3) {
-        continue;
-    }
-    console.log("while continue:", f);
-}
-
-for (let i = 1; i <= 2; i++) {
-    for (let j = 1; j <= 3; j++) {
-        console.log("nested:", i + "-" + j);
+for (let a = 1; a <= 2; a++) {
+    for (let b = 1; b <= 2; b++) {
+        console.log(a + "-" + b);
     }
 }
 
-for (let i = 1; i <= 3; i++) {
-    for (let j = 1; j <= 3; j++) {
-        if (j === 2) {
-            break;
-        }
-        console.log("break dalam:", i + "-" + j);
-    }
+//!BELAJAR KONSEP 8: break
+
+for (let i = 1; i <= 10; i++) {
+    if (i === 4) break;
+    console.log(i);
 }
 
-luar: for (let i = 1; i <= 3; i++) {
-    for (let j = 1; j <= 3; j++) {
-        if (i === 2 && j === 2) {
-            break luar;
-        }
-        console.log("label:", i + "-" + j);
-    }
-}
-
-let total = 0;
+//!BELAJAR KONSEP 9: continue
 
 for (let i = 1; i <= 5; i++) {
-    total += i;
+    if (i === 3) continue;
+    console.log(i);
 }
-
-console.log("total 1 sampai 5:", total);
-
-let hitung = 0;
-
-for (let i = 0; i < 4; i++) {
-    hitung++;
-}
-
-console.log("jumlah putaran:", hitung);
