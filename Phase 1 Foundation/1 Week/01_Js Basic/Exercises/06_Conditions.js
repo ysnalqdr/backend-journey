@@ -1,4 +1,4 @@
-// if / else
+//!BELAJAR KONSEP 1: if / else
 
 const saldo = 50000;
 const hargaTiket = 250000;

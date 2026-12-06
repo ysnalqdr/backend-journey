@@ -1,16 +1,10 @@
-// Dibuat 2026-11-12. Soal dan jawaban, dijalankan untuk memeriksa sendiri.
-// Jawaban salah tidak dihapus, dikoreksi di bawahnya.
-
-//   7 % 3    -> 7 - 3 = 4 ; 4 - 3 = 1 ; 1 sudah lebih kecil dari 3 -> sisa 1
-//   9 % 3    -> 9 - 3 = 6 ; 6 - 3 = 3 ; 3 - 3 = 0              -> sisa 0
-//   10 % 3   -> 10 - 3 = 7 ; 7 - 3 = 4 ; 4 - 3 = 1             -> sisa 1
-//   i % 2 === 0  -> genap
-//   i % 2 === 1  -> ganjil
-//   i % 3 === 0  -> kelipatan 3
+//!BELAJAR KONSEP 1: modulus
 
 console.log("7 % 3  =", 7 % 3);
 console.log("9 % 3  =", 9 % 3);
 console.log("10 % 3 =", 10 % 3);
+
+//!BELAJAR KONSEP 2: break dan continue
 
 // Soal 1 berapa nilai total
 {
@@ -22,6 +16,7 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
+    // Jawaban:
 }
 
 // Soal 2 berapa nilai total
@@ -34,6 +29,7 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
+    // Jawaban:
 }
 
 // Soal 3 apa isi array hasil
@@ -46,7 +42,10 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(hasil);
+    // Jawaban:
 }
+
+//!BELAJAR KONSEP 3: break dengan modulus
 
 // Soal 4 berapa nilai total. Ini yang salah, diulang di akhir sesi
 {
@@ -58,6 +57,7 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
+    // Jawaban:
 }
 
 // Soal 5 berapa nilai hitung
@@ -70,7 +70,10 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(hitung);
+    // Jawaban:
 }
+
+//!BELAJAR KONSEP 4: dua syarat dalam satu loop
 
 // Soal 6 apa isi array out. Dua if dalam satu loop
 {
@@ -83,6 +86,7 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(out);
+    // Jawaban:
 }
 
 // Soal 7 soal pendek setelah koreksi
@@ -95,6 +99,7 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(hasil);
+    // Jawaban:
 }
 
 // Soal 8 break dengan % 5
@@ -107,62 +112,18 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
+    // Jawaban:
 }
 
-// Soal 9 continue dengan % 3. Ini yang salah
-{
-    let total = 0;
-
-    for (let i = 1; i <= 10; i++) {
-        if (i % 3 === 0) continue;
-        total += i;
-    }
-
-    console.log(total);
-}
-
-{
-    let total = 0;
-
-    for (let i = 1; i <= 5; i++) {
-        total += i * 2;
-    }
-
-    console.log(total);
-}
-
+// Soal 9 continue dengan % 4
 {
     let hitung = 0;
 
-    for (let i = 1; i <= 3; i++) {
-        for (let j = 1; j <= 4; j++) {
-            hitung++;
-        }
+    for (let i = 1; i <= 12; i++) {
+        if (i % 4 === 0) continue;
+        hitung += i;
     }
 
     console.log(hitung);
-}
-
-{
-    const daftar = [];
-
-    for (let i = 1; i <= 2; i++) {
-        for (let j = 1; j <= 3; j++) {
-            daftar.push(i + "-" + j);
-        }
-    }
-
-    console.log(daftar);
-}
-
-{
-    let total = 0;
-
-    for (let i = 1; i <= 3; i++) {
-        for (let j = 1; j <= i; j++) {
-            total += j;
-        }
-    }
-
-    console.log(total);
+    // Jawaban:
 }

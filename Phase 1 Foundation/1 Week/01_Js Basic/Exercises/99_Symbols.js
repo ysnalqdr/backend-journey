@@ -1,5 +1,7 @@
-// Semua simbol JavaScript: nama, cara pakai, dan fungsinya
-// File ini untuk latihan, bukan latihan Day 3
+//!REFERENSI: semua simbol JavaScript
+// Nama, cara pakai, dan fungsinya. Bukan latihan — buka saat butuh.
+
+//!BELAJAR KONSEP 1: operator aritmatika
 
 const a = 10;
 const b = 3;
@@ -10,6 +12,8 @@ console.log(a * b);                         // *    times         kali
 console.log(a / b);                         // /    divided by    bagi
 console.log(a % b);                         // %    modulo        sisa bagi
 console.log(a ** b);                        // **   exponent      pangkat
+
+//!BELAJAR KONSEP 2: operator pada teks
 
 console.log("5" + 3);                       // +    gabung teks   hasil 53, bukan 8
 console.log("5" - 3);                       // -    hitung        hasil 2, karena - cuma satu tugas

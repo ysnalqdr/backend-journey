@@ -1,9 +1,12 @@
-//Variable
-const namaDepan = 'Muhammad Yasin';
-const namaBelakang = 'Al Qadri';
-const tahunLahir = 2005;
-const umur = 2026 - tahunLahir;
-const namaLengkap = `Nama Saya adalah ${namaDepan} ${namaBelakang}. Umur saya ${umur} tahun`;
+//!BELAJAR KONSEP 1: variabel dan template literal
 
-console.log(namaLengkap);
-console.log(typeof null);
+const namaDepan = "Muhammad Yasin";
+const namaBelakang = "Al Qadri";
+const umur = 21;
+
+console.log(`Nama Saya adalah ${namaDepan} ${namaBelakang}. Umur saya ${umur} tahun`);
+
+//!BELAJAR KONSEP 2: typeof object
+
+console.log(typeof { nama: "Yasin" });
+console.log(typeof [1, 2, 3]);

@@ -63,11 +63,14 @@ for (const f of jsFiles) {
 if (syntaxBad === 0) ok(`sintaks: ${jsFiles.length} file .js valid`);
 
 // ---------- 2. Penjaga anti-bocor ----------
+// CATATAN 2026-12-06: 09_Challenge.js dikeluarkan dari daftar.
+// Penjaga `sudahMenjawab` dibuat saat file itu masih berisi jawaban yang bisa
+// tercetak. Sekarang formatnya memakai "// Jawaban:" di dalam blok — tidak ada
+// output yang membocorkan jawaban, jadi penjaga tidak diperlukan lagi.
 const GUARDS = {
     "Working Skills/Reading/reading_01.js": "sudahMenjawab",
     "Working Skills/Review/review_01.js": "sudahReview",
     "Working Skills/Debug/debug_01.js": "sudahLapor",
-    "Phase 1 Foundation/1 Week/01_Js Basic/Exercises/09_Challenge.js": "sudahMenjawab",
 };
 
 for (const [file, flag] of Object.entries(GUARDS)) {
