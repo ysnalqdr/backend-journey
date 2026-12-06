@@ -45,9 +45,9 @@
         "Menelusuri alur data"
       ],
       "status": "selesai",
-      "terakhir": "2026-11-22",
+      "terakhir": "2026-12-06",
       "catatan": "Selesai 2026-11-22. Awal 57%, di bawah batas 70%. Uji ulang terarah pada konsep nomor 3 (sebuah nilai hanya mempengaruhi baris yang memakainya) menjawab tepat -> 74%. Yang dikuasai: telusur break dan continue, empat baris output. Yang masih rapuh: const dikira bisa berubah; catatan++ di dalam if dikira jalan tiap putaran.",
-      "recheck_berikut": "2026-11-26",
+      "recheck_berikut": "2026-12-10",
       "level": 1,
       "hari_sejak": 12
     },

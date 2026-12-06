@@ -72,3 +72,44 @@ hanya sebisanya. Kode ini mencatat berapa total yang terlayani dan kapan stok ha
 | memprediksi dampak perubahan nilai               | 3          |
 | membedakan `break` dan `continue` dari posisinya | 4          |
 | menilai kualitas nama                            | 5          |
+
+---
+
+## Re-check 2026-12-06 — soal berbeda
+
+Soal: `02b_Simulasi Bensin.md` (domain bensin, bukan stok). Dibuat dan di-commit
+**sebelum** dipakai, sesuai pelajaran INSTAN ke-11.
+
+| #   | Yang diuji                           | Hasil                    |
+|-----|--------------------------------------|--------------------------|
+| 1   | mana yang tetap, mana yang berubah   | ✅ setelah dikoreksi      |
+| 2   | output dan hari peringatan           | ✅ dari `Experiment/7.js` |
+| 3   | dampak ubah `batasHemat`             | ✅                        |
+| 4   | `break` vs `continue` dari posisinya | ✅ setelah dikoreksi      |
+| 5   | menilai nama                         | ✅                        |
+
+**Lulus 5 dari 5** (soal 1 dan 4 setelah dikoreksi).
+
+### Yang meleset
+
+**Soal 1:** learner menjawab `bensinAwal` yang berubah, dan `kebutuhan` yang tetap.
+Padahal sebaliknya. Dan **file-nya sendiri** (`Experiment/7.js`) sudah menulis
+`kebutuhan = i + 1; //2, 3, 4, 5` — jadi jawaban di chat **bertentangan dengan
+catatannya sendiri**.
+
+**Soal 4:** learner menjawab `hariKehabisan` tidak berubah kalau `break` dihapus.
+Setelah diuji: berubah dari `4` jadi `5`. Dan tanpa `continue`, `bensin` jadi **`-5`**,
+bukan `0` — bug yang sama seperti `debug-01`.
+
+### Pertanyaan penutup yang membuktikan paham
+
+```javascript
+for (let i = 1; i <= 3; i++) {
+    if (i === 2) continue;
+    console.log(i);
+}
+```
+
+Dijawab `1, 3` untuk `continue`, dan `1` untuk `break`. **Dua-duanya benar.**
+
+**Re-check berikutnya:** 2026-12-10
