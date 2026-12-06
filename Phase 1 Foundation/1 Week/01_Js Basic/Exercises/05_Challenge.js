@@ -10,7 +10,6 @@
 
     console.log(stokNumber + 150);
     console.log(stokString + 150);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: hitung total dengan pajak
@@ -26,7 +25,6 @@
     const total = subtotal + pajak;
 
     console.log(`Total Harga Tiket: Rp. ${total}`);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: Number vs parseInt
@@ -35,7 +33,6 @@
 {
     console.log(Number("250000abc"));
     console.log(parseInt("250000abc"));
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 4: NaN
@@ -47,7 +44,6 @@
     console.log(gagal);
     console.log(Number.isNaN(gagal));
     console.log(typeof gagal);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 5: falsy dan truthy
@@ -62,7 +58,6 @@
     console.log('"false"   :', Boolean("false"));
     console.log("null      :", Boolean(null));
     console.log("undefined :", Boolean(undefined));
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 6: jebakan operator +
@@ -74,5 +69,4 @@
 
     console.log(a + b);
     console.log(Number(a) + b);
-    // Jawaban:
 }

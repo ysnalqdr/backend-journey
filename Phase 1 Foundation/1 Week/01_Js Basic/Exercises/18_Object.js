@@ -6,7 +6,6 @@
 
     console.log(orang.nama);
     console.log(orang["umur"]);
-    // Jawaban:
 }
 
 // E2 Soal 2 object berisi array
@@ -15,7 +14,6 @@
 
     console.log(siswa.nilai[2]);
     console.log(siswa.nilai.length);
-    // Jawaban:
 }
 
 // E3 Soal 3 object di dalam object
@@ -24,7 +22,6 @@
 
     console.log(hp.spek.ram);
     console.log(hp.ram);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: ubah, tambah, hapus
@@ -37,7 +34,6 @@
 
     console.log(buku);
     console.log(Object.keys(buku).length);
-    // Jawaban:
 }
 
 // M2 Soal 5 koma hilang
@@ -47,7 +43,6 @@
     //     nama: "Budi"
     //     umur: 20
     // };
-    // Jawaban:
 }
 
 // M3 Soal 6 salah ketik label
@@ -56,7 +51,6 @@
     const kontak = user.Email;
 
     console.log(kontak);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: fungsi membaca, tidak mengubah
@@ -73,7 +67,6 @@
     console.log(kelas.mahasiswa[1].nama);
     console.log(kelas.mahasiswa.length);
     console.log(kelas.mahasiswa[0].kota);
-    // Jawaban:
 }
 
 // H2 Soal 8 fungsi membaca, tidak mengubah
@@ -86,7 +79,6 @@
 
     console.log(hitungTotal(produk));
     console.log(produk.stok);
-    // Jawaban:
 }
 
 //!GERBANG: EASY
@@ -97,7 +89,6 @@
 
     console.log(film.judul);
     console.log(film["sutradara"]);
-    // Jawaban:
 }
 
 // Easy Soal 10 label tidak ada
@@ -105,7 +96,6 @@
     const mobil = { merek: "Honda", tahun: 2020 };
 
     console.log(mobil.warna);
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -120,7 +110,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // Medium Soal 12 object di dalam array, loop dan jumlahkan
@@ -136,7 +125,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -148,7 +136,6 @@
 
     console.log(orang);
     console.log(Object.keys(orang).length);
-    // Jawaban:
 }
 
 // Hard Soal 14 bandingkan dua object
@@ -158,7 +145,6 @@
 
     console.log(a === b);
     console.log(a.nilai === b.nilai);
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -173,8 +159,6 @@ function infoBuku(buku) {
 console.log(infoBuku({ judul: "Bumi", tahun: 1980 }));
 console.log(infoBuku({ judul: "Pulang" }));
 // Kalau tahun tidak ada, kembalikan "judul (tahun tidak diketahui)".
-// Jawaban:
-
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "sapa user dengan nama depannya".
@@ -182,8 +166,6 @@ const user = { namaDepan: "Yasin", namaBelakang: "Al Qadri" };
 const nama = user.NamaDepan;
 console.log("Halo, " + nama);
 // Berapa yang tercetak, dan kenapa?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -192,5 +174,15 @@ let total = pesanan.harga * pesanan.jumlah;
 if (pesanan.diskon) {
     total = total - pesanan.diskon;
 }
+//
+// Tugas:
+// 1. Berapa totalnya?
+// 2. Apa yang terjadi kalau diskon berisi 10?
+// 3. Kenapa hasilnya salah padahal tidak error?
+//
 // Tulis komentarmu di Working Skills/Review/07_Komentar Object.md
-// Jawaban:
+// Kode ini mengalikan `harga` dengan `jumlah` untuk mendapat total, lalu memeriksa apakah ada `diskon`.
+// Untuk data ini hasilnya **16000000**.
+// Yang rapuh: `diskon` dipakai sebagai **angka rupiah** langsung, bukan sebagai **persen**.
+// Kalau `diskon: 10` berarti 10%, kodenya memotong **Rp10**, bukan Rp1.600.000.
+// Tidak ada error, cuma hasilnya salah.

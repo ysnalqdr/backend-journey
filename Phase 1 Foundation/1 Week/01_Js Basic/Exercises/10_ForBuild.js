@@ -7,7 +7,6 @@
         hitung++;
     }
     console.log(hitung);
-    // Jawaban:
 }
 
 // A2 Soal 2 sama, tapi mulai dari 5 dan batasnya 100
@@ -17,7 +16,6 @@
         hitung++;
     }
     console.log(hitung);
-    // Jawaban:
 }
 
 // A3 Soal 3 i mulai 10, dikurangi 3 terus, selama masih di atas 0
@@ -27,7 +25,6 @@
         hitung++;
     }
     console.log(hitung);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: batas dan jumlah putaran
@@ -39,7 +36,6 @@
         total += i;
     }
     console.log(total);
-    // Jawaban:
 }
 
 // B2 Soal 5 i dari 1 sampai 10, langkah 2
@@ -49,7 +45,6 @@
         hitung++;
     }
     console.log(hitung);
-    // Jawaban:
 }
 
 // B3 Soal 6 i mulai 10, syaratnya i < 5
@@ -59,7 +54,6 @@
         total += i;
     }
     console.log(total);
-    // Jawaban:
 }
 
 // B4 Soal 7 i dari 0 sampai 10, langkah 5
@@ -69,7 +63,6 @@
         hitung++;
     }
     console.log(hitung);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: akumulasi nilai
@@ -81,7 +74,6 @@
         total += i * i;
     }
     console.log(total);
-    // Jawaban:
 }
 
 // C2 Soal 9 i dari 1 sampai 4, tiap putaran tambah i * 100
@@ -91,7 +83,6 @@
         total += i * 100;
     }
     console.log(total);
-    // Jawaban:
 }
 
 // C3 Soal 10 i dari 2 sampai 8, langkah 2, tiap putaran tambah i * 10
@@ -101,5 +92,4 @@
         total += i * 10;
     }
     console.log(total);
-    // Jawaban:
 }

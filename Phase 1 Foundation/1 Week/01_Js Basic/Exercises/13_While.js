@@ -11,7 +11,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // E2 Soal 2 kondisi gagal sejak awal
@@ -25,7 +24,6 @@
     }
 
     console.log(jalan);
-    // Jawaban:
 }
 
 // E3 Soal 3 mundur dengan langkah 7
@@ -39,7 +37,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: perubahan dan jebakan
@@ -55,7 +52,6 @@
     //         i++;
     //     }
     // }
-    // Jawaban:
 }
 
 // M2 Soal 5 kondisi yang tidak pernah benar
@@ -69,7 +65,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // M3 Soal 6 i dinaikkan dua kali di satu putaran
@@ -86,7 +81,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: break, continue, modulus, pembagian
@@ -107,7 +101,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // H2 Soal 8 membagi dua sampai habis
@@ -121,7 +114,6 @@
     }
 
     console.log(langkah);
-    // Jawaban:
 }
 
 //!GERBANG: EASY
@@ -137,7 +129,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // Easy Soal 10 while yang berhenti karena isi variabelnya, bukan indeks
@@ -152,7 +143,6 @@
 
     console.log(hari);
     console.log(saldo);
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -164,7 +154,6 @@
     // while (i < 5) {
     //     console.log(i);
     // }
-    // Jawaban:
 }
 
 // Medium Soal 12 while yang salah urutan: i++ sebelum dipakai
@@ -178,7 +167,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -195,7 +183,6 @@
 
     console.log(total);
     console.log(i);
-    // Jawaban:
 }
 
 // Hard Soal 14 while dengan continue yang tidak menaikkan i
@@ -208,7 +195,6 @@
     //     total += i;
     //     i++;
     // }
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -222,8 +208,6 @@ while (i > 0) {
 }
 console.log(hasil);
 // n = 5 hasilnya [5, 4, 3, 2, 1]. n = 1 hasilnya [1]. n = 0 hasilnya [].
-// Jawaban:
-
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "cetak angka 5 sampai 1".
@@ -233,8 +217,6 @@ while (angka >= 0) {
     angka--;
 }
 // Ada satu bug. Berapa angka yang tercetak, dan mana yang berlebih?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -248,5 +230,15 @@ function hitungTotal() {
     }
     return total;
 }
+//
+// Tugas:
+// 1. Apa yang rusak di kode ini?
+// 2. Kapan rusaknya terjadi?
+// 3. Bagaimana memperbaikinya?
+//
 // Tulis komentarmu di Working Skills/Review/02_Komentar While.md
-// Jawaban:
+// `continue` di baris `if (i === 5)` melompat ke atas sebelum `i++` sempat jalan, jadi saat `i` mencapai 5 nilainya tidak pernah bertambah dan loop berputar selamanya di 5.
+// Perbaikannya: tambahkan `i++` di dalam `if` sebelum `continue`, dan bungkus dengan kurung kurawal supaya `continue` tidak jalan di putaran lain.
+// **Catatan:** perbaikan pertama yang ditulis learner membungkus `if` tanpa `{ }`, sehingga `continue` jalan di setiap putaran dan loop berhenti di `i = 1`, bukan `5`.
+// Blok `{ }` sesudah `while` juga bukan badan loop.
+// Yang benar: ```javascript while (i <= 10) { if (i === 5) { i++; continue; } total += i; i++; } ```

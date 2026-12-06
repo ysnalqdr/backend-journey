@@ -16,7 +16,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // Soal 2 berapa nilai total
@@ -29,7 +28,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // Soal 3 apa isi array hasil
@@ -42,7 +40,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: break dengan modulus
@@ -57,7 +54,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // Soal 5 berapa nilai hitung
@@ -70,7 +66,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 4: dua syarat dalam satu loop
@@ -86,7 +81,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(out);
-    // Jawaban:
 }
 
 // Soal 7 soal pendek setelah koreksi
@@ -99,7 +93,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 // Soal 8 break dengan % 5
@@ -112,7 +105,6 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // Soal 9 continue dengan % 4
@@ -125,5 +117,4 @@ console.log("10 % 3 =", 10 % 3);
     }
 
     console.log(hitung);
-    // Jawaban:
 }

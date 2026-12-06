@@ -9,7 +9,6 @@
     const hasil = kali(6, 7);
 
     console.log(hasil);
-    // Jawaban:
 }
 
 // E2 Soal 2 modulus di dalam fungsi
@@ -21,7 +20,6 @@
     const x = sisa(17, 5);
 
     console.log(x);
-    // Jawaban:
 }
 
 // E3 Soal 3 fungsi memanggil fungsi, dipanggil dua kali
@@ -37,7 +35,6 @@
     const y = empat(3);
 
     console.log(y);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: apa yang KELUAR dari fungsi
@@ -51,7 +48,6 @@
     const a = hitung(4);
 
     console.log(a);
-    // Jawaban:
 }
 
 // M2 Soal 5 console.log di dalam fungsi
@@ -63,7 +59,6 @@
     const b = tampil(5);
 
     console.log(b);
-    // Jawaban:
 }
 
 // M3 Soal 6 parameter tidak diisi
@@ -75,7 +70,6 @@
     const c = sapa();
 
     console.log(c);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: return menghentikan fungsi, parameter itu lokal
@@ -95,7 +89,6 @@
 
     console.log(a);
     console.log(b);
-    // Jawaban:
 }
 
 // H2 Soal 2 parameter dikira variabel global
@@ -124,7 +117,6 @@ console.log(hasil);
     }
 
     console.log(kuadratLaluTambah(4));
-    // Jawaban:
 }
 
 // Easy Soal 10 fungsi dengan tiga parameter
@@ -134,7 +126,6 @@ console.log(hasil);
     }
 
     console.log(rata3(3, 6, 9));
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -151,7 +142,6 @@ console.log(hasil);
 
     console.log(cekUmur(20));
     console.log(cekUmur(10));
-    // Jawaban:
 }
 
 // Medium Soal 12 fungsi mengubah parameter di dalam
@@ -165,7 +155,6 @@ console.log(hasil);
 
     console.log(ubah(angka));
     console.log(angka);
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -180,7 +169,6 @@ console.log(hasil);
     }
 
     console.log(faktorial(5));
-    // Jawaban:
 }
 
 // Hard Soal 14 return tanpa nilai, lalu dipakai di perhitungan
@@ -190,7 +178,6 @@ console.log(hasil);
     }
 
     console.log(kosong() + 1);
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -218,8 +205,6 @@ console.log(hitungDiskonSalah(50000, 10));
 console.log(hitungDiskonSalah(50000, 50));
 console.log(hitungDiskonSalah(50000, 0));
 // Outputnya benar untuk persen = 20, tapi ada yang salah
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -228,5 +213,12 @@ function hitungRata(nilai1, nilai2, nilai3) {
     const rata = jumlah / 3;
     return rata;
 }
+//
+// Tugas:
+// 1. Apa yang dilakukan fungsi ini?
+// 2. Berapa hasil hitungRata(10, 20, 30)?
+// 3. Satu hal yang membuatnya rapuh?
+//
 // Tulis komentarmu di Working Skills/Review/05_Komentar Fungsi.md
-// Jawaban:
+// Fungsi ini menjumlahkan tiga nilai lalu membaginya dengan 3 untuk mendapat rata-rata, jadi `hitungRata(10, 20, 30)` menghasilkan **20**.
+// Yang rapuh ada di `const rata = jumlah / 3;` — angka `3` ditulis mati, jadi kalau nanti rata-rata dihitung dari 4 atau 5 nilai, baris ini tetap membagi 3 dan hasilnya salah tanpa error.

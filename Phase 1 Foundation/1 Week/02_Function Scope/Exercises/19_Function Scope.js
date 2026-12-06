@@ -8,7 +8,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // E2 Soal 2 tanpa let di dalam blok, skor jadi berapa?
@@ -19,7 +18,6 @@
     }
 
     console.log(skor);
-    // Jawaban:
 }
 
 // E3 Soal 3 var di dalam blok kurawal. Bisa dibaca di luar?
@@ -29,7 +27,6 @@
     }
 
     console.log(bocor);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: var vs let
@@ -48,7 +45,6 @@
     } catch (e) {
         console.log(e.message);
     }
-    // Jawaban:
 }
 
 // M2 Soal 5 let i di dalam for, dibaca setelah loop. Apa yang terjadi?
@@ -62,7 +58,6 @@
     } catch (e) {
         console.log(e.message);
     }
-    // Jawaban:
 }
 
 // M3 Soal 6 dua var dengan nama sama di satu ruang. nama berisi apa?
@@ -71,7 +66,6 @@
     var nama = "B";
 
     console.log(nama);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: shadowing dan TDZ
@@ -87,7 +81,6 @@
 
     console.log(hitung());
     console.log(total);
-    // Jawaban:
 }
 
 // H2 Soal 8 x dibaca sebelum let x = 10. Apa yang terjadi?
@@ -102,7 +95,6 @@
     }
 
     tdz();
-    // Jawaban:
 }
 
 //!GERBANG: EASY
@@ -116,7 +108,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // Easy Soal 10 const di dalam blok, diubah dari dalam blok
@@ -127,7 +118,6 @@
     } catch (e) {
         console.log(e.message);
     }
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -145,7 +135,6 @@
     } catch (e) {
         console.log(e.message);
     }
-    // Jawaban:
 }
 
 // Medium Soal 12 dua fungsi dengan variabel nama sama
@@ -162,7 +151,6 @@
 
     console.log(satu());
     console.log(dua());
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -181,7 +169,6 @@
     } catch (e) {
         console.log(e.message);
     }
-    // Jawaban:
 }
 
 // Hard Soal 14 tanpa let, memakai variabel luar
@@ -194,7 +181,6 @@
 
     tambahSkor();
     console.log(skor);
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -208,8 +194,6 @@ console.log(tambah(0, 0));
 console.log(tambah(-5, 5));
 // Tidak boleh mengubah variabel di luar.
 // tambah(1, 2) = 3. tambah(0, 0) = 0. tambah(-5, 5) = 0.
-// Jawaban:
-
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "tambah 1 ke penghitung".
@@ -224,8 +208,6 @@ try {
     console.log(e.message);
 }
 // Ada bug. Apa yang terjadi saat naikkan16() dipanggil?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -234,5 +216,11 @@ function tarik(jumlah) {
     saldo = saldo - jumlah;
     return saldo;
 }
+//
+// Tugas:
+// 1. Apa yang terjadi saat tarik(200) dipanggil?
+// 2. Kenapa fungsi ini berbahaya?
+// 3. Bagaimana memperbaikinya supaya tidak mengubah variabel luar?
+//
 // Tulis komentarmu di Working Skills/Review/08_Komentar Scope.md
 // Jawaban:

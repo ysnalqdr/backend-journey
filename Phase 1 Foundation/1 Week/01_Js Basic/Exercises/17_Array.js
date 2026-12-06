@@ -6,7 +6,6 @@
 
     console.log(buah.length);
     console.log(buah[1]);
-    // Jawaban:
 }
 
 // E2 Soal 2 push lalu ubah indeks
@@ -16,7 +15,6 @@
     angka[0] = 99;
 
     console.log(angka);
-    // Jawaban:
 }
 
 // E3 Soal 3 loop menjumlahkan
@@ -29,7 +27,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 2: batas loop dan akumulasi
@@ -46,7 +43,6 @@
     }
 
     console.log(hitung);
-    // Jawaban:
 }
 
 // M2 Soal 5 total dikali indeks
@@ -59,7 +55,6 @@
     }
 
     console.log(total);
-    // Jawaban:
 }
 
 // M3 Soal 6 push di dalam loop
@@ -71,7 +66,6 @@
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 //!BELAJAR KONSEP 3: cari nilai dan loop mundur
@@ -88,7 +82,6 @@
     }
 
     console.log(terbesar);
-    // Jawaban:
 }
 
 // H2 Soal 8 loop mundur lalu push
@@ -101,7 +94,6 @@
     }
 
     console.log(hasil);
-    // Jawaban:
 }
 
 //!GERBANG: EASY
@@ -114,7 +106,6 @@
     ];
 
     console.log(kelas[1][1]);
-    // Jawaban:
 }
 
 // Easy Soal 10 length setelah push dan pop
@@ -124,7 +115,6 @@
     angka.pop();
 
     console.log(angka.length);
-    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
@@ -136,7 +126,6 @@
     for (let i = 0; i <= angka.length; i++) {
         console.log(angka[i]);
     }
-    // Jawaban:
 }
 
 // Medium Soal 12 hitung rata-rata
@@ -149,7 +138,6 @@
     }
 
     console.log(total / nilai.length);
-    // Jawaban:
 }
 
 //!GERBANG: HARD
@@ -166,7 +154,6 @@
     }
 
     console.log(terkecil);
-    // Jawaban:
 }
 
 // Hard Soal 14 array kosong, apa yang terjadi?
@@ -180,7 +167,6 @@
 
     console.log(total);
     console.log(kosong[0]);
-    // Jawaban:
 }
 
 //!GERBANG: WRITE
@@ -197,8 +183,6 @@ console.log(jumlahkanArray([1, 2, 3]));
 console.log(jumlahkanArray([]));
 console.log(jumlahkanArray([5, -5]));
 // jumlahkanArray([1, 2, 3]) = 6. jumlahkanArray([]) = 0. jumlahkanArray([5, -5]) = 0.
-// Jawaban:
-
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "jumlahkan semua isi array".
@@ -209,8 +193,6 @@ for (let i = 0; i <= nilaiV.length; i++) {
 }
 console.log(totalV);
 // Ada satu bug. Berapa hasil sebenarnya?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
@@ -220,5 +202,12 @@ for (let i = 0; i < nilai.length; i++) {
     total += nilai[i];
 }
 const rata = total / nilai.length;
+//
+// Tugas:
+// 1. Berapa hasil rata-ratanya?
+// 2. Apa yang terjadi kalau array kosong?
+// 3. Apakah itu error?
+//
 // Tulis komentarmu di Working Skills/Review/06_Komentar Array.md
-// Jawaban:
+// Kode ini menjumlahkan semua isi `nilai` lalu membaginya dengan jumlah elemen, jadi untuk `[80, 90, 70]` hasilnya **80**.
+// Yang rapuh: kalau `nilai` kosong, `total` tetap `0` dan `nilai.length` juga `0`, sehingga `0 / 0` menghasilkan **`NaN`** — bukan error, tapi angka yang tidak bisa dipakai.
