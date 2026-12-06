@@ -1,55 +1,27 @@
-// 17_Array.js — gerbang array
 // Dikerjakan 2026-11-28.
 //
 // Cara pakai: isi `jawab` untuk tiap soal, lalu jalankan.
 
-let benar = 0;
-let salah = 0;
-let kosong = 0;
+//!GERBANG: EASY
 
-function periksa(label, jawab, kunci, satuan) {
-    if (jawab === null || jawab === undefined) {
-        console.log(label + ": belum dijawab");
-        kosong++;
-        return;
-    }
-    const sama = JSON.stringify(jawab) === JSON.stringify(kunci);
-    if (sama) {
-        benar++;
-        console.log(label + ": benar, " + JSON.stringify(jawab) + " " + (satuan || ""));
-    } else {
-        salah++;
-        console.log(label + ": salah, jawabanmu " + JSON.stringify(jawab) +
-            ", seharusnya " + JSON.stringify(kunci));
-    }
-}
-
-console.log("=== EASY ===");
-console.log("");
-
-// E1. length dan indeks.
+// Soal 1 length dan indeks
 {
     const buah = ["apel", "jeruk", "mangga"];
 
-    const jawabA = 3;
-    const jawabB = "jeruk";
-
-    periksa("E1a", jawabA, buah.length, "length");
-    periksa("E1b", jawabB, buah[1], "");
+    console.log(buah.length);
+    console.log(buah[1]);
 }
 
-// E2. push lalu ubah indeks.
+// Soal 2 push lalu ubah indeks
 {
     const angka = [10, 20, 30];
     angka.push(40);
     angka[0] = 99;
 
-    const jawab = [99, 20, 30, 40];
-
-    periksa("E2", jawab, angka, "array");
+    console.log(angka);
 }
 
-// E3. loop menjumlahkan.
+// Soal 3 loop menjumlahkan
 {
     const nilai = [5, 10, 15, 20];
     let total = 0;
@@ -57,16 +29,12 @@ console.log("");
         total += nilai[i];
     }
 
-    const jawab = 50;
-
-    periksa("E3", jawab, total, "total");
+    console.log(total);
 }
 
-console.log("");
-console.log("=== MEDIUM ===");
-console.log("");
+//!GERBANG: MEDIUM
 
-// M1. loop dengan syarat di dalam.
+// Soal 4 loop dengan syarat di dalam
 {
     const angka = [4, 7, 2, 9, 5];
     let hitung = 0;
@@ -76,12 +44,10 @@ console.log("");
         }
     }
 
-    const jawab = 2;
-
-    periksa("M1", jawab, hitung, "hitung");
+    console.log(hitung);
 }
 
-// M2. total dikali indeks.
+// Soal 5 total dikali indeks
 {
     const nilai = [2, 3, 4];
     let total = 0;
@@ -89,28 +55,22 @@ console.log("");
         total += nilai[i] * i;
     }
 
-    const jawab = 11;
-
-    periksa("M2", jawab, total, "total");
+    console.log(total);
 }
 
-// M3. push di dalam loop.
+// Soal 6 push di dalam loop
 {
     const hasil = [];
     for (let i = 1; i <= 3; i++) {
         hasil.push(i * 10);
     }
 
-    const jawab = [10, 20, 30];
-
-    periksa("M3", jawab, hasil, "array");
+    console.log(hasil);
 }
 
-console.log("");
-console.log("=== HARD ===");
-console.log("");
+//!GERBANG: HARD
 
-// H1. cari nilai terbesar.
+// Soal 7 cari nilai terbesar
 {
     const angka = [3, 9, 4, 11, 7];
     let terbesar = angka[0];
@@ -120,12 +80,10 @@ console.log("");
         }
     }
 
-    const jawab = 11;
-
-    periksa("H1", jawab, terbesar, "terbesar");
+    console.log(terbesar);
 }
 
-// H2. loop dari belakang.
+// Soal 8 loop dari belakang
 {
     const angka = [1, 2, 3, 4];
     const hasil = [];
@@ -133,16 +91,12 @@ console.log("");
         hasil.push(angka[i]);
     }
 
-    const jawab = [4, 3, 2, 1];
-
-    periksa("H2", jawab, hasil, "array");
+    console.log(hasil);
 }
 
-console.log("");
-console.log("=== WRITE ===");
-console.log("");
+//!GERBANG: WRITE
 
-// W1. tulis fungsi jumlahkanArray
+// Soal 9 tulis fungsi jumlahkanArray
 //   1. `const totalAbsen` lalu `+=` -> diubah jadi `let`
 //   2. `i <= nama.length` -> diubah jadi `i <`
 {
@@ -172,12 +126,10 @@ console.log("");
     console.log("W1: " + lulus + " dari " + kasus.length + " kasus lulus");
 }
 
-console.log("");
-console.log("=== VERIFY ===");
+//!GERBANG: VERIFY
 console.log("Kode dari AI. Cek apakah benar.");
-console.log("");
 
-// V1. AI menulis loop dengan <=
+// Soal 10 aI menulis loop dengan <=
 {
     const nilai = [10, 20, 30];
     let total = 0;
@@ -185,20 +137,16 @@ console.log("");
         total += nilai[i];
     }
 
-    const jawab = "NaN";
-
-    periksa("V1", jawab, isNaN(total) ? "NaN" : total, "total");
+    console.log(isNaN(total) ? "NaN" : total);
     console.log("V1 catatan: i <= length membuat putaran terakhir nilai[3] = undefined");
     console.log("V1 total sebenarnya =", total, "(NaN)");
     console.log("           total = 10 + 20 + 30 + undefined = NaN");
 }
 
-console.log("");
-console.log("=== EXPLAIN ===");
+//!GERBANG: EXPLAIN
 console.log("Kode ini BENAR. Tulis komentar review.");
-console.log("");
 
-// E1. Tulis komentar review untuk kode ini.
+// Soal 11 tulis komentar review untuk kode ini
 //   const nilai = [80, 90, 70];
 //   let total = 0;
 //   for (let i = 0; i < nilai.length; i++) {
@@ -217,11 +165,5 @@ console.log("");
     console.log("EXPLAIN rata =", rata);
     console.log("EXPLAIN rapuh di: kalau nilai kosong, total/nilai.length = 0/0 = NaN");
 }
-
-console.log("");
-console.log("=== RINGKASAN ===");
-console.log("benar : " + benar);
-console.log("salah : " + salah);
-console.log("kosong: " + kosong);
 
 console.log("E1: tulis komentarmu di Working Skills/Review/06_Komentar Array.md");

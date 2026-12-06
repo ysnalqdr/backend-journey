@@ -1,23 +1,9 @@
-// 14_DoWhile.js
-// Konsep: do...while. Empat level: EASY, MEDIUM, HARD, WRITE.
-// Isi jawabanmu di baris "const jawab", ganti null dengan jawabanmu.
 // Lalu jalankan: node 14_DoWhile.js
 
-function periksa(nomor, jawab, benar, satuan) {
-    if (jawab === null) {
-        console.log(nomor + ": belum dijawab");
-    } else if (JSON.stringify(jawab) === JSON.stringify(benar)) {
-        console.log(nomor + ": benar, " + JSON.stringify(benar) + " " + satuan);
-    } else {
-        console.log(nomor + ": salah, jawabanmu " + JSON.stringify(jawab) + ", seharusnya " + JSON.stringify(benar));
-    }
-}
-
-console.log("=== EASY ===");
+//!GERBANG: EASY
 console.log("do...while memeriksa kondisi SETELAH badan, jadi badan jalan minimal sekali.");
-console.log("");
 
-// E1. do...while biasa.
+// Soal 1 do...while biasa
 {
     let i = 0;
     const deret = [];
@@ -27,12 +13,10 @@ console.log("");
         i++;
     } while (i < 3);
 
-    const jawab = [0, 1, 2];
-
-    periksa("E1", jawab, deret, "array");
+    console.log(deret);
 }
 
-// E2. Kondisi gagal sejak awal, tapi badan tetap jalan.
+// Soal 2 kondisi gagal sejak awal, tapi badan tetap jalan
 {
     let i = 10;
     let jalan = 0;
@@ -42,12 +26,10 @@ console.log("");
         i++;
     } while (i < 5);
 
-    const jawab = 1;
-
-    periksa("E2", jawab, jalan, "kali jalan");
+    console.log(jalan);
 }
 
-// E3. Akumulasi.
+// Soal 3 akumulasi
 {
     let i = 1;
     let total = 0;
@@ -57,17 +39,12 @@ console.log("");
         i++;
     } while (i <= 4);
 
-    const jawab = 10;
-
-    periksa("E3", jawab, total, "total");
+    console.log(total);
 }
 
-console.log("");
-console.log("=== MEDIUM ===");
-console.log("Cari dulu di mana masalahnya, lalu tulis hasilnya.");
-console.log("");
+//!GERBANG: MEDIUM
 
-// M1. Kondisi salah sejak awal, tapi badan tetap jalan sekali.
+// Soal 4 kondisi salah sejak awal, tapi badan tetap jalan sekali
 {
     let i = 0;
     let hitung = 0;
@@ -76,12 +53,10 @@ console.log("");
         hitung++;
     } while (i > 0);
 
-    const jawab = 1;
-
-    periksa("M1", jawab, hitung, "kali jalan");
+    console.log(hitung);
 }
 
-// M2. Sama seperti while, tapi pakai do...while.
+// Soal 5 sama seperti while, tapi pakai do...while
 {
     let i = 0;
     let total = 0;
@@ -91,12 +66,10 @@ console.log("");
         i++;
     } while (i < 0);
 
-    const jawab = 0;
-
-    periksa("M2", jawab, total, "total");
+    console.log(total);
 }
 
-// M3. break di tengah do...while.
+// Soal 6 break di tengah do...while
 {
     let i = 5;
     let total = 0;
@@ -107,17 +80,13 @@ console.log("");
         if (total > 12) break;
     } while (i > 0);
 
-    const jawab = 14;
-
-    periksa("M3", jawab, total, "total");
+    console.log(total);
 }
 
-console.log("");
-console.log("=== HARD ===");
+//!GERBANG: HARD
 console.log("do...while digabung dengan ternary, modulus, dan kondisi ganda.");
-console.log("");
 
-// H1. Deret Collatz, berhenti saat angka jadi 1.
+// Soal 7 deret Collatz, berhenti saat angka jadi 1
 {
     let angka = 6;
     let langkah = 0;
@@ -127,12 +96,10 @@ console.log("");
         langkah++;
     } while (angka !== 1 && langkah < 50);
 
-    const jawab = 8;
-
-    periksa("H1", jawab, langkah, "langkah");
+    console.log(langkah);
 }
 
-// H2. Dua kondisi di while, salah satunya soal total.
+// Soal 8 dua kondisi di while, salah satunya soal total
 {
     let i = 1;
     let total = 0;
@@ -142,17 +109,12 @@ console.log("");
         i++;
     } while (i <= 5 && total < 30);
 
-    const jawab = 30;
-
-    periksa("H2", jawab, total, "total");
+    console.log(total);
 }
 
-console.log("");
-console.log("=== WRITE ===");
-console.log("Tulis sendiri, tanpa contoh. Bagian paling bawah file ini.");
-console.log("");
+//!GERBANG: WRITE
 
-// W1. Tulis do...while yang mengisi array dengan angka 2, 6, 10, 14, ...
+// Soal 9 tulis do...while yang mengisi array dengan angka 2, 6, 10, 14, ..
 //     Mulai dari 2, naik 4, sampai nilainya >= n.
 //     Untuk n = 14 hasilnya [2, 6, 10, 14].
 //     Untuk n = 22 hasilnya [2, 6, 10, 14, 18, 22].

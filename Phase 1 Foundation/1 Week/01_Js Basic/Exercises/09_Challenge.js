@@ -1,5 +1,3 @@
-// 09_Challenge.js
-// Hari 4 - soal dan jawaban
 //
 // PENTING: file ini TIDAK boleh dijalankan sebelum menjawab.
 
