@@ -219,6 +219,5 @@ function hitungRata(nilai1, nilai2, nilai3) {
 // 2. Berapa hasil hitungRata(10, 20, 30)?
 // 3. Satu hal yang membuatnya rapuh?
 //
-// Tulis komentarmu di Working Skills/Review/05_Komentar Fungsi.md
 // Fungsi ini menjumlahkan tiga nilai lalu membaginya dengan 3 untuk mendapat rata-rata, jadi `hitungRata(10, 20, 30)` menghasilkan **20**.
 // Yang rapuh ada di `const rata = jumlah / 3;` — angka `3` ditulis mati, jadi kalau nanti rata-rata dihitung dari 4 atau 5 nilai, baris ini tetap membagi 3 dan hasilnya salah tanpa error.

@@ -243,6 +243,5 @@ function cetakDeret() {
 // 1. Berapa baris yang tercetak?
 // 2. Apa bedanya dengan while biasa?
 // 3. Kapan kode ini berbahaya?
-//
-// Tulis komentarmu di Working Skills/Review/09_Komentar DoWhile.md
+
 // Jawaban:
