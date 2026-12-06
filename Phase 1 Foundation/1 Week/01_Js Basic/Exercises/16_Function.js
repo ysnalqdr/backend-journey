@@ -224,9 +224,9 @@ console.log(hitungDiskonSalah(50000, 0));
 
 // Explain tulis komentar review untuk kode ini
 function hitungRata(nilai1, nilai2, nilai3) {
-const jumlah = nilai1 + nilai2 + nilai3;
-const rata = jumlah / 3;
-return rata;
+    const jumlah = nilai1 + nilai2 + nilai3;
+    const rata = jumlah / 3;
+    return rata;
 }
 // Tulis komentarmu di Working Skills/Review/05_Komentar Fungsi.md
 // Jawaban:

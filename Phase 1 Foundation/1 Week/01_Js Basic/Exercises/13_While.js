@@ -238,12 +238,15 @@ while (angka >= 0) {
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
-// let total = 0;
-// let i = 1;
-// while (i <= 10) {
-//     if (i === 5) continue;
-//     total += i;
-//     i++;
-// }
+function hitungTotal() {
+    let total = 0;
+    let i = 1;
+    while (i <= 10) {
+        if (i === 5) continue;
+        total += i;
+        i++;
+    }
+    return total;
+}
 // Tulis komentarmu di Working Skills/Review/02_Komentar While.md
 // Jawaban:

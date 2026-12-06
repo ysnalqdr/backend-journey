@@ -1,7 +1,5 @@
 // SENGAJA-ERROR
-// File ini memang error saat dijalankan. Itu tujuannya: menunjukkan
 // TypeError: Assignment to constant variable.
-// Jangan diperbaiki. Dikecualikan dari pemeriksaan "semua file jalan".
 
 //!BELAJAR KONSEP 1: const tidak bisa diubah
 
