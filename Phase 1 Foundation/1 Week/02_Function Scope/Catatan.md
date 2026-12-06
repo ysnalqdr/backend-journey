@@ -43,8 +43,14 @@ berbeda**, dan ruang itu punya nama — **scope**.
 - [x] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
 - [ ] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
 
-**File latihan:** `Exercises/19_Function Scope.js` — dibuat 2026-12-06, enam level,
-11 soal. Jawaban dikosongkan: learner mengerjakan dari nol, bukan membaca kunci.
+**File latihan:** `Exercises/19_Function Scope.js` — **dikosongkan 2026-12-06.**
+
+Alasannya: versi pertama memakai `try/catch` untuk menahan error supaya file
+tetap jalan. `try/catch` **tidak pernah diajarkan** — melanggar README #42/#58
+(`BAHAN-DILUAR-JADWAL`).
+
+Versi baru harus: kode asli tanpa `try/catch`, dan soal yang jawabannya error
+ditaruh di akhir file atau dikomentari untuk dicoba sendiri di `Experiment/`.
 
 ---
 
