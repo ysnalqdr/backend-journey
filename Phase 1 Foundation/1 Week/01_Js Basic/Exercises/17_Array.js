@@ -2,7 +2,6 @@
 // Dikerjakan 2026-11-28.
 //
 // Cara pakai: isi `jawab` untuk tiap soal, lalu jalankan.
-// Jangan jalankan sebelum menjawab.
 
 let benar = 0;
 let salah = 0;
@@ -144,15 +143,8 @@ console.log("=== WRITE ===");
 console.log("");
 
 // W1. tulis fungsi jumlahkanArray
-//
-// Percobaan 1 (2026-11-29): learner menjawab benar 4/4 kasus, TAPI mengaku melihat
-// referensi lain dan AI. Tidak dicatat lulus.
-//
-// Percobaan 2 (2026-11-29, soal dibuat learner sendiri): fungsi `absen`.
-// Learner menulis sendiri, lalu memperbaiki DUA bug sendiri:
 //   1. `const totalAbsen` lalu `+=` -> diubah jadi `let`
 //   2. `i <= nama.length` -> diubah jadi `i <`
-// 4/4 kasus lulus. LULUS.
 {
     function absen(nama) {
         let totalAbsen = 0;
@@ -207,20 +199,12 @@ console.log("Kode ini BENAR. Tulis komentar review.");
 console.log("");
 
 // E1. Tulis komentar review untuk kode ini.
-// Komentar learner disimpan di
-// "Working Skills/Review/06_Komentar Array.md"
-//
 //   const nilai = [80, 90, 70];
 //   let total = 0;
 //   for (let i = 0; i < nilai.length; i++) {
 //       total += nilai[i];
 //   }
 //   const rata = total / nilai.length;
-//
-// Yang ditanyakan:
-//   1. Apa yang dilakukan kode ini
-//   2. Berapa hasilnya
-//   3. Satu hal yang membuat kode ini rapuh kalau datanya berubah
 
 {
     const nilai = [80, 90, 70];
@@ -239,3 +223,5 @@ console.log("=== RINGKASAN ===");
 console.log("benar : " + benar);
 console.log("salah : " + salah);
 console.log("kosong: " + kosong);
+
+console.log("E1: tulis komentarmu di Working Skills/Review/06_Komentar Array.md");

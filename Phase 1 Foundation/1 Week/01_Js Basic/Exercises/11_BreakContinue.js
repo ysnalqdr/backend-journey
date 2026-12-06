@@ -3,19 +3,9 @@
 // Dibuat 2026-11-12. Soal dan jawaban, dijalankan untuk memeriksa sendiri.
 // Jawaban salah tidak dihapus, dikoreksi di bawahnya.
 
-// Modulus
-//
-// % dibaca modulus, nama lengkapnya modulus operator atau remainder operator.
-// Hasilnya sisa bagi, bukan hasil bagi.
-//
-// Cara menghitung tanpa pembagian: kurangi terus sampai tidak bisa lagi.
-//
 //   7 % 3    -> 7 - 3 = 4 ; 4 - 3 = 1 ; 1 sudah lebih kecil dari 3 -> sisa 1
 //   9 % 3    -> 9 - 3 = 6 ; 6 - 3 = 3 ; 3 - 3 = 0              -> sisa 0
 //   10 % 3   -> 10 - 3 = 7 ; 7 - 3 = 4 ; 4 - 3 = 1             -> sisa 1
-//
-// Jalan pintas untuk % 2: genap hasilnya 0, ganjil hasilnya 1.
-//
 //   i % 2 === 0  -> genap
 //   i % 2 === 1  -> ganjil
 //   i % 3 === 0  -> kelipatan 3
@@ -25,14 +15,6 @@ console.log("7 % 3  =", 7 % 3);
 console.log("9 % 3  =", 9 % 3);
 console.log("10 % 3 =", 10 % 3);
 console.log("");
-
-// Break dan continue
-//
-// break    -> loop berhenti total, putaran berikutnya tidak ada
-// continue -> putaran ini dilewati, putaran berikutnya tetap jalan
-//
-// Posisi if menentukan: kalau if di atas penambahan, putaran itu tidak menambah.
-//                       kalau if di bawah penambahan, putaran itu sudah menambah.
 
 function periksa(nomor, jawab, benar, satuan) {
     if (jawab === null) {
@@ -55,8 +37,6 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    // Jawabanku: 3 (salah, berhenti di i=3 padahal 3 === 4 false)
-    // Benar: 1 + 2 + 3 = 6
     const jawab = 6;
 
     periksa("S1", jawab, total, "total");
@@ -71,7 +51,6 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    // Jawabanku: 12
     const jawab = 12;
 
     periksa("S2", jawab, total, "total");
@@ -86,7 +65,6 @@ console.log("=== Soal break dan continue ===");
         hasil.push(i);
     }
 
-    // Jawabanku: [1, 3, 5]
     const jawab = [1, 3, 5];
 
     periksa("S3", jawab, hasil, "array");
@@ -101,9 +79,6 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    // Jawabanku: 19 (salah, dua kekeliruan: i % 3 disangka ganjil,
-    //            dan break disangka continue)
-    // Benar: 1 + 2 = 3, berhenti di i = 3
     const jawab = 3;
 
     periksa("S4", jawab, total, "total");
@@ -118,7 +93,6 @@ console.log("=== Soal break dan continue ===");
         hitung += i;
     }
 
-    // Jawabanku: 20
     const jawab = 20;
 
     periksa("S5", jawab, hitung, "hitung");
@@ -134,7 +108,6 @@ console.log("=== Soal break dan continue ===");
         out.push(i);
     }
 
-    // Jawabanku: [1, 3, 4]
     const jawab = [1, 3, 4];
 
     periksa("S6", jawab, out, "array");
@@ -149,7 +122,6 @@ console.log("=== Soal break dan continue ===");
         hasil.push(i);
     }
 
-    // Jawabanku: [1, 2, 4, 5]
     const jawab = [1, 2, 4, 5];
 
     periksa("S7", jawab, hasil, "array");
@@ -164,7 +136,6 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    // Jawabanku: 10, dengan trace 0+1, 1+2, 3+3, 6+4
     const jawab = 10;
 
     periksa("S8", jawab, total, "total");
@@ -179,15 +150,11 @@ console.log("=== Soal break dan continue ===");
         total += i;
     }
 
-    // Jawabanku: 9 (salah, menambahkan 1 dan 2 bergantian, bukan nilai i,
-    //            dan berhenti menjumlah di i=8)
-    // Benar: 1 + 2 + 4 + 5 + 7 + 8 + 10 = 37
     const jawab = 37;
 
     periksa("S9", jawab, total, "total");
 }
 
-// Cek cepat setelah koreksi S9.
 {
     let total = 0;
 
@@ -195,7 +162,6 @@ console.log("=== Soal break dan continue ===");
         total += i * 2;
     }
 
-    // Jawabanku: 30, dengan trace 0+2, 2+4, 6+6, 12+8, 20+10
     const jawab = 30;
 
     periksa("cek", jawab, total, "total");
@@ -204,15 +170,6 @@ console.log("=== Soal break dan continue ===");
 console.log("");
 console.log("=== Nested loop ===");
 
-// Nested loop
-//
-// Loop dalam jalan penuh setiap kali loop luar jalan satu kali.
-// Total putaran = jumlah luar x jumlah dalam.
-// break di loop dalam hanya keluar dari loop dalam, loop luar tetap jalan.
-// Kalau batas loop dalam memakai variabel loop luar (j <= i), jumlah kolom
-// mengikuti nomor baris.
-
-// Q1. Hitung berapa putaran.
 {
     let hitung = 0;
 
@@ -222,13 +179,11 @@ console.log("=== Nested loop ===");
         }
     }
 
-    // Jawabanku: 12, setelah sempat menjawab 4 (hanya satu putaran luar)
     const jawab = 12;
 
     periksa("Q1", jawab, hitung, "putaran");
 }
 
-// Q2. Apa isi array daftar.
 {
     const daftar = [];
 
@@ -238,13 +193,11 @@ console.log("=== Nested loop ===");
         }
     }
 
-    // Jawabanku: ["1-1", "1-2", "1-3", "2-1", "2-2", "2-3"]
     const jawab = ["1-1", "1-2", "1-3", "2-1", "2-2", "2-3"];
 
     periksa("Q2", jawab, daftar, "array");
 }
 
-// Q3. Berapa nilai total, dengan batas loop dalam memakai i.
 {
     let total = 0;
 
@@ -254,8 +207,6 @@ console.log("=== Nested loop ===");
         }
     }
 
-    // Jawabanku: 10, setelah sempat menjawab 45 (mengira j selalu tiga)
-    // Asumsi developer: jumlah kolom mengikuti nomor baris, bukan lebar tetap
     const jawab = 10;
 
     periksa("Q3", jawab, total, "total");

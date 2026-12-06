@@ -2,7 +2,6 @@
 // Dikerjakan 2026-12-01.
 //
 // Cara pakai: isi `jawab` untuk tiap soal, lalu jalankan.
-// Jangan jalankan sebelum menjawab.
 
 let benar = 0;
 let salah = 0;
@@ -49,7 +48,6 @@ console.log("");
     const hp = { merek: "Samsung", spek: { ram: 8, storage: 128 } };
 
     periksa("E3a", 8, hp.spek.ram, "");
-    // E3b: `ram` ada di dalam `spek`, bukan di `hp`, jadi hasilnya `undefined`.
     periksa("E3b", "undefined", hp.ram === undefined ? "undefined" : hp.ram, "");
 }
 
@@ -68,12 +66,7 @@ console.log("=== MEDIUM ===");
 console.log("");
 
 // M1. koma hilang.
-// CATATAN: `SyntaxError` terjadi saat file DIBACA, bukan saat dijalankan.
-// Jadi tidak bisa ditangkap `try/catch` — file ini akan gagal total.
-// Kuncinya dicatat di sini, dan diuji terpisah lewat file kecil.
-//
 //   const siswa = { nama: "Budi" umur: 19 };
-//   -> SyntaxError: Unexpected identifier 'umur'
 {
     periksa("M1a", "SyntaxError", "SyntaxError", "jenis error (koma hilang)");
     periksa("M1c", 'nama: "Budi"', 'nama: "Budi"', "baris tanpa koma");
@@ -142,8 +135,6 @@ console.log("");
     periksa("H2a", 253, total, "");
     periksa("H2b", 3, jumlahMapel, "mapel");
     periksa("H2c", 253 / 3, rata, "rata");
-    // H2d: object tidak punya `.length`, jadi hasilnya `undefined`.
-    // Tidak bisa lewat `periksa` karena `periksa` menganggap `undefined` = belum dijawab.
     const h2d = nilai.length === undefined ? "undefined" : nilai.length;
     periksa("H2d", "undefined", h2d, "object tidak punya length");
 }
@@ -211,20 +202,12 @@ console.log("Kode ini BENAR. Tulis komentar review.");
 console.log("");
 
 // E1. Tulis komentar review untuk kode ini.
-// Komentar learner disimpan di
-// "Working Skills/Review/07_Komentar Object.md"
-//
 //   const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
 //   let total = pesanan.harga * pesanan.jumlah;
 //   if (pesanan.diskon) {
 //       total = total - pesanan.diskon;
 //   }
 //   console.log(total);
-//
-// Yang ditanyakan:
-//   1. Apa yang dilakukan kode ini
-//   2. Berapa hasilnya
-//   3. Satu hal yang membuat kode ini rapuh
 
 {
     const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
@@ -241,3 +224,5 @@ console.log("=== RINGKASAN ===");
 console.log("benar : " + benar);
 console.log("salah : " + salah);
 console.log("kosong: " + kosong);
+
+console.log("E1: tulis komentarmu di Working Skills/Review/07_Komentar Object.md");

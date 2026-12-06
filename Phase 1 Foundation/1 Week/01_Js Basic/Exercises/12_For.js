@@ -2,7 +2,6 @@
 // Konsep: for loop. Empat level: EASY, MEDIUM, HARD, WRITE.
 // Isi jawabanmu di baris "const jawab", ganti null dengan jawabanmu.
 // Untuk WRITE, tulis fungsinya di bagian paling bawah.
-// Lalu jalankan: node 12_For.js
 
 function periksa(nomor, jawab, benar, satuan) {
     if (jawab === null) {
@@ -145,9 +144,6 @@ console.log("");
 //     Untuk n = 7 hasilnya 28, karena 1+2+3+4+5+6+7 = 28.
 //     Untuk n = 1 hasilnya 1.
 //     Untuk n = 0 hasilnya 0.
-//
-// Catatan 2026-11-15: versi asli soal ini meminta FUNGSI, padahal fungsi materi
-// minggu 2. Diganti jadi loop saja supaya sesuai README #42.
 
 const n = 7;
 let totalN = 0;
@@ -176,12 +172,6 @@ for (let i = 1; i <= n; i++) {
     }
 }
 
-// Jawaban pertamaku salah (2026-11-15): menulis `if` bukan `for`.
-//   if ( let i = 1; i <= n; i++) {
-// Hasilnya: SyntaxError: Unexpected identifier 'i'
-// Sebab: `if` di dalam kurungnya minta pertanyaan, bukan deklarasi variabel.
-// Logikanya sudah benar (28), tapi kode tidak pernah jalan.
-
 console.log("totalN:", totalN);
 
 console.log("");
@@ -190,18 +180,12 @@ console.log("Kode di bawah ditulis AI. Ada satu bug. Temukan dulu, jangan diperb
 console.log("");
 
 // V1. AI menulis ini untuk "jumlahkan semua isi array".
-//
 //   const angka = [10, 20, 30];
 //   let total = 0;
-//
 //   for (let i = 1; i <= angka.length; i++) {
 //       total += angka[i];
 //   }
 //   console.log(total);
-//
-// AI mengaku hasilnya 60.
-//
-// Yang ditanyakan:
 //   a) Berapa hasil sebenarnya? (satu nilai, atau tulis "NaN")
 //   b) Ada DUA hal salah. Sebut keduanya.
 
@@ -209,13 +193,6 @@ console.log("");
     const jawabA = "NaN";
     periksa("V1a hasil sebenarnya", jawabA, "NaN", "nilai");
 
-    // Dua kesalahan:
-    // 1. i mulai dari 1, bukan 0 -> angka[0] terlewat
-    // 2. i <= angka.length -> putaran terakhir angka[3] = undefined
-    //    undefined masuk ke += -> total jadi NaN
-    //
-    // Perbaikan: i = 0 dan i < angka.length.
-    // Bug jenis 1 (off-by-one) dan 5 (batas tidak diperiksa).
 }
 
 console.log("");
@@ -224,17 +201,9 @@ console.log("Tulis komentar review maksimal 3 kalimat.");
 console.log("");
 
 // E1. Tulis komentar review untuk kode ini.
-//
 //   let total = 0;
-//
 //   for (let i = 1; i <= 5; i++) {
 //       total += i * i;
 //   }
-//
-// Kode ini BENAR.
-// Tiga hal wajib: apa yang dilakukan, hasil akhirnya berapa, dan
-// kenapa total harus dideklarasikan DI LUAR loop.
-//
-// Tulis di Working Skills/Review/04_Komentar For.md
 
 console.log("E1: tulis komentarmu di Working Skills/Review/04_Komentar For.md");
