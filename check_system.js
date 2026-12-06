@@ -1053,6 +1053,143 @@ if (dirty) {
     }
 }
 
+// ---------- 34. File latihan tidak membocorkan jawaban ----------
+// Ditambahkan 2026-12-06.
+//
+// Sebelum Bank Soal dibuat, file latihan menyimpan jawaban sebagai komentar:
+//   // Trace: 0+1, 1+2, 3+3, 6+4, 10+5 = 15
+//   const jawab = 15;
+// Komentar itu membocorkan jawaban SEBELUM learner menjawab. Latihannya bukan
+// latihan lagi, tapi membaca.
+//
+// Sekarang jawaban tinggal di "Bank Soal/*.md". File .js hanya boleh berisi
+// label soal + kode + "const jawab".
+{
+    const exDirs = walk(path.join(ROOT, "Phase 1 Foundation"), ".js")
+        .filter((f) => f.includes("Exercises"));
+    const POLA_BOCOR = [
+        [/^\s*\/\/\s*Jawab(?:anku)?\s*:/i, "komentar Jawab:"],
+        [/^\s*\/\/\s*Trace\s*:/i, "komentar Trace:"],
+        [/^\s*\/\/\s*Benar[.:]/i, "komentar Benar:"],
+        [/^\s*\/\/\s*Jawaban pertamaku/i, "jawaban lama"],
+        [/^[ \t]+\/\//, "komentar di dalam blok"],
+    ];
+    const temuan = [];
+    for (const f of exDirs) {
+        const lines = fs.readFileSync(f, "utf8").split(/\r?\n/);
+        lines.forEach((l, i) => {
+            if (/SENGAJA-ERROR/.test(l)) return;
+            for (const [re, label] of POLA_BOCOR) {
+                if (re.test(l)) {
+                    temuan.push(`${rel(f)}:${i + 1} ${label}`);
+                    break;
+                }
+            }
+        });
+    }
+    if (temuan.length) {
+        temuan.slice(0, 5).forEach((t) => warn(`jawaban bocor di file latihan: ${t}`));
+        if (temuan.length > 5) warn(`... dan ${temuan.length - 5} lainnya`);
+    } else {
+        ok(`kebocoran jawaban: ${exDirs.length} file latihan bersih`);
+    }
+}
+
+// ---------- 35. Nomor file latihan tidak ganda ----------
+// Ditambahkan 2026-12-06.
+// Dulu "13_While.js" dan "13_WhileBuild.js" membuat urutan ambigu.
+{
+    const folder = new Map();
+    for (const f of walk(path.join(ROOT, "Phase 1 Foundation"), ".js")) {
+        if (!f.includes("Exercises")) continue;
+        const base = path.basename(f);
+        const m = base.match(/^(\d+)_/);
+        if (!m) continue;
+        const dir = path.dirname(f);
+        if (!folder.has(dir)) folder.set(dir, new Map());
+        const peta = folder.get(dir);
+        const nomor = m[1];
+        if (!peta.has(nomor)) peta.set(nomor, []);
+        peta.get(nomor).push(base);
+    }
+    const ganda = [];
+    for (const [dir, peta] of folder) {
+        for (const [nomor, files] of peta) {
+            if (files.length > 1) ganda.push(`${nomor} dipakai ${files.join(" + ")}`);
+        }
+    }
+    if (ganda.length) {
+        ganda.forEach((g) => warn(`nomor file ganda: ${g}`));
+    } else {
+        ok("nomor file latihan: tidak ada yang ganda");
+    }
+}
+
+// ---------- 36. Folder Exercises yang kosong dilaporkan ----------
+// Ditambahkan 2026-12-06.
+// 48 folder Exercises dibuat di awal dan tidak pernah diisi. Folder kosong
+// terlihat seperti "sudah disiapkan", padahal isinya nol.
+{
+    const kosong = [];
+    for (const ph of ["Phase 1 Foundation", "Phase 2 Second Language", "Phase 3 Project", "Phase 4 Preparation"]) {
+        const dir = path.join(ROOT, ph);
+        if (!fs.existsSync(dir)) continue;
+        const semua = walk(dir, ".js").filter((f) => f.includes("Exercises"));
+        const isi = new Set(semua.map((f) => path.dirname(f)));
+        const cari = (d) => {
+            for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+                const full = path.join(d, e.name);
+                if (e.isDirectory()) {
+                    if (e.name === "Exercises" && !isi.has(full)) kosong.push(rel(full));
+                    else cari(full);
+                }
+            }
+        };
+        cari(dir);
+    }
+    if (kosong.length) {
+        warn(`folder Exercises kosong: ${kosong.length} folder (${kosong[0]} ...)`);
+    } else {
+        ok("folder Exercises: semua terisi");
+    }
+}
+
+// ---------- 37. File .md di akar topik harus bernomor ----------
+// Ditambahkan 2026-12-06.
+// "Day2.5_Repair.md", "Day3_Review.md", dan "Day4_While.md" tidak punya pola
+// yang sama. Yang diizinkan di akar topik hanya: Catatan.md, README.md, dan
+// file bernomor "NN_Nama.md".
+{
+    const pelanggaran = [];
+    const topikDirs = [];
+    for (const ph of ["Phase 1 Foundation", "Phase 2 Second Language", "Phase 3 Project", "Phase 4 Preparation"]) {
+        const dir = path.join(ROOT, ph);
+        if (!fs.existsSync(dir)) continue;
+        for (const minggu of fs.readdirSync(dir)) {
+            const mDir = path.join(dir, minggu);
+            if (!fs.statSync(mDir).isDirectory()) continue;
+            for (const topik of fs.readdirSync(mDir)) {
+                const tDir = path.join(mDir, topik);
+                if (fs.statSync(tDir).isDirectory()) topikDirs.push(tDir);
+            }
+        }
+    }
+    for (const tDir of topikDirs) {
+        for (const f of fs.readdirSync(tDir)) {
+            if (!f.endsWith(".md")) continue;
+            if (f === "Catatan.md" || f === "README.md") continue;
+            if (/^\d\d_/.test(f)) continue;
+            pelanggaran.push(rel(path.join(tDir, f)));
+        }
+    }
+    if (pelanggaran.length) {
+        pelanggaran.slice(0, 5).forEach((p) => warn(`file .md tanpa nomor: ${p}`));
+        if (pelanggaran.length > 5) warn(`... dan ${pelanggaran.length - 5} lainnya`);
+    } else {
+        ok("nama file .md di akar topik: beraturan");
+    }
+}
+
 // ---------- Laporan ----------
 const line = "=".repeat(64);
 console.log(line);
