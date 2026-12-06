@@ -112,56 +112,37 @@
 
 //!GERBANG: WRITE
 
-// Soal 10 infoBuku — ikuti spesifikasi, termasuk kasus tahun tidak ada
-{
-    function infoBuku(buku) {
-        if (buku.tahun === undefined) {
-            return buku.judul + " (tahun tidak diketahui)";
-        }
-        return buku.judul + " (" + buku.tahun + ")";
+// Soal 10 tulis fungsi infoBuku(buku) yang mengembalikan "judul (tahun)".
+// Kalau tahun tidak ada, kembalikan "judul (tahun tidak diketahui)".
+
+function infoBuku(buku) {
+    if (buku.tahun === undefined) {
+        return buku.judul + " (tahun tidak diketahui)";
     }
-
-    const kasus = [
-        [{ judul: "Bumi", tahun: 1980 }, "Bumi (1980)"],
-        [{ judul: "Pulang" }, "Pulang (tahun tidak diketahui)"],
-        [{ judul: "JS", tahun: 1920 }, "JS (1920)"],
-    ];
-
-    let lulus = 0;
-    kasus.forEach(([masuk, harusnya]) => {
-        const hasil = infoBuku(masuk);
-        const ok = hasil === harusnya;
-        if (ok) lulus++;
-        console.log("W1 infoBuku(" + JSON.stringify(masuk) + ") = " +
-            JSON.stringify(hasil) + (ok ? " benar" : " SALAH, harusnya " + JSON.stringify(harusnya)));
-    });
-    console.log("W1: " + lulus + " dari " + kasus.length + " kasus lulus");
+    return buku.judul + " (" + buku.tahun + ")";
 }
+console.log(infoBuku({ judul: "Bumi", tahun: 1980 }));
+console.log(infoBuku({ judul: "Pulang" }));
+console.log(infoBuku({ judul: "JS", tahun: 1920 }));
 
 //!GERBANG: VERIFY
-console.log("Kode dari AI. Cek apakah benar.");
 
-// Soal 11 huruf besar-kecil pada label
-{
-    const user = { namaDepan: "Yasin", namaBelakang: "Al Qadri" };
-    const nama = user.NamaDepan;
-    const teks = "Halo, " + nama;
+// Soal 11 AI menulis ini untuk "sapa user dengan nama depannya".
+// Berapa yang tercetak, dan kenapa?
 
-    console.log(teks);
-    console.log("V1 catatan: label `namaDepan` bukan `NamaDepan` — huruf besar-kecil beda");
+const user = { namaDepan: "Yasin", namaBelakang: "Al Qadri" };
+const nama = user.NamaDepan;
+console.log("Halo, " + nama);
+
+// Soal 12 AI menulis ini untuk "jumlahkan semua nilai siswa".
+// Berapa yang tercetak, dan kenapa?
+
+const siswa = { budi: 80, ani: 90, cici: 75 };
+let totalSiswa = 0;
+for (let nama in siswa) {
+    totalSiswa += siswa.nama;
 }
-
-// Soal 12 obj.nama vs obj[nama]
-{
-    const siswa = { budi: 80, ani: 90, cici: 75 };
-    let total = 0;
-    for (let nama in siswa) {
-        total += siswa.nama;
-    }
-
-    console.log(isNaN(total) ? "NaN" : total);
-    console.log("V2 catatan: `siswa.nama` = undefined, jadi 0 + undefined = NaN");
-}
+console.log(totalSiswa);
 
 //!GERBANG: EXPLAIN
 console.log("Kode ini BENAR. Tulis komentar review.");

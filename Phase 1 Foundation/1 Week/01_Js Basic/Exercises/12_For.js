@@ -100,54 +100,26 @@ console.log("Menggabung for dengan break, continue, modulus, dan ternary.");
 //!GERBANG: WRITE
 
 // Soal 9 tulis loop yang menjumlahkan 1 sampai n
-//     Untuk n = 7 hasilnya 28, karena 1+2+3+4+5+6+7 = 28.
-//     Untuk n = 1 hasilnya 1.
-//     Untuk n = 0 hasilnya 0.
+// n = 7 hasilnya 28. n = 1 hasilnya 1. n = 0 hasilnya 0.
 
 const n = 7;
 let totalN = 0;
-
 for (let i = 1; i <= n; i++) {
     totalN += i;
 }
-
-{
-    const harap = [1, 1, 0, 28, 55];
-    const masuk = [1, 1, 0, 7, 10];
-    let lulus = 0;
-
-    for (let k = 0; k < harap.length; k++) {
-        let uji = 0;
-        for (let i = 1; i <= masuk[k]; i++) {
-            uji += i;
-        }
-        if (uji === harap[k]) lulus++;
-    }
-
-    if (lulus === harap.length) {
-        console.log("W1: benar, lulus " + lulus + " dari " + harap.length + " kasus");
-    } else {
-        console.log("W1: salah, lulus " + lulus + " dari " + harap.length + " kasus");
-    }
-}
-
-console.log("totalN:", totalN);
+console.log(totalN);
 
 //!GERBANG: VERIFY
 
-// Soal 10 aI menulis ini untuk "jumlahkan semua isi array"
-//   const angka = [10, 20, 30];
-//   let total = 0;
-//   for (let i = 1; i <= angka.length; i++) {
-//       total += angka[i];
-//   }
-//   console.log(total);
-//   a) Berapa hasil sebenarnya? (satu nilai, atau tulis "NaN")
-//   b) Ada DUA hal salah. Sebut keduanya.
+// Soal 10 AI menulis ini untuk "jumlahkan semua isi array".
+// Ada dua hal salah. Berapa hasil sebenarnya?
 
-{
-
+const angka = [10, 20, 30];
+let totalAngka = 0;
+for (let i = 1; i <= angka.length; i++) {
+    totalAngka += angka[i];
 }
+console.log(totalAngka);
 
 //!GERBANG: EXPLAIN
 
