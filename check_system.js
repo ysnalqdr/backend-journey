@@ -780,9 +780,16 @@ if (dirty) {
         if (!/periksa\(/.test(blokVerify)) {
             bermasalah.push(`${f}: VERIFY tanpa periksa()`);
         }
-        // jawaban tidak boleh null
-        if (/const jawab\w* = null/.test(blokVerify)) {
-            bermasalah.push(`${f}: VERIFY masih null`);
+        // KUNCI tidak boleh null. Jawaban learner boleh null — itu justru
+        // yang diharapkan: latihan dikerjakan, bukan dibaca.
+        // Periksa argumen ketiga periksa(...), yaitu kuncinya.
+        const panggilan = blokVerify.match(/periksa\([^)]*\)/g) || [];
+        const kunciNull = panggilan.filter((p) => {
+            const arg = p.split(",").slice(2, 3).join(",").trim();
+            return /^null/.test(arg) || arg === "";
+        });
+        if (panggilan.length > 0 && kunciNull.length === panggilan.length) {
+            bermasalah.push(`${f}: VERIFY tanpa kunci`);
         }
     }
 
@@ -1230,6 +1237,38 @@ if (dirty) {
         if (pelanggaran.length > 5) warn(`... dan ${pelanggaran.length - 5} lainnya`);
     } else {
         ok("nama file .md di akar topik: beraturan");
+    }
+}
+
+// ---------- 38. File latihan tidak mengulang blok pemeriksaan ----------
+// Ditambahkan 2026-12-06.
+//
+// Learner menunjuk file latihan dan bilang "terlihat AI banget". Yang dia lihat
+// bukan headernya — tapi blok if/else yang sama diulang sepuluh kali:
+//
+//   if (jawab === null) { ... } else if (jawab === hitung) { ... } else { ... }
+//
+// Itu penanda paling jelas bahwa file dihasilkan mesin, dan lebih penting:
+// kode yang diulang 10x adalah bug menunggu terjadi. Satu blok salah, sepuluh
+// tempat harus diperbaiki.
+//
+// Aturan: satu file boleh punya paling banyak 2 pemeriksaan tertulis langsung.
+// Lebih dari itu wajib lewat fungsi periksa().
+{
+    const files = walk(path.join(ROOT, "Phase 1 Foundation"), ".js")
+        .filter((f) => f.includes("Exercises"));
+    const temuan = [];
+    for (const f of files) {
+        const src = fs.readFileSync(f, "utf8");
+        const langsung = (src.match(/if \(jawab\w* === null/g) || []).length;
+        if (langsung > 2) {
+            temuan.push(`${rel(f)} (${langsung} blok pemeriksaan tertulis langsung)`);
+        }
+    }
+    if (temuan.length) {
+        temuan.forEach((t) => warn(`pemeriksaan diulang, wajib pakai periksa(): ${t}`));
+    } else {
+        ok(`duplikasi pemeriksaan: ${files.length} file latihan bersih`);
     }
 }
 
