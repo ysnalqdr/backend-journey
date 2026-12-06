@@ -1,6 +1,6 @@
-//!GERBANG: EASY
+//!BELAJAR KONSEP 1: while sama dengan for
 
-// Soal 1 akumulasi dengan while
+// E1 Soal 1 akumulasi dengan while
 {
     let i = 1;
     let total = 0;
@@ -11,9 +11,10 @@
     }
 
     console.log(total);
+    // Jawaban:
 }
 
-// Soal 2 kondisi gagal sejak awal
+// E2 Soal 2 kondisi gagal sejak awal
 {
     let i = 10;
     let jalan = 0;
@@ -24,9 +25,10 @@
     }
 
     console.log(jalan);
+    // Jawaban:
 }
 
-// Soal 3 mundur dengan langkah 7
+// E3 Soal 3 mundur dengan langkah 7
 {
     let i = 20;
     let hitung = 0;
@@ -37,16 +39,26 @@
     }
 
     console.log(hitung);
+    // Jawaban:
 }
 
-//!GERBANG: MEDIUM
+//!BELAJAR KONSEP 2: perubahan dan jebakan
 
-// Soal 4 perubahan i tidak pernah terjadi
+// M1 Soal 4 perubahan i tidak pernah terjadi
 {
-
+    // Tidak dijalankan karena akan menggantung tanpa henti.
+    // let i = 1;
+    // let total = 0;
+    // while (i <= 5) {
+    //     total += i;
+    //     if (i === 99) {
+    //         i++;
+    //     }
+    // }
+    // Jawaban:
 }
 
-// Soal 5 kondisi yang tidak pernah benar
+// M2 Soal 5 kondisi yang tidak pernah benar
 {
     let i = 5;
     let total = 0;
@@ -57,9 +69,10 @@
     }
 
     console.log(total);
+    // Jawaban:
 }
 
-// Soal 6 i dinaikkan dua kali di satu putaran
+// M3 Soal 6 i dinaikkan dua kali di satu putaran
 {
     let i = 1;
     let total = 0;
@@ -73,11 +86,12 @@
     }
 
     console.log(total);
+    // Jawaban:
 }
 
-//!GERBANG: HARD
+//!BELAJAR KONSEP 3: break, continue, modulus, pembagian
 
-// Soal 7 break dan continue dalam while
+// H1 Soal 7 break dan continue dalam while
 {
     let i = 1;
     let total = 0;
@@ -93,9 +107,10 @@
     }
 
     console.log(total);
+    // Jawaban:
 }
 
-// Soal 8 membagi dua sampai habis
+// H2 Soal 8 membagi dua sampai habis
 {
     let i = 100;
     let langkah = 0;
@@ -106,103 +121,123 @@
     }
 
     console.log(langkah);
+    // Jawaban:
+}
+
+//!GERBANG: EASY
+
+// Easy Soal 9 while dengan langkah 3, i dari 1 sampai 10
+{
+    let i = 1;
+    let hitung = 0;
+
+    while (i <= 10) {
+        hitung++;
+        i += 3;
+    }
+
+    console.log(hitung);
+    // Jawaban:
+}
+
+// Easy Soal 10 while yang berhenti karena isi variabelnya, bukan indeks
+{
+    let saldo = 100;
+    let hari = 0;
+
+    while (saldo > 0) {
+        saldo -= 30;
+        hari++;
+    }
+
+    console.log(hari);
+    console.log(saldo);
+    // Jawaban:
+}
+
+//!GERBANG: MEDIUM
+
+// Medium Soal 11 kenapa loop ini tidak pernah berhenti?
+{
+    // Tidak dijalankan. Baca saja.
+    // let i = 1;
+    // while (i < 5) {
+    //     console.log(i);
+    // }
+    // Jawaban:
+}
+
+// Medium Soal 12 while yang salah urutan: i++ sebelum dipakai
+{
+    let i = 1;
+    let total = 0;
+
+    while (i <= 4) {
+        i++;
+        total += i;
+    }
+
+    console.log(total);
+    // Jawaban:
+}
+
+//!GERBANG: HARD
+
+// Hard Soal 13 while dengan dua kondisi, salah satunya soal total
+{
+    let i = 1;
+    let total = 0;
+
+    while (i <= 10 && total < 20) {
+        total += i;
+        i++;
+    }
+
+    console.log(total);
+    console.log(i);
+    // Jawaban:
+}
+
+// Hard Soal 14 while dengan continue yang tidak menaikkan i
+{
+    // Tidak dijalankan. Baca saja.
+    // let i = 1;
+    // let total = 0;
+    // while (i <= 5) {
+    //     if (i === 3) continue;
+    //     total += i;
+    //     i++;
+    // }
+    // Jawaban:
 }
 
 //!GERBANG: WRITE
 
-// Soal 9 tulis while yang mengisi array dengan angka dari n turun sampai 1
-// n = 5 hasilnya [5, 4, 3, 2, 1]. n = 1 hasilnya [1]. n = 0 hasilnya [].
-
-const n = 5;
-let i = n;
+// Write tulis while yang mengisi array dengan angka dari n turun sampai 1
+let i = 5;
 const hasil = [];
 while (i > 0) {
     hasil.push(i);
     i--;
 }
 console.log(hasil);
-
-//!GERBANG: BUILD
-
-// B1. while yang sama dengan for. Berapa totalnya?
-{
-    let i = 1;
-    let total = 0;
-
-    while (i <= 6) {
-        total += i;
-        i++;
-    }
-
-    console.log(total);
-}
-
-// B2. Kondisi sudah salah sejak awal. Berapa putaran?
-{
-    let i = 7;
-    let hitung = 0;
-
-    while (i > 10) {
-        hitung++;
-        i++;
-    }
-
-    console.log(hitung);
-}
-
-// B3. Tiap putaran menambah i * 10. Berapa totalnya?
-{
-    let i = 1;
-    let total = 0;
-
-    while (i <= 4) {
-        total += i * 10;
-        i++;
-    }
-
-    console.log(total);
-}
-
-// B4. Perhatikan urutan i++ dan total += i. Berapa totalnya?
-{
-    let i = 1;
-    let total = 0;
-
-    while (i <= 5) {
-        i++;
-        total += i;
-    }
-
-    console.log(total);
-}
-
-// B5. while (i) berhenti saat i bernilai 0. i mulai 6, langkah -2.
-{
-    let i = 6;
-    let hitung = 0;
-
-    while (i) {
-        hitung++;
-        i -= 2;
-    }
-
-    console.log(hitung);
-}
+// n = 5 hasilnya [5, 4, 3, 2, 1]. n = 1 hasilnya [1]. n = 0 hasilnya [].
+// Jawaban:
 
 //!GERBANG: VERIFY
 
-// Soal 10 AI menulis ini untuk "cetak angka 5 sampai 1".
-// Ada satu bug. Berapa angka yang tercetak, dan angka mana yang berlebih?
-
+// Verify AI menulis ini untuk "cetak angka 5 sampai 1".
 let angka = 5;
 while (angka >= 0) {
     console.log(angka);
     angka--;
 }
+// Ada satu bug. Berapa angka yang tercetak, dan mana yang berlebih?
+// Jawaban:
 
 //!GERBANG: EXPLAIN
 
-// Soal 11 tulis komentar review untuk kode ini
+// Explain tulis komentar review untuk kode ini
 // let total = 0;
 // let i = 1;
 // while (i <= 10) {
@@ -211,3 +246,4 @@ while (angka >= 0) {
 //     i++;
 // }
 // Tulis komentarmu di Working Skills/Review/02_Komentar While.md
+// Jawaban:

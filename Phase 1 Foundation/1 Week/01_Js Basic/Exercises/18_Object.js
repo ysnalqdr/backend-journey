@@ -1,115 +1,169 @@
-//!GERBANG: EASY
+//!BELAJAR KONSEP 1: titik dan kurung siku
 
-// Soal 1 titik dan kurung siku
+// E1 Soal 1 titik dan kurung siku
 {
     const orang = { nama: "Yasin", umur: 20, kota: "Makassar" };
 
     console.log(orang.nama);
     console.log(orang["umur"]);
+    // Jawaban:
 }
 
-// Soal 2 object berisi array
+// E2 Soal 2 object berisi array
 {
     const siswa = { nama: "Budi", nilai: [80, 90, 75] };
 
     console.log(siswa.nilai[2]);
     console.log(siswa.nilai.length);
+    // Jawaban:
 }
 
-// Soal 3 object di dalam object
+// E3 Soal 3 object di dalam object
 {
     const hp = { merek: "Samsung", spek: { ram: 8, storage: 128 } };
 
     console.log(hp.spek.ram);
     console.log(hp.ram);
+    // Jawaban:
 }
 
-// Soal 4 ubah dan tambah
+//!BELAJAR KONSEP 2: ubah, tambah, hapus
+
+// M1 Soal 4 ubah dan tambah
 {
-    const buku = { judul: "Bumi", halaman: 535 };
-    buku.halaman = 600;
+    const buku = { judul: "Bumi", halaman: 600 };
     buku.penulis = "Pram";
+    buku.halaman = 700;
 
     console.log(buku);
     console.log(Object.keys(buku).length);
+    // Jawaban:
+}
+
+// M2 Soal 5 koma hilang
+{
+    // Tidak dijalankan, ini SyntaxError.
+    // const siswa = {
+    //     nama: "Budi"
+    //     umur: 20
+    // };
+    // Jawaban:
+}
+
+// M3 Soal 6 salah ketik label
+{
+    const user = { nama: "Yasin", email: "yasin@mail.com" };
+    const kontak = user.Email;
+
+    console.log(kontak);
+    // Jawaban:
+}
+
+//!BELAJAR KONSEP 3: fungsi membaca, tidak mengubah
+
+// H1 Soal 7 object berisi array berisi object
+{
+    const kelas = {
+        mahasiswa: [
+            { nama: "Budi", kota: "Jakarta" },
+            { nama: "Ani", kota: "Bandung" },
+        ],
+    };
+
+    console.log(kelas.mahasiswa[1].nama);
+    console.log(kelas.mahasiswa.length);
+    console.log(kelas.mahasiswa[0].kota);
+    // Jawaban:
+}
+
+// H2 Soal 8 fungsi membaca, tidak mengubah
+{
+    const produk = { nama: "Laptop", harga: 8000000, stok: 5 };
+
+    function hitungTotal(p) {
+        return p.harga * p.stok;
+    }
+
+    console.log(hitungTotal(produk));
+    console.log(produk.stok);
+    // Jawaban:
+}
+
+//!GERBANG: EASY
+
+// Easy Soal 9 object dengan tiga label, ambil dua
+{
+    const film = { judul: "Interstellar", tahun: 2014, sutradara: "Nolan" };
+
+    console.log(film.judul);
+    console.log(film["sutradara"]);
+    // Jawaban:
+}
+
+// Easy Soal 10 label tidak ada
+{
+    const mobil = { merek: "Honda", tahun: 2020 };
+
+    console.log(mobil.warna);
+    // Jawaban:
 }
 
 //!GERBANG: MEDIUM
 
-// Soal 5 koma hilang
-//   const siswa = { nama: "Budi" umur: 19 };
+// Medium Soal 11 kenapa ini mencetak undefined?
 {
-}
+    const siswa = { budi: 80, ani: 90, cici: 75 };
+    let total = 0;
 
-// Soal 6 salah ketik label
-{
-    const user = { nama: "Yasin", email: "yasin@mail.com" };
-    const kontak = user.emali;
-    const teks = "Kirim ke: " + kontak;
-
-    console.log(teks);
-    console.log(user.email);
-}
-
-// Soal 7 fungsi membaca, tidak mengubah
-{
-    const produk = { nama: "Laptop", harga: 8000000, stok: 5 };
-    function hitungTotal(jumlah) {
-        return produk.harga * jumlah;
+    for (let nama in siswa) {
+        total += siswa.nama;
     }
 
-    console.log(hitungTotal(2));
-    console.log(produk.stok - 2);
-    console.log(produk.stok);
+    console.log(total);
+    // Jawaban:
+}
+
+// Medium Soal 12 object di dalam array, loop dan jumlahkan
+{
+    const nilai = [
+        { nama: "Budi", nilai: 80 },
+        { nama: "Ani", nilai: 90 },
+    ];
+    let total = 0;
+
+    for (let i = 0; i < nilai.length; i++) {
+        total += nilai[i].nilai;
+    }
+
+    console.log(total);
+    // Jawaban:
 }
 
 //!GERBANG: HARD
 
-// Soal 8 object berisi array berisi object
+// Hard Soal 13 hapus label, lalu hitung jumlah label
 {
-    const kelas = {
-        nama: "Informatika",
-        mahasiswa: [
-            { nama: "Budi", umur: 19 },
-            { nama: "Ani", umur: 20 },
-            { nama: "Cici", umur: 18 },
-        ],
-    };
+    const orang = { nama: "Yasin", umur: 21, kota: "Makassar" };
+    delete orang.kota;
 
-    let total = 0;
-    for (let i = 0; i < kelas.mahasiswa.length; i++) {
-        total += kelas.mahasiswa[i].umur;
-    }
-
-    console.log(total);
-    console.log(kelas.mahasiswa.length);
+    console.log(orang);
+    console.log(Object.keys(orang).length);
+    // Jawaban:
 }
 
-// Soal 9 loop pada object, hitung manual
+// Hard Soal 14 bandingkan dua object
 {
-    const nilai = { matematika: 90, fisika: 85, kimia: 78 };
+    const a = { nilai: 10 };
+    const b = { nilai: 10 };
 
-    let total = 0;
-    let jumlahMapel = 0;
-
-    for (let mapel in nilai) {
-        total += nilai[mapel];
-        jumlahMapel++;
-    }
-
-    const rata = total / jumlahMapel;
-
-    console.log(total);
-    console.log(jumlahMapel);
-    console.log(rata);
-    console.log(nilai.length);
+    console.log(a === b);
+    console.log(a.nilai === b.nilai);
+    // Jawaban:
 }
 
 //!GERBANG: WRITE
 
-// Soal 10 tulis fungsi infoBuku(buku) yang mengembalikan "judul (tahun)".
-// Kalau tahun tidak ada, kembalikan "judul (tahun tidak diketahui)".
-
+// Write tulis fungsi infoBuku(buku) yang mengembalikan "judul (tahun)"
 function infoBuku(buku) {
     if (buku.tahun === undefined) {
         return buku.judul + " (tahun tidak diketahui)";
@@ -118,30 +172,21 @@ function infoBuku(buku) {
 }
 console.log(infoBuku({ judul: "Bumi", tahun: 1980 }));
 console.log(infoBuku({ judul: "Pulang" }));
-console.log(infoBuku({ judul: "JS", tahun: 1920 }));
+// Kalau tahun tidak ada, kembalikan "judul (tahun tidak diketahui)".
+// Jawaban:
 
 //!GERBANG: VERIFY
 
-// Soal 11 AI menulis ini untuk "sapa user dengan nama depannya".
-// Berapa yang tercetak, dan kenapa?
-
+// Verify AI menulis ini untuk "sapa user dengan nama depannya".
 const user = { namaDepan: "Yasin", namaBelakang: "Al Qadri" };
 const nama = user.NamaDepan;
 console.log("Halo, " + nama);
-
-// Soal 12 AI menulis ini untuk "jumlahkan semua nilai siswa".
 // Berapa yang tercetak, dan kenapa?
-
-const siswa = { budi: 80, ani: 90, cici: 75 };
-let totalSiswa = 0;
-for (let nama in siswa) {
-    totalSiswa += siswa.nama;
-}
-console.log(totalSiswa);
+// Jawaban:
 
 //!GERBANG: EXPLAIN
 
-// Soal 13 tulis komentar review untuk kode ini
+// Explain tulis komentar review untuk kode ini
 // const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
 // let total = pesanan.harga * pesanan.jumlah;
 // if (pesanan.diskon) {
@@ -149,3 +194,4 @@ console.log(totalSiswa);
 // }
 // console.log(total);
 // Tulis komentarmu di Working Skills/Review/07_Komentar Object.md
+// Jawaban:
