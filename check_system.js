@@ -1306,6 +1306,26 @@ if (dirty) {
     }
 }
 
+// ---------- 39. File .js tidak boleh kosong ----------
+// Ditambahkan 2026-12-06.
+//
+// `19_Function Scope.js` dikosongkan learner untuk ditulis ulang, tapi
+// `check_system.js` tetap bilang "49 file .js valid" — karena `node --check`
+// pada file kosong tidak menemukan apa pun untuk dilaporkan.
+//
+// File kosong bukan file valid. Dia file yang belum ada isinya.
+{
+    const kosong = [];
+    for (const f of walk(ROOT, ".js")) {
+        if (fs.statSync(f).size < 20) kosong.push(rel(f));
+    }
+    if (kosong.length) {
+        kosong.forEach((k) => warn(`file .js kosong: ${k}`));
+    } else {
+        ok("tidak ada file .js kosong");
+    }
+}
+
 // ---------- Laporan ----------
 const line = "=".repeat(64);
 console.log(line);
