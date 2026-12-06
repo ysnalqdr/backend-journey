@@ -1,6 +1,6 @@
 //!BELAJAR KONSEP 1: hitung total putaran
 
-// E1 Soal 1 hitung total putaran
+// Konsep soal 1 hitung total putaran
 {
     let hitung = 0;
 
@@ -13,7 +13,7 @@
     console.log(hitung);
 }
 
-// E2 Soal 2 isi array
+// Konsep soal 2 isi array
 {
     const hasil = [];
 
@@ -26,7 +26,7 @@
     console.log(hasil);
 }
 
-// E3 Soal 3 batas loop dalam memakai i
+// Konsep soal 3 batas loop dalam memakai i
 {
     const hasil = [];
 
@@ -41,7 +41,7 @@
 
 //!BELAJAR KONSEP 2: break dan variabel di loop dalam
 
-// M1 Soal 4 break di loop dalam, loop luar tetap jalan
+// Konsep soal 1 break di loop dalam, loop luar tetap jalan
 {
     let hitung = 0;
 
@@ -55,7 +55,7 @@
     console.log(hitung);
 }
 
-// M2 Soal 5 break yang memakai hasil kali
+// Konsep soal 2 break yang memakai hasil kali
 {
     let hitung = 0;
 
@@ -69,7 +69,7 @@
     console.log(hitung);
 }
 
-// M3 Soal 6 variabel penampung di dalam loop dalam
+// Konsep soal 3 variabel penampung di dalam loop dalam
 {
     for (let i = 1; i <= 2; i++) {
         let total = 0;
@@ -82,7 +82,7 @@
 
 //!BELAJAR KONSEP 3: continue dan ternary di loop dalam
 
-// H1 Soal 7 continue di loop dalam
+// Konsep soal 1 continue di loop dalam
 {
     const hasil = [];
 
@@ -96,7 +96,7 @@
     console.log(hasil);
 }
 
-// H2 Soal 8 ternary di loop dalam
+// Konsep soal 2 ternary di loop dalam
 {
     const hasil = [];
 
@@ -111,7 +111,7 @@
 
 //!GERBANG: EASY
 
-// Easy Soal 9 dua loop, loop dalam 2 putaran, loop luar 3 putaran
+// Easy 1 dua loop, loop dalam 2 putaran, loop luar 3 putaran
 {
     let hitung = 0;
 
@@ -124,7 +124,7 @@
     console.log(hitung);
 }
 
-// Easy Soal 10 nested dengan langkah 2 di loop dalam
+// Easy 2 nested dengan langkah 2 di loop dalam
 {
     let hitung = 0;
 
@@ -139,7 +139,7 @@
 
 //!GERBANG: MEDIUM
 
-// Medium Soal 11 break di loop luar, bukan loop dalam
+// Medium 1 break di loop luar, bukan loop dalam
 {
     let hitung = 0;
 
@@ -153,7 +153,7 @@
     console.log(hitung);
 }
 
-// Medium Soal 12 variabel total di luar dua loop
+// Medium 2 variabel total di luar dua loop
 {
     let total = 0;
 
@@ -168,7 +168,7 @@
 
 //!GERBANG: HARD
 
-// Hard Soal 13 segitiga bintang, tiap baris bertambah satu
+// Hard 1 segitiga bintang, tiap baris bertambah satu
 {
     for (let i = 1; i <= 3; i++) {
         let baris = "";
@@ -179,7 +179,7 @@
     }
 }
 
-// Hard Soal 14 nested dengan break bersyarat di kedua loop
+// Hard 2 nested dengan break bersyarat di kedua loop
 {
     let hitung = 0;
 
@@ -207,6 +207,7 @@ for (let i = 1; i <= 3; i++) {
 }
 console.log(hasil);
 // n = 3 hasilnya ["*1", "**2", "***3"]. n = 1 hasilnya ["*1"]. n = 0 hasilnya [].
+
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "hitung total putaran nested 3 x 4".
@@ -218,6 +219,7 @@ for (let i = 1; i <= 3; i++) {
 }
 console.log(hitung);
 // Berapa hasilnya, dan apakah itu yang dimaksud?
+
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini

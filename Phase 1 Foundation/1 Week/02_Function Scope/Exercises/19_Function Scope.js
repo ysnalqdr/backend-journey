@@ -1,6 +1,6 @@
 //!BELAJAR KONSEP 1: scope itu apa
 
-// E1 Soal 1 ada dua variabel bernama total. Yang di luar blok berisi apa?
+// Konsep soal 1 ada dua variabel bernama total. Yang di luar blok berisi apa?
 {
     let total = 100;
     {
@@ -10,7 +10,7 @@
     console.log(total);
 }
 
-// E2 Soal 2 tanpa let di dalam blok, skor jadi berapa?
+// Konsep soal 2 tanpa let di dalam blok, skor jadi berapa?
 {
     let skor = 10;
     {
@@ -20,7 +20,7 @@
     console.log(skor);
 }
 
-// E3 Soal 3 var di dalam blok kurawal. Bisa dibaca di luar?
+// Konsep soal 3 var di dalam blok kurawal. Bisa dibaca di luar?
 {
     {
         var bocor = 7;
@@ -31,7 +31,7 @@
 
 //!BELAJAR KONSEP 2: var vs let
 
-// M1 Soal 4 var di dalam fungsi, dibaca di luar. Apa yang terjadi?
+// Konsep soal 1 var di dalam fungsi, dibaca di luar. Apa yang terjadi?
 {
     function buatNilai() {
         var dalamFungsi = 5;
@@ -47,7 +47,7 @@
     }
 }
 
-// M2 Soal 5 let i di dalam for, dibaca setelah loop. Apa yang terjadi?
+// Konsep soal 2 let i di dalam for, dibaca setelah loop. Apa yang terjadi?
 {
     for (let i = 0; i < 3; i++) {
         i;
@@ -60,7 +60,7 @@
     }
 }
 
-// M3 Soal 6 dua var dengan nama sama di satu ruang. nama berisi apa?
+// Konsep soal 3 dua var dengan nama sama di satu ruang. nama berisi apa?
 {
     var nama = "A";
     var nama = "B";
@@ -70,7 +70,7 @@
 
 //!BELAJAR KONSEP 3: shadowing dan TDZ
 
-// H1 Soal 7 dua variabel bernama total, satu di luar satu di dalam fungsi
+// Konsep soal 1 dua variabel bernama total, satu di luar satu di dalam fungsi
 {
     let total = 100;
 
@@ -83,7 +83,7 @@
     console.log(total);
 }
 
-// H2 Soal 8 x dibaca sebelum let x = 10. Apa yang terjadi?
+// Konsep soal 2 x dibaca sebelum let x = 10. Apa yang terjadi?
 {
     function tdz() {
         try {
@@ -99,7 +99,7 @@
 
 //!GERBANG: EASY
 
-// Easy Soal 9 i dari 1 sampai 3, tiap putaran tambah ke total
+// Easy 1 i dari 1 sampai 3, tiap putaran tambah ke total
 {
     let total = 0;
 
@@ -110,7 +110,7 @@
     console.log(total);
 }
 
-// Easy Soal 10 const di dalam blok, diubah dari dalam blok
+// Easy 2 const di dalam blok, diubah dari dalam blok
 {
     try {
         const nilai = 10;
@@ -122,7 +122,7 @@
 
 //!GERBANG: MEDIUM
 
-// Medium Soal 11 parameter fungsi, dibaca di luar fungsi
+// Medium 1 parameter fungsi, dibaca di luar fungsi
 {
     function kali(angka) {
         return angka * 2;
@@ -137,7 +137,7 @@
     }
 }
 
-// Medium Soal 12 dua fungsi dengan variabel nama sama
+// Medium 2 dua fungsi dengan variabel nama sama
 {
     function satu() {
         let nilai = 100;
@@ -155,7 +155,7 @@
 
 //!GERBANG: HARD
 
-// Hard Soal 13 shadowing yang menutupi dirinya sendiri
+// Hard 1 shadowing yang menutupi dirinya sendiri
 {
     let penghitung = 0;
 
@@ -171,7 +171,7 @@
     }
 }
 
-// Hard Soal 14 tanpa let, memakai variabel luar
+// Hard 2 tanpa let, memakai variabel luar
 {
     let skor = 10;
 
@@ -194,6 +194,7 @@ console.log(tambah(0, 0));
 console.log(tambah(-5, 5));
 // Tidak boleh mengubah variabel di luar.
 // tambah(1, 2) = 3. tambah(0, 0) = 0. tambah(-5, 5) = 0.
+
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "tambah 1 ke penghitung".
@@ -208,6 +209,7 @@ try {
     console.log(e.message);
 }
 // Ada bug. Apa yang terjadi saat naikkan16() dipanggil?
+
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini

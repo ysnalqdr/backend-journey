@@ -6,7 +6,7 @@ console.log("10 % 3 =", 10 % 3);
 
 //!BELAJAR KONSEP 2: break dan continue
 
-// Soal 1 berapa nilai total
+// Konsep soal 1 berapa nilai total
 {
     let total = 0;
 
@@ -18,7 +18,7 @@ console.log("10 % 3 =", 10 % 3);
     console.log(total);
 }
 
-// Soal 2 berapa nilai total
+// Konsep soal 2 berapa nilai total
 {
     let total = 0;
 
@@ -30,7 +30,7 @@ console.log("10 % 3 =", 10 % 3);
     console.log(total);
 }
 
-// Soal 3 apa isi array hasil
+// Konsep soal 3 apa isi array hasil
 {
     const hasil = [];
 
@@ -44,7 +44,7 @@ console.log("10 % 3 =", 10 % 3);
 
 //!BELAJAR KONSEP 3: break dengan modulus
 
-// Soal 4 berapa nilai total. Ini yang salah, diulang di akhir sesi
+// Konsep soal 1 berapa nilai total. Ini yang salah, diulang di akhir sesi
 {
     let total = 0;
 
@@ -56,7 +56,7 @@ console.log("10 % 3 =", 10 % 3);
     console.log(total);
 }
 
-// Soal 5 berapa nilai hitung
+// Konsep soal 2 berapa nilai hitung
 {
     let hitung = 0;
 
@@ -70,7 +70,7 @@ console.log("10 % 3 =", 10 % 3);
 
 //!BELAJAR KONSEP 4: dua syarat dalam satu loop
 
-// Soal 6 apa isi array out. Dua if dalam satu loop
+// Konsep soal 1 apa isi array out. Dua if dalam satu loop
 {
     const out = [];
 
@@ -83,7 +83,7 @@ console.log("10 % 3 =", 10 % 3);
     console.log(out);
 }
 
-// Soal 7 soal pendek setelah koreksi
+// Konsep soal 2 soal pendek setelah koreksi
 {
     const hasil = [];
 
@@ -95,7 +95,7 @@ console.log("10 % 3 =", 10 % 3);
     console.log(hasil);
 }
 
-// Soal 8 break dengan % 5
+// Konsep soal 3 break dengan % 5
 {
     let total = 0;
 
@@ -107,7 +107,7 @@ console.log("10 % 3 =", 10 % 3);
     console.log(total);
 }
 
-// Soal 9 continue dengan % 4
+// Konsep soal 4 continue dengan % 4
 {
     let hitung = 0;
 

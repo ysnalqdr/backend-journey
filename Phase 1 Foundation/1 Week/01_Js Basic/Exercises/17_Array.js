@@ -1,6 +1,6 @@
 //!BELAJAR KONSEP 1: length dan indeks
 
-// E1 Soal 1 length dan indeks
+// Konsep soal 1 length dan indeks
 {
     const buah = ["apel", "jeruk", "mangga"];
 
@@ -8,7 +8,7 @@
     console.log(buah[1]);
 }
 
-// E2 Soal 2 push lalu ubah indeks
+// Konsep soal 2 push lalu ubah indeks
 {
     const angka = [10, 20, 30];
     angka.push(40);
@@ -17,7 +17,7 @@
     console.log(angka);
 }
 
-// E3 Soal 3 loop menjumlahkan
+// Konsep soal 3 loop menjumlahkan
 {
     const nilai = [5, 10, 15, 20];
     let total = 0;
@@ -31,7 +31,7 @@
 
 //!BELAJAR KONSEP 2: batas loop dan akumulasi
 
-// M1 Soal 4 loop dengan syarat di dalam
+// Konsep soal 1 loop dengan syarat di dalam
 {
     const angka = [3, 8, 2, 9, 5];
     let hitung = 0;
@@ -45,7 +45,7 @@
     console.log(hitung);
 }
 
-// M2 Soal 5 total dikali indeks
+// Konsep soal 2 total dikali indeks
 {
     const angka = [2, 3, 4];
     let total = 0;
@@ -57,7 +57,7 @@
     console.log(total);
 }
 
-// M3 Soal 6 push di dalam loop
+// Konsep soal 3 push di dalam loop
 {
     const hasil = [];
 
@@ -70,7 +70,7 @@
 
 //!BELAJAR KONSEP 3: cari nilai dan loop mundur
 
-// H1 Soal 7 cari nilai terbesar
+// Konsep soal 1 cari nilai terbesar
 {
     const angka = [3, 11, 7, 2];
     let terbesar = angka[0];
@@ -84,7 +84,7 @@
     console.log(terbesar);
 }
 
-// H2 Soal 8 loop mundur lalu push
+// Konsep soal 2 loop mundur lalu push
 {
     const angka = [1, 2, 3, 4];
     const hasil = [];
@@ -98,7 +98,7 @@
 
 //!GERBANG: EASY
 
-// Easy Soal 9 array dua dimensi, ambil satu nilai
+// Easy 1 array dua dimensi, ambil satu nilai
 {
     const kelas = [
         ["budi", 80],
@@ -108,7 +108,7 @@
     console.log(kelas[1][1]);
 }
 
-// Easy Soal 10 length setelah push dan pop
+// Easy 2 length setelah push dan pop
 {
     const angka = [1, 2, 3];
     angka.push(4);
@@ -119,7 +119,7 @@
 
 //!GERBANG: MEDIUM
 
-// Medium Soal 11 kenapa loop ini mencetak undefined di akhir?
+// Medium 1 kenapa loop ini mencetak undefined di akhir?
 {
     const angka = [10, 20, 30];
 
@@ -128,7 +128,7 @@
     }
 }
 
-// Medium Soal 12 hitung rata-rata
+// Medium 2 hitung rata-rata
 {
     const nilai = [80, 90, 70];
     let total = 0;
@@ -142,7 +142,7 @@
 
 //!GERBANG: HARD
 
-// Hard Soal 13 cari nilai terkecil, mulai dari indeks 0
+// Hard 1 cari nilai terkecil, mulai dari indeks 0
 {
     const angka = [9, 4, 12, 1];
     let terkecil = angka[0];
@@ -156,7 +156,7 @@
     console.log(terkecil);
 }
 
-// Hard Soal 14 array kosong, apa yang terjadi?
+// Hard 2 array kosong, apa yang terjadi?
 {
     const kosong = [];
     let total = 0;
@@ -183,6 +183,7 @@ console.log(jumlahkanArray([1, 2, 3]));
 console.log(jumlahkanArray([]));
 console.log(jumlahkanArray([5, -5]));
 // jumlahkanArray([1, 2, 3]) = 6. jumlahkanArray([]) = 0. jumlahkanArray([5, -5]) = 0.
+
 //!GERBANG: VERIFY
 
 // Verify AI menulis ini untuk "jumlahkan semua isi array".
@@ -193,6 +194,7 @@ for (let i = 0; i <= nilaiV.length; i++) {
 }
 console.log(totalV);
 // Ada satu bug. Berapa hasil sebenarnya?
+
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini

@@ -1,6 +1,6 @@
 //!BELAJAR KONSEP 1: konversi string ke angka
 
-// Soal 1 konversi harga
+// Konsep soal 1 konversi harga
 {
     const stokString = "250000";
     const stokNumber = Number(stokString);
@@ -14,7 +14,7 @@
 
 //!BELAJAR KONSEP 2: hitung total dengan pajak
 
-// Soal 2 hitung total
+// Konsep soal 1 hitung total
 {
     const hargaTiket = "250000";
     const jumlahBeli = 3;
@@ -29,7 +29,7 @@
 
 //!BELAJAR KONSEP 3: Number vs parseInt
 
-// Soal 3 beda Number dan parseInt
+// Konsep soal 1 beda Number dan parseInt
 {
     console.log(Number("250000abc"));
     console.log(parseInt("250000abc"));
@@ -37,7 +37,7 @@
 
 //!BELAJAR KONSEP 4: NaN
 
-// Soal 4 cek NaN
+// Konsep soal 1 cek NaN
 {
     const gagal = Number("BukanAngka");
 
@@ -48,7 +48,7 @@
 
 //!BELAJAR KONSEP 5: falsy dan truthy
 
-// Soal 5 falsy
+// Konsep soal 1 falsy
 {
     console.log("0         :", Boolean(0));
     console.log('""        :', Boolean(""));
@@ -62,7 +62,7 @@
 
 //!BELAJAR KONSEP 6: jebakan operator +
 
-// Soal 6 jebakan +
+// Konsep soal 1 jebakan +
 {
     const a = "5";
     const b = 3;

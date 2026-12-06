@@ -1,6 +1,6 @@
 //!BELAJAR KONSEP 1: titik dan kurung siku
 
-// E1 Soal 1 titik dan kurung siku
+// Konsep soal 1 titik dan kurung siku
 {
     const orang = { nama: "Yasin", umur: 20, kota: "Makassar" };
 
@@ -8,7 +8,7 @@
     console.log(orang["umur"]);
 }
 
-// E2 Soal 2 object berisi array
+// Konsep soal 2 object berisi array
 {
     const siswa = { nama: "Budi", nilai: [80, 90, 75] };
 
@@ -16,7 +16,7 @@
     console.log(siswa.nilai.length);
 }
 
-// E3 Soal 3 object di dalam object
+// Konsep soal 3 object di dalam object
 {
     const hp = { merek: "Samsung", spek: { ram: 8, storage: 128 } };
 
@@ -26,7 +26,7 @@
 
 //!BELAJAR KONSEP 2: ubah, tambah, hapus
 
-// M1 Soal 4 ubah dan tambah
+// Konsep soal 1 ubah dan tambah
 {
     const buku = { judul: "Bumi", halaman: 600 };
     buku.penulis = "Pram";
@@ -36,7 +36,7 @@
     console.log(Object.keys(buku).length);
 }
 
-// M2 Soal 5 koma hilang
+// Konsep soal 2 koma hilang
 {
     // Tidak dijalankan, ini SyntaxError.
     // const siswa = {
@@ -45,7 +45,7 @@
     // };
 }
 
-// M3 Soal 6 salah ketik label
+// Konsep soal 3 salah ketik label
 {
     const user = { nama: "Yasin", email: "yasin@mail.com" };
     const kontak = user.Email;
@@ -55,7 +55,7 @@
 
 //!BELAJAR KONSEP 3: fungsi membaca, tidak mengubah
 
-// H1 Soal 7 object berisi array berisi object
+// Konsep soal 1 object berisi array berisi object
 {
     const kelas = {
         mahasiswa: [
@@ -69,7 +69,7 @@
     console.log(kelas.mahasiswa[0].kota);
 }
 
-// H2 Soal 8 fungsi membaca, tidak mengubah
+// Konsep soal 2 fungsi membaca, tidak mengubah
 {
     const produk = { nama: "Laptop", harga: 8000000, stok: 5 };
 
@@ -83,7 +83,7 @@
 
 //!GERBANG: EASY
 
-// Easy Soal 9 object dengan tiga label, ambil dua
+// Easy 1 object dengan tiga label, ambil dua
 {
     const film = { judul: "Interstellar", tahun: 2014, sutradara: "Nolan" };
 
@@ -91,7 +91,7 @@
     console.log(film["sutradara"]);
 }
 
-// Easy Soal 10 label tidak ada
+// Easy 2 label tidak ada
 {
     const mobil = { merek: "Honda", tahun: 2020 };
 
@@ -100,7 +100,7 @@
 
 //!GERBANG: MEDIUM
 
-// Medium Soal 11 kenapa ini mencetak undefined?
+// Medium 1 kenapa ini mencetak undefined?
 {
     const siswa = { budi: 80, ani: 90, cici: 75 };
     let total = 0;
@@ -112,7 +112,7 @@
     console.log(total);
 }
 
-// Medium Soal 12 object di dalam array, loop dan jumlahkan
+// Medium 2 object di dalam array, loop dan jumlahkan
 {
     const nilai = [
         { nama: "Budi", nilai: 80 },
@@ -129,7 +129,7 @@
 
 //!GERBANG: HARD
 
-// Hard Soal 13 hapus label, lalu hitung jumlah label
+// Hard 1 hapus label, lalu hitung jumlah label
 {
     const orang = { nama: "Yasin", umur: 21, kota: "Makassar" };
     delete orang.kota;
@@ -138,7 +138,7 @@
     console.log(Object.keys(orang).length);
 }
 
-// Hard Soal 14 bandingkan dua object
+// Hard 2 bandingkan dua object
 {
     const a = { nilai: 10 };
     const b = { nilai: 10 };
@@ -159,13 +159,24 @@ function infoBuku(buku) {
 console.log(infoBuku({ judul: "Bumi", tahun: 1980 }));
 console.log(infoBuku({ judul: "Pulang" }));
 // Kalau tahun tidak ada, kembalikan "judul (tahun tidak diketahui)".
+
 //!GERBANG: VERIFY
 
-// Verify AI menulis ini untuk "sapa user dengan nama depannya".
+// Verify 1 AI menulis ini untuk "sapa user dengan nama depannya".
 const user = { namaDepan: "Yasin", namaBelakang: "Al Qadri" };
 const nama = user.NamaDepan;
 console.log("Halo, " + nama);
 // Berapa yang tercetak, dan kenapa?
+
+// Verify 2 AI menulis ini untuk "jumlahkan semua nilai siswa".
+const siswa = { budi: 80, ani: 90, cici: 75 };
+let totalSiswa = 0;
+for (let nama in siswa) {
+    totalSiswa += siswa.nama;
+}
+console.log(totalSiswa);
+// Berapa yang tercetak, dan kenapa?
+
 //!GERBANG: EXPLAIN
 
 // Explain tulis komentar review untuk kode ini
