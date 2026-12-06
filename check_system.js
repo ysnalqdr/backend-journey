@@ -1126,31 +1126,74 @@ if (dirty) {
 }
 
 // ---------- 36. Folder Exercises yang kosong dilaporkan ----------
-// Ditambahkan 2026-12-06.
-// 48 folder Exercises dibuat di awal dan tidak pernah diisi. Folder kosong
-// terlihat seperti "sudah disiapkan", padahal isinya nol.
+// Ditambahkan 2026-12-06, diubah 2026-12-06 (versi kedua).
+//
+// Versi pertama melaporkan SEMUA folder kosong: "47 folder". Itu benar tapi
+// tidak berguna — 47 dari 48 folder memang belum waktunya diisi, dan
+// peringatan yang selalu berbunyi akan diabaikan.
+//
+// Versi kedua hanya melaporkan folder yang JADWALNYA SUDAH LEWAT, dihitung
+// dari tanggal mulai di PLAN.md. Jadi angkanya kecil dan bisa ditindak.
 {
-    const kosong = [];
-    for (const ph of ["Phase 1 Foundation", "Phase 2 Second Language", "Phase 3 Project", "Phase 4 Preparation"]) {
-        const dir = path.join(ROOT, ph);
-        if (!fs.existsSync(dir)) continue;
-        const semua = walk(dir, ".js").filter((f) => f.includes("Exercises"));
-        const isi = new Set(semua.map((f) => path.dirname(f)));
-        const cari = (d) => {
-            for (const e of fs.readdirSync(d, { withFileTypes: true })) {
-                const full = path.join(d, e.name);
-                if (e.isDirectory()) {
-                    if (e.name === "Exercises" && !isi.has(full)) kosong.push(rel(full));
-                    else cari(full);
+    // tanggal mulai dari PLAN.md: "**Mulai:** 9 November 2026"
+    const BULAN = { januari: 0, februari: 1, maret: 2, april: 3, mei: 4, juni: 5, juli: 6, agustus: 7, september: 8, oktober: 9, november: 10, desember: 11 };
+    let mingguKe = null;
+    try {
+        const plan = read("PLAN.md");
+        const m = plan.match(/\*\*Mulai:\*\*\s*(\d{1,2})\s+(\w+)\s+(\d{4})/i);
+        if (m) {
+            const mulai = new Date(parseInt(m[3], 10), BULAN[m[2].toLowerCase()], parseInt(m[1], 10));
+            const hari = Math.floor((Date.now() - mulai.getTime()) / 86400000);
+            mingguKe = Math.floor(hari / 7) + 1;
+        }
+    } catch { /* PLAN.md tidak ada: lewati */ }
+
+    if (mingguKe === null) {
+        warn("folder Exercises: tidak bisa dihitung, PLAN.md tidak punya tanggal mulai");
+    } else {
+        // Nomor folder "N Week" adalah minggu DI DALAM fase, bukan minggu global.
+        //   Phase 1 minggu 1-12, Phase 2 13-24, Phase 3 25-36, Phase 4 37-48.
+        //   "2 Week" di Phase 1 = minggu global 5.
+        const OFFSET = {
+            "Phase 1 Foundation": 0,
+            "Phase 2 Second Language": 12,
+            "Phase 3 Project": 24,
+            "Phase 4 Preparation": 36,
+        };
+        const telat = [];
+        for (const [ph, offset] of Object.entries(OFFSET)) {
+            const dir = path.join(ROOT, ph);
+            if (!fs.existsSync(dir)) continue;
+            const adaIsi = new Set(
+                walk(dir, ".js").filter((f) => f.includes("Exercises")).map((f) => path.dirname(f))
+            );
+            for (const minggu of fs.readdirSync(dir)) {
+                const mDir = path.join(dir, minggu);
+                if (!fs.statSync(mDir).isDirectory()) continue;
+                const nomorFase = parseInt(minggu, 10);
+                if (isNaN(nomorFase)) continue;
+                const nomorGlobal = offset + (nomorFase - 1) * 4 + 1;
+                if (nomorGlobal > mingguKe) continue;
+                for (const topik of fs.readdirSync(mDir)) {
+                    const ex = path.join(mDir, topik, "Exercises");
+                    if (fs.existsSync(ex) && !adaIsi.has(ex)) {
+                        telat.push({ minggu: nomorGlobal, nama: rel(ex) });
+                    }
                 }
             }
-        };
-        cari(dir);
-    }
-    if (kosong.length) {
-        warn(`folder Exercises kosong: ${kosong.length} folder (${kosong[0]} ...)`);
-    } else {
-        ok("folder Exercises: semua terisi");
+        }
+
+        if (telat.length === 0) {
+            ok(`folder Exercises: semua yang jatuh tempo sudah terisi (minggu ${mingguKe})`);
+        } else {
+            telat.sort((a, b) => a.minggu - b.minggu);
+            telat.slice(0, 3).forEach((t) =>
+                warn(`Exercises kosong, jadwal minggu ${t.minggu} sudah lewat: ${t.nama}`)
+            );
+            if (telat.length > 3) {
+                warn(`... dan ${telat.length - 3} folder lain yang juga sudah jatuh tempo`);
+            }
+        }
     }
 }
 
