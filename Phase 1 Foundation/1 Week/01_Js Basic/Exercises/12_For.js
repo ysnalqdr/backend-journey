@@ -124,9 +124,8 @@ console.log(totalAngka);
 //!GERBANG: EXPLAIN
 
 // Soal 11 tulis komentar review untuk kode ini
-//   let total = 0;
-//   for (let i = 1; i <= 5; i++) {
-//       total += i * i;
-//   }
-
-console.log("E1: tulis komentarmu di Working Skills/Review/04_Komentar For.md");
+// let total = 0;
+// for (let i = 1; i <= 5; i++) {
+//     total += i * i;
+// }
+// Tulis komentarmu di Working Skills/Review/04_Komentar For.md

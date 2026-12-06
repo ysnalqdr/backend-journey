@@ -1,214 +1,188 @@
-// 19_Function Scope.js — scope, var vs let, shadowing
-// Enam level: EASY, MEDIUM, HARD, WRITE, VERIFY, EXPLAIN
-// Ganti null dengan jawabanmu, LALU jalankan: node "19_Function Scope.js"
+//!BELAJAR KONSEP 1: scope itu apa
 
-let benar = 0;
-let salah = 0;
-let kosong = 0;
-
-function periksa(label, jawab, kunci, satuan) {
-    if (jawab === null || jawab === undefined) {
-        console.log(label + ": belum dijawab");
-        kosong++;
-        return;
-    }
-    const sama = JSON.stringify(jawab) === JSON.stringify(kunci);
-    if (sama) {
-        benar++;
-        console.log(label + ": benar, " + JSON.stringify(jawab) + " " + (satuan || ""));
-    } else {
-        salah++;
-        console.log(label + ": salah, jawabanmu " + JSON.stringify(jawab) +
-            ", seharusnya " + JSON.stringify(kunci));
-    }
-}
-
-// menjalankan kode, mengembalikan hasilnya atau nama jenis error-nya
-function coba(fn) {
-    try {
-        return fn();
-    } catch (e) {
-        return e.constructor.name;
-    }
-}
-
-console.log("=== EASY ===");
-
-// E1. Ada dua variabel bernama total. Yang di luar blok berisi apa?
+// Soal 1 ada dua variabel bernama total. Yang di luar blok berisi apa?
+let total1 = 100;
 {
-    let total = 100;
-    {
-        let total = 50;
-    }
-    const jawab = null;
-    periksa("E1 total di luar blok", jawab, total, "");
+    let total1 = 50;
 }
+console.log(total1);
 
-// E2. Kali ini TANPA let di dalam blok. skor jadi berapa?
+// Soal 2 tanpa let di dalam blok, skor jadi berapa?
+let skor = 10;
 {
-    let skor = 10;
-    {
-        skor = 99;
-    }
-    const jawab = null;
-    periksa("E2 skor setelah blok", jawab, skor, "");
+    skor = 99;
 }
+console.log(skor);
 
-// E3. var di dalam blok kurawal. Bisa dibaca di luar?
+// Soal 3 var di dalam blok kurawal. Bisa dibaca di luar?
 {
-    {
-        var bocor = 7;
-    }
-    const jawab = null;
-    periksa("E3 bocor di luar blok", jawab, bocor, "");
+    var bocor = 7;
 }
+console.log(bocor);
 
-console.log("");
-console.log("=== MEDIUM ===");
+//!BELAJAR KONSEP 2: var vs let
 
-// M1. var di dalam FUNGSI, lalu dibaca di luar fungsi.
-//     Tulis nama jenisnya, misalnya "ReferenceError".
+// Soal 4 var di dalam fungsi, dibaca di luar. Apa yang terjadi?
 function buatNilai() {
     var dalamFungsi = 5;
     return dalamFungsi;
 }
 buatNilai();
-{
-    const jawab = null;
-    periksa("M1 jenis hasilnya", jawab, coba(() => dalamFungsi), "");
+try {
+    console.log(dalamFungsi);
+} catch (e) {
+    console.log(e.message);
 }
 
-// M2. let i di dalam for, lalu dibaca setelah loop selesai.
-{
-    for (let i = 0; i < 3; i++) {
-        i;
-    }
-    const jawab = null;
-    periksa("M2 jenis hasilnya", jawab, coba(() => i), "");
+// Soal 5 let i di dalam for, dibaca setelah loop. Apa yang terjadi?
+for (let i = 0; i < 3; i++) {
+    i;
+}
+try {
+    console.log(i);
+} catch (e) {
+    console.log(e.message);
 }
 
-// M3. Dua var dengan nama sama di satu ruang. nama berisi apa?
-{
-    var nama = "A";
-    var nama = "B";
-    const jawab = null;
-    periksa("M3 nilai akhir", jawab, nama, "");
+// Soal 6 dua var dengan nama sama di satu ruang. nama berisi apa?
+var nama = "A";
+var nama = "B";
+console.log(nama);
+
+//!BELAJAR KONSEP 3: shadowing dan TDZ
+
+// Soal 7 dua variabel bernama total, satu di luar satu di dalam fungsi
+let total7 = 100;
+function hitung() {
+    let total7 = 50;
+    return total7;
 }
+console.log(hitung());
+console.log(total7);
 
-console.log("");
-console.log("=== HARD ===");
-
-// H1. x dibaca SEBELUM let x = 10 dijalankan. Apa jenis hasilnya?
-{
-    const jawab = null;
-    periksa("H1 jenis hasilnya", jawab, coba(function () {
+// Soal 8 x dibaca sebelum let x = 10. Apa yang terjadi?
+function tdz() {
+    try {
         console.log(x);
-        let x = 10;
-    }), "");
+    } catch (e) {
+        console.log(e.message);
+    }
+    let x = 10;
+}
+tdz();
+
+//!GERBANG: EASY
+
+// Soal 9 i dari 1 sampai 3, tiap putaran tambah ke total
+let total9 = 0;
+for (let i = 1; i <= 3; i++) {
+    total9 += i;
+}
+console.log(total9);
+
+// Soal 10 const di dalam blok, diubah dari dalam blok. Apa yang terjadi?
+try {
+    const nilai = 10;
+    nilai = 20;
+} catch (e) {
+    console.log(e.message);
 }
 
-// H2. Dua variabel bernama total: satu di luar, satu di dalam fungsi.
-{
-    let total = 100;
-    function hitung() {
-        let total = 50;
-        return total;
-    }
-    const jawabDalam = null;
-    const jawabLuar = null;
-    periksa("H2a nilai dalam fungsi", jawabDalam, hitung(), "");
-    periksa("H2b nilai luar fungsi", jawabLuar, total, "");
+//!GERBANG: MEDIUM
+
+// Soal 11 parameter fungsi, dibaca di luar fungsi. Apa yang terjadi?
+function kali(angka) {
+    return angka * 2;
+}
+kali(5);
+try {
+    console.log(angka);
+} catch (e) {
+    console.log(e.message);
 }
 
-console.log("");
-console.log("=== WRITE ===");
+// Soal 12 dua fungsi dengan variabel nama sama
+function satu() {
+    let nilai = 100;
+    return nilai;
+}
+function dua() {
+    let nilai = 200;
+    return nilai;
+}
+console.log(satu());
+console.log(dua());
 
-// W1. Tulis isi fungsi tambah di bawah.
-//     Syarat: mengembalikan a + b, tidak mengubah variabel di luar,
-//     dan lulus tiga kasus uji.
-{
-    function tambah(a, b) {
-        return null;   // ganti dengan jawabanmu
-    }
+//!GERBANG: HARD
 
-    const uji = [
-        [1, 2, 3],
-        [0, 0, 0],
-        [-5, 5, 0],
-    ];
-    let lulus = 0;
-    for (const [a, b, harap] of uji) {
-        if (tambah(a, b) === harap) lulus++;
-    }
-
-    if (lulus === uji.length) {
-        console.log("W1: benar, lulus " + lulus + " dari " + uji.length + " kasus");
-    } else {
-        console.log("W1: salah, lulus " + lulus + " dari " + uji.length + " kasus");
-    }
+// Soal 13 shadowing yang menutupi dirinya sendiri
+let penghitung = 0;
+function naikkan() {
+    let penghitung = penghitung + 1;
+    return penghitung;
+}
+try {
+    naikkan();
+} catch (e) {
+    console.log(e.message);
 }
 
-console.log("");
-console.log("=== VERIFY ===");
+// Soal 14 tanpa let, memakai variabel luar
+let skor14 = 10;
+function tambahSkor() {
+    skor14 = skor14 + 5;
+}
+tambahSkor();
+console.log(skor14);
 
-// V1. Kode di bawah ditulis AI untuk "tambah 1 ke penghitung".
-//     Ada bug. Temukan dulu, jangan diperbaiki.
-//
-//   let penghitung = 0;
-//
-//   function naikkan() {
-//       let penghitung = penghitung + 1;
-//       return penghitung;
-//   }
-//
-//   console.log(naikkan());
-//   console.log(penghitung);
-//
-// a) Apa jenis hasilnya saat naikkan() dipanggil?
-// b) Kalau kata "let" di baris itu DIHAPUS, penghitung luar jadi berapa?
-{
-    const jawabA = null;
-    const jawabB = null;
+//!GERBANG: WRITE
 
-    const hasilA = coba(function () {
-        let penghitung = 0;
-        function naikkan() {
-            let penghitung = penghitung + 1;
-            return penghitung;
-        }
-        return naikkan();
-    });
+// Soal 15 tulis fungsi tambah(a, b) yang mengembalikan a + b
+// Tidak boleh mengubah variabel di luar.
+// tambah(1, 2) = 3. tambah(0, 0) = 0. tambah(-5, 5) = 0.
 
-    let penghitungLuar = 0;
-    (function () {
-        penghitungLuar = penghitungLuar + 1;
-    })();
+function tambah(a, b) {
+    return a + b;
+}
+console.log(tambah(1, 2));
+console.log(tambah(0, 0));
+console.log(tambah(-5, 5));
 
-    periksa("V1a jenis hasilnya", jawabA, hasilA, "");
-    periksa("V1b penghitung luar", jawabB, penghitungLuar, "");
+//!GERBANG: VERIFY
+
+// Soal 16 AI menulis ini untuk "tambah 1 ke penghitung".
+// Ada bug. Apa yang terjadi saat naikkan16() dipanggil?
+
+let hitung16 = 0;
+function naikkan16() {
+    let hitung16 = hitung16 + 1;
+    return hitung16;
+}
+try {
+    console.log(naikkan16());
+} catch (e) {
+    console.log(e.message);
 }
 
-console.log("");
-console.log("=== EXPLAIN ===");
+// Soal 17 AI menulis ini untuk "ubah nama di dalam fungsi".
+// Berapa yang tercetak di dalam dan di luar fungsi?
 
-// E1. Tulis komentar review untuk kode ini.
-//
-//   let saldo = 1000;
-//
-//   function tarik(jumlah) {
-//       saldo = saldo - jumlah;
-//       return saldo;
-//   }
-//
-//   console.log(tarik(200));
-//   console.log(saldo);
-//
-// Komentar wajib menyebut: apa yang terjadi, kenapa berbahaya, cara memperbaiki.
-// Tulis di Working Skills/Review/08_Komentar Scope.md
+let nama17 = "Yasin";
+function ubahNama() {
+    let nama17 = "Budi";
+    console.log(nama17);
+}
+ubahNama();
+console.log(nama17);
 
-console.log("E1: tulis komentarmu di Working Skills/Review/08_Komentar Scope.md");
+//!GERBANG: EXPLAIN
 
-console.log("");
-console.log("benar : " + benar);
-console.log("salah : " + salah);
-console.log("kosong: " + kosong);
+// Soal 18 tulis komentar review untuk kode ini
+// let saldo = 1000;
+// function tarik(jumlah) {
+//     saldo = saldo - jumlah;
+//     return saldo;
+// }
+// console.log(tarik(200));
+// console.log(saldo);
+// Tulis komentarmu di Working Skills/Review/08_Komentar Scope.md

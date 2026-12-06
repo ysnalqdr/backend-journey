@@ -124,26 +124,12 @@ for (let i = 0; i <= nilai.length; i++) {
 console.log(totalNilai);
 
 //!GERBANG: EXPLAIN
-console.log("Kode ini BENAR. Tulis komentar review.");
 
 // Soal 11 tulis komentar review untuk kode ini
-//   const nilai = [80, 90, 70];
-//   let total = 0;
-//   for (let i = 0; i < nilai.length; i++) {
-//       total += nilai[i];
-//   }
-//   const rata = total / nilai.length;
-
-{
-    const nilai = [80, 90, 70];
-    let total = 0;
-    for (let i = 0; i < nilai.length; i++) {
-        total += nilai[i];
-    }
-    const rata = total / nilai.length;
-
-    console.log("EXPLAIN rata =", rata);
-    console.log("EXPLAIN rapuh di: kalau nilai kosong, total/nilai.length = 0/0 = NaN");
-}
-
-console.log("E1: tulis komentarmu di Working Skills/Review/06_Komentar Array.md");
+// const nilai = [80, 90, 70];
+// let total = 0;
+// for (let i = 0; i < nilai.length; i++) {
+//     total += nilai[i];
+// }
+// const rata = total / nilai.length;
+// Tulis komentarmu di Working Skills/Review/06_Komentar Array.md

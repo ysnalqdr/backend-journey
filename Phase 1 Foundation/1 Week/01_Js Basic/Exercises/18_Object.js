@@ -145,24 +145,12 @@ for (let nama in siswa) {
 console.log(totalSiswa);
 
 //!GERBANG: EXPLAIN
-console.log("Kode ini BENAR. Tulis komentar review.");
 
 // Soal 13 tulis komentar review untuk kode ini
-//   const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
-//   let total = pesanan.harga * pesanan.jumlah;
-//   if (pesanan.diskon) {
-//       total = total - pesanan.diskon;
-//   }
-//   console.log(total);
-
-{
-    const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
-    let total = pesanan.harga * pesanan.jumlah;
-
-    console.log("EXPLAIN total tanpa diskon =", total);
-    console.log("EXPLAIN kalau diskon = 10, total jadi:", total - 10);
-    console.log("EXPLAIN padahal 10% dari total =", total * 10 / 100);
-    console.log("EXPLAIN rapuh: diskon dipakai sebagai rupiah, padahal bisa persen");
-}
-
-console.log("E1: tulis komentarmu di Working Skills/Review/07_Komentar Object.md");
+// const pesanan = { barang: "Laptop", harga: 8000000, jumlah: 2 };
+// let total = pesanan.harga * pesanan.jumlah;
+// if (pesanan.diskon) {
+//     total = total - pesanan.diskon;
+// }
+// console.log(total);
+// Tulis komentarmu di Working Skills/Review/07_Komentar Object.md
