@@ -11,14 +11,14 @@ terpisah, dibuat mulai akhir Phase 1.
 
 ## Arah
 
-| Item         | Isi                            |
-|--------------|--------------------------------|
-| Target       | Magang backend, Oktober 2027   |
-| Durasi       | 48 minggu, mulai 9 Nov 2026    |
-| Waktu        | 2-3 jam/hari, 5 hari/minggu    |
+| Item         | Isi                             |
+|--------------|---------------------------------|
+| Target       | Magang backend, Oktober 2027    |
+| Durasi       | 48 minggu, mulai 9 Nov 2026     |
+| Waktu        | 2-3 jam/hari, 5 hari/minggu     |
 | Bahasa utama | Java + Spring Boot + PostgreSQL |
-| Bahasa kedua | Go                             |
-| Jalan masuk  | JavaScript / Node.js           |
+| Bahasa kedua | Go                              |
+| Jalan masuk  | JavaScript / Node.js            |
 
 Alasan setiap keputusan ada di `PLAN.md`. Rencana yang bentrok dengan dokumen
 lain, PLAN.md yang menang.
@@ -36,15 +36,15 @@ Peta kemajuan per phase: `PROGRESS.md`
 
 ## Isi repo
 
-| Path                | Isi                                          |
-|---------------------|----------------------------------------------|
-| `Phase 1 Foundation`| Materi, latihan, catatan per topik            |
-| `Program/`          | Program yang benar-benar jalan, ada input     |
-| `Working Skills/`   | Latihan kemampuan kerja: baca kode, review    |
-| `Docs/`             | Referensi, sistem, catatan kesalahan          |
-| `Rencana/`          | Rencana harian                                |
-| `TRAIN_LOG.md`      | Log sesi: konsep, jumlah soal, PASS/FAIL      |
-| `check_system.js`   | Pemeriksa kondisi repo                        |
+| Path                 | Isi                                        |
+|----------------------|--------------------------------------------|
+| `Phase 1 Foundation` | Materi, latihan, catatan per topik         |
+| `Program/`           | Program yang benar-benar jalan, ada input  |
+| `Working Skills/`    | Latihan kemampuan kerja: baca kode, review |
+| `Docs/`              | Referensi, sistem, catatan kesalahan       |
+| `Rencana/`           | Rencana harian                             |
+| `TRAIN_LOG.md`       | Log sesi: konsep, jumlah soal, PASS/FAIL   |
+| `check_system.js`    | Pemeriksa kondisi repo                     |
 
 Folder Phase 2-4 dibuat saat minggunya dimulai, bukan sebelumnya.
 
