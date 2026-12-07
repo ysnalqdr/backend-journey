@@ -191,8 +191,8 @@ if (!skills.includes("## Working Skills")) {
     ok("SKILLS.md: bagian Working Skills ada");
 }
 
-// ---------- 7. README punya protokol sesi ----------
-const readme = read("README.md");
+// ---------- 7. Aturan tinggal di Docs/System/ATURAN.md sejak 2026-12-07 ----------
+const readme = read("Docs/System/ATURAN.md");
 if (!readme.includes("## Session Protocol")) {
     err("README.md tidak punya Session Protocol");
 } else {
