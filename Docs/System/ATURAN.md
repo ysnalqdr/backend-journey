@@ -1,6 +1,32 @@
-# Backend Journey
+# Mulai dari sini
 
-A learning log for my path to becoming a backend engineer.
+Berkas ini **dulu bernama README.md**. Sejak 2026-12-07 aturan pindah ke sini,
+dan README.md di akar jadi halaman depan untuk manusia.
+
+## Empat langkah membuka sesi baru
+
+- Baca `PROGRESS.md` — posisi sekarang, batas waktu, ukuran kemajuan.
+- Baca `PLAN.md` bagian 1 — keputusan yang sudah dikunci.
+- Jalankan `node working_skills.js` (aturan #35).
+- Jalankan `node check_system.js` di awal minggu (aturan #37).
+
+## Batas yang berlaku sejak 2026-12-07
+
+| # | Batas                                     | Alasan                                  |
+|---|-------------------------------------------|-----------------------------------------|
+| 1 | Maksimal 1 commit per sesi                | 16 commit dalam satu malam untuk 1 topik |
+| 2 | Nol file `.md` baru                       | 143 file dokumen, 350 KB                |
+| 3 | Nol pemeriksaan baru di `check_system.js` | 1.912 baris pengawas, 798 baris kode    |
+| 4 | 6 hari per topik, lalu parkir (#17b)      | Phase 1 harus selesai 31 Jan 2027       |
+| 5 | Karya portofolio = API, bukan CLI         | Syarat backend: HTTP, SQL, deploy       |
+| 6 | Jangan push                               | Learner push sendiri                    |
+
+Kalau salah satu batas ini dilanggar, catat di `KESALAHAN_ASSISTANT.md`.
+Batas yang tidak ditegakkan sama saja dengan tulisan.
+
+---
+
+# Aturan lengkap
 
 **Started:** 9 November 2026 (prep mulai 1 November 2026)
 **Target:** Backend internship, semester 7 (October 2027)
