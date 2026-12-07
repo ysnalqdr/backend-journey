@@ -282,3 +282,75 @@ kebingungan menguap.
 
 **Cara menguji:** minta learner **menebak angka**, bukan menjelaskan konsep. Kalau
 angkanya benar, pemahamannya ada.
+
+---
+
+## Kemajuan 2026-12-07 — konsep 1-5 diulang, gerbang dibentuk
+
+**Latar:** `19_Function Scope.js` dikosongkan 6 Desember karena memakai `try/catch`.
+Sesi ini menulis ulang dari nol.
+
+### Hasil soal konsep 1-5 — 15 dari 15
+
+| Konsep                 | Soal 1                    | Soal 2           | Soal 3           |
+|------------------------|---------------------------|------------------|------------------|
+| 1 scope itu apa        | `7`                       | `3`              | `ReferenceError` |
+| 2 `var` vs `let`       | `5`                       | `ReferenceError` | `B`              |
+| 3 baca dari dalam      | 2 baris                   | `8`              | `15` dan `10`    |
+| 4 tidak bisa dari luar | `10` dan `ReferenceError` | `ReferenceError` | `100` dan `200`  |
+| 5 shadowing            | `50` dan `100`            | `105` dan `10`   | `15`             |
+
+Semua benar tanpa koreksi berarti. **Tidak ada yang perlu diajarkan ulang.**
+
+### Yang paling berharga — soal 5 nomor 3
+
+Learner menjawab **dua angka**: *"15? 10"*. Artinya dia menduga **dua baris**
+tercetak, padahal `console.log` hanya satu.
+
+Yang membuatnya sadar: **menghitung jumlah `console.log`**.
+
+> Cara periksa yang bisa dipakai terus: sebelum menebak hasil, hitung dulu berapa
+> yang dicetak.
+
+### Bentuk file dibakukan
+
+Tiga kali bentuk file salah dalam satu sesi:
+
+| #   | Kejadian                                            |
+|-----|-----------------------------------------------------|
+| 1   | Konsep 2-5 memakai `{ }` pembungkus, konsep 1 tidak |
+| 2   | Nama variabel bentrok -> `SyntaxError`              |
+| 3   | Soal error dikomentari -> file berhenti di baris 34 |
+
+Hasilnya dicatat di `Docs/Reference/FORMAT_LATIHAN.md`: dua jenis file.
+
+| Jenis | Nama                | `exit`                      |
+|-------|---------------------|-----------------------------|
+| Nilai | `NN_Topic.js`       | 0                           |
+| Error | `NN_Topic Error.js` | 1, bertanda `SENGAJA-ERROR` |
+
+**Alasan dipisah:** `node` berhenti di error pertama. Satu file hanya bisa memuat
+satu error.
+
+### Dua perilaku untuk variabel yang sama
+
+| Cara baca                | Hasil            | File |
+|--------------------------|------------------|------|
+| `typeof varFungsi`       | `"undefined"`    | `19` |
+| `console.log(varFungsi)` | `ReferenceError` | `20` |
+
+`typeof` aman untuk nama yang tidak ada. Baca langsung menghentikan program.
+
+### Keadaan file sekarang
+
+`Exercises/19_Function Scope.js` — 144 baris, 15 soal konsep, **exit 0**.
+Enam penanda gerbang ada, isinya **kosong** — diisi setelah konsep 6 selesai.
+
+`Exercises/20_Scope Error.js` — 1 soal error, bertanda `SENGAJA-ERROR`, **exit 1**.
+
+### Yang belum
+
+**Konsep 6 — closure.** Satu-satunya konsep tersisa di folder ini.
+
+Dasar untuk closure sudah kuat: learner paham bahwa fungsi **tidak menyalin nilai**,
+tapi membaca isi variabel **saat dipanggil** (konsep 3).
