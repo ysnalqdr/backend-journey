@@ -68,11 +68,25 @@ Belum ada layanan HTTP, database, atau test. Itu jadwal minggu 6-12.
 
 ---
 
+## Batas waktu per topik
+
+Phase 1 harus selesai 31 Januari 2027. Sisa 10 topik dalam 55 hari.
+Artinya **5-6 hari per topik**. Topik yang lewat batas diparkir menurut
+ATURAN.md #17b, bukan diperpanjang.
+
+Tanpa batas ini, 10 topik x 2 minggu = 20 minggu, dan Phase 1 baru
+selesai April.
+
+---
+
 ## Empat minggu berikutnya
 
-| Minggu | Target                                                    |
-|--------|-----------------------------------------------------------|
-| 1      | Function Scope tuntas, 4 re-check dilunasi                |
-| 2      | Array Methods, Object Destructuring                       |
-| 3      | `expense-cli`: program 2 jadi repo sendiri, ada test + CI |
-| 4      | Review: potong atau lanjut sesuai kecepatan nyata         |
+| Minggu | Target                                     |
+|--------|--------------------------------------------|
+| 1      | Function Scope tuntas, 4 re-check dilunasi |
+| 2      | Array Methods                              |
+| 3      | Object Destructuring                       |
+| 4      | Async Await, mulai HTTP                    |
+
+Karya portofolio bukan program CLI. Karya pertama adalah API, dibuat
+setelah topik 08, lalu dinaikkan ke PostgreSQL setelah topik 09-12.
