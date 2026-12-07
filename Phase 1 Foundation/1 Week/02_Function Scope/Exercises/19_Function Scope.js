@@ -133,105 +133,12 @@
 
 //!GERBANG: EASY
 
-// Easy 1 tulis satu blok berisi let pesanE1, lalu cetak pesanE1 di dalam blok
-    {
-        let pesanE1 = "halo";
-        console.log(pesanE1);
-    }
-
-// Easy 2 variabel bernama angkaE2 di dua blok terpisah. Cetak keduanya.
-    {
-        let angkaE2 = 1;
-        console.log(angkaE2);
-    }
-    {
-        let angkaE2 = 2;
-        console.log(angkaE2);
-    }
-
-// Easy 3 fungsi yang mencetak variabel luar bernama kotaE3
-    let kotaE3 = "Bandung";
-    function tampilKota() {
-        console.log(kotaE3);
-    }
-    tampilKota();
-
 //!GERBANG: MEDIUM
-
-// Medium 1 kode ini mencetak 0, padahal seharusnya 50. Cari sebabnya.
-    let totalM1 = 0;
-    function tambahM1(n) {
-        let totalM1 = n;
-    }
-    tambahM1(50);
-    console.log(totalM1);
-
-// Medium 2 kode ini mencetak Bandung, padahal seharusnya Jakarta.
-// Cari sebabnya.
-    let kotaM2 = "Bandung";
-    function gantiKota() {
-        let kotaM2 = "Jakarta";
-    }
-    gantiKota();
-    console.log(kotaM2);
 
 //!GERBANG: HARD
 
-// Hard 1 tulis fungsi yang mengubah variabel luar bernama hitunganH1.
-// Setelah dipanggil 3 kali, hitunganH1 harus bernilai 3.
-    let hitunganH1 = 0;
-
-// tulis kodemu di bawah ini
-
-
-
-// Hard 2 tulis dua fungsi yang masing-masing punya variabel lokal
-// bernama sama, lalu cetak hasil keduanya.
-
-// tulis kodemu di bawah ini
-
-
-
 //!GERBANG: WRITE
-
-// Write tulis fungsi buatAkun(nama) yang mengembalikan objek berisi
-// nama dan status "aktif". Cetak hasilnya.
-
-// tulis kodemu di bawah ini
-
-
 
 //!GERBANG: VERIFY
 
-// Verify AI menulis ini untuk "jumlahkan semua harga di daftar".
-// Kode ini jalan, tapi hasilnya bukan angka yang benar.
-    function jumlahHargaSalah(daftar) {
-        let total = 0;
-        for (let i = 0; i <= daftar.length; i++) {
-            total += daftar[i];
-        }
-        return total;
-    }
-    console.log(jumlahHargaSalah([10000, 20000]));
-//
-// Tugas:
-// 1. Apa yang tercetak?
-// 2. Baris mana yang salah?
-// 3. Kenapa baris itu salah?
-// Jawaban:
-
 //!GERBANG: EXPLAIN
-
-// Explain tulis komentar review untuk kode ini
-    let saldo = 100;
-    function tarik(jumlah) {
-        saldo = saldo - jumlah;
-        return saldo;
-    }
-    console.log(tarik(30));
-//
-// Tugas:
-// 1. Apa yang dilakukan fungsi ini?
-// 2. Berapa hasil tarik(30)?
-// 3. Satu hal yang membuatnya rapuh?
-// Jawaban:
