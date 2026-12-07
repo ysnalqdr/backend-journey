@@ -1475,3 +1475,97 @@ Hook `pre-commit` menolak commit selama belum ada blok Working Skills dikerjakan
 | 2026-11-14 | aturan #41      | aturan sistem, bukan sesi |
 | 2026-11-14 | skrip penagih   | membangun mekanisme       |
 | 2026-11-14 | hook pre-commit | hook belum ada            |
+
+---
+
+## 2026-12-07 — re-check pattern drill bersih, konsep 1-5 diulang
+
+### Re-check `pattern-01` — 15 dari 15
+
+Soal `pattern_drill_05.js`, dikerjakan ulang **tanpa melihat kunci**. Jarak 14 hari.
+
+|                 | 2026-11-23               | 2026-12-07 |
+|-----------------|--------------------------|------------|
+| Skor            | 14/15                    | **15/15**  |
+| P12 (`i !== 1`) | dibaca "i sama dengan 2" | **benar**  |
+
+**Tiga pola pulih:**
+
+| Pola                                         | Pulih          |
+|----------------------------------------------|----------------|
+| `const` dikira bisa berubah                  | 2026-11-23     |
+| baris dalam kurung dikira jalan tiap putaran | 2026-11-23     |
+| `i !== 1` dibaca "i sama dengan 2"           | **2026-12-07** |
+
+Re-check berikutnya: **2026-12-11** (4 hari, lulus bersih).
+
+### Konsep 1-5 `02_Function Scope` — 15 dari 15
+
+| Konsep                 | Soal | Hasil       |
+|------------------------|------|-------------|
+| 1 scope itu apa        | 3    | semua benar |
+| 2 `var` vs `let`       | 3    | semua benar |
+| 3 baca dari dalam      | 3    | semua benar |
+| 4 tidak bisa dari luar | 3    | semua benar |
+| 5 shadowing            | 3    | semua benar |
+
+### Bentuk file dibakukan — `Docs/Reference/FORMAT_LATIHAN.md`
+
+Tiga kali bentuk file salah dalam satu sesi. Hasilnya satu dokumen rujukan.
+
+| Jenis file | Nama                | `exit`             |
+|------------|---------------------|--------------------|
+| Nilai      | `NN_Topic.js`       | 0                  |
+| Error      | `NN_Topic Error.js` | 1, `SENGAJA-ERROR` |
+
+Aturan yang lahir:
+
+| #   | Aturan                                                 |
+|-----|--------------------------------------------------------|
+| 1   | Satu file latihan = satu skrip yang jalan sampai habis |
+| 2   | Soal error hanya di file bertanda `SENGAJA-ERROR`      |
+| 3   | Satu file error = satu error                           |
+| 4   | Variabel hilang diuji dengan `typeof`                  |
+
+### INSTAN ke-14 — mengisi gerbang padahal konsep belum selesai
+
+Learner masih di konsep 5, assistant mengisi enam gerbang lalu commit.
+
+> *"loh di kosongin dulu ajaa kan aku masih ada di konsep"*
+
+**Pengulangan INSTAN ke-5** (2026-11-24), pola sama 13 hari kemudian.
+Gerbang dikosongkan lagi. Aturan baru di `KESALAHAN_ASSISTANT.md`:
+
+> Gerbang diisi **hanya setelah** learner bilang konsep selesai.
+
+### Keadaan akhir
+
+|                        |                            |
+|------------------------|----------------------------|
+| Health                 | 44/52 (85%)                |
+| Commit hari ini        | 7                          |
+| `19_Function Scope.js` | 144 baris, 15 soal, exit 0 |
+| `20_Scope Error.js`    | 1 soal, exit 1             |
+| Konsep tersisa         | **6 — closure**            |
+| Gerbang                | kosong, menunggu konsep 6  |
+
+---
+
+## Rencana sesi berikutnya
+
+**2026-12-08 (Selasa)**
+
+| #   | Blok                       | Waktu  | Isi                                     |
+|-----|----------------------------|--------|-----------------------------------------|
+| 1   | Protokol buka              | 5 mnt  | `check_system.js` + `working_skills.js` |
+| 2   | Re-check `debug-01`        | 15 mnt | 1 hari lewat                            |
+| 3   | Konsep 6 closure           | 40 mnt | materi, lalu 3 soal                     |
+| 4   | Gerbang `19` EASY + MEDIUM | 30 mnt | kalau konsep 6 lulus                    |
+| 5   | Catat + commit             | 10 mnt |                                         |
+
+**±1 jam 40 menit**
+
+**Yang TIDAK dikerjakan:** gerbang HARD ke atas, `07_Challenge.js`, perubahan sistem.
+
+**Peringatan:** sesi ini 7 commit untuk satu topik. Kalau besok lebih dari 3,
+berhenti dan tanya kenapa.
