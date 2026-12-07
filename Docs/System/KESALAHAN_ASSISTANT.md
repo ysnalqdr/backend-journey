@@ -40,6 +40,15 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 
 ## Catatan
 
+- **2026-12-07** · INSTAN · ke-14 · belum
+  - Learner masih di konsep 5. Assistant langsung mengisi enam gerbang, lalu commit.
+  - Learner: *"loh di kosongin dulu ajaa kan aku masih ada di konsep"*
+  - Ini pengulangan INSTAN ke-5 (2026-11-24): melompat dari konsep ke tahap berikutnya
+    tanpa learner selesai
+  - Yang seharusnya dilakukan: sebelum mengisi gerbang, tanya *"konsep 1-5 sudah
+    selesai?"*. Tanpa jawaban itu, gerbang tidak disentuh
+  - Penanganan: gerbang diisi **hanya setelah** learner menyatakan konsep selesai
+
 - **2026-11-28** · INSTAN · ke-7 · belum
   - Soal `stok[5] = 99`: learner jawab `length = 5`, assistant langsung memberi `6`
     beserta tabel dan aturannya
@@ -116,12 +125,15 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 | KUNCI  | 3      | 3                |
 | BACA   | 2      | 2                |
 | BOCOR  | 2      | 1                |
-| INSTAN | 6      | 1                |
+| INSTAN | 7      | 1                |
 | SISTEM | 3      | 3                |
 | COMMIT | 3      | 1                |
 
-**Yang paling sering: INSTAN (6 kali).** Itu yang paling merusak, karena
+**Yang paling sering: INSTAN (7 kali).** Itu yang paling merusak, karena
 mengubah latihan menjadi menonton.
+
+Yang terbaru (ke-14): mengisi gerbang padahal learner masih di konsep. Itu
+pengulangan ke-5 — pola yang sama, 13 hari kemudian.
 
 ---
 
@@ -137,3 +149,4 @@ mengubah latihan menjadi menonton.
 | 6   | Verifikasi kunci dengan `node` sebelum memberi.                   |
 | 7   | Kalau soal menyebut jumlah, tampilkan daftarnya.                  |
 | 8   | Satu artefak, satu commit.                                        |
+| 9   | Gerbang diisi **hanya setelah** learner bilang konsep selesai.    |
