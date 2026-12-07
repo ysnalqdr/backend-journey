@@ -71,3 +71,45 @@ dengan"**.
 **14/15** · yang tersisa satu: `!==` dibaca sebagai `===`.
 
 Perlu drill lanjutan khusus operator pembanding, atau cukup diuji ulang di re-check.
+
+---
+
+## Re-check 2026-12-07 — 15 dari 15
+
+**Soal yang sama** (`pattern_drill_05.js`), dikerjakan ulang **tanpa melihat kunci**.
+Jarak dari pengerjaan pertama: **14 hari**.
+
+| Potongan | Kunci | Jawaban |     |
+|----------|-------|---------|-----|
+| P1       | 3     | 3       | ✅   |
+| P2       | 1     | 1       | ✅   |
+| P3       | 4     | 4       | ✅   |
+| P4       | 0     | 0       | ✅   |
+| P5       | 2     | 2       | ✅   |
+| P6       | 6     | 6       | ✅   |
+| P7       | 3     | 3       | ✅   |
+| P8       | 2     | 2       | ✅   |
+| P9       | 2     | 2       | ✅   |
+| P10      | 0     | 0       | ✅   |
+| P11      | 6     | 6       | ✅   |
+| **P12**  | **4** | **4**   | ✅   |
+| P13      | 4     | 4       | ✅   |
+| P14      | 3     | 3       | ✅   |
+| P15      | 6     | 6       | ✅   |
+
+**Lulus bersih.** Interval re-check berikutnya: **4 hari** → 2026-12-11.
+
+### Yang berubah dari 2026-11-23
+
+Dulu **14/15** — satu salah, yaitu **P12**: `i !== 1` dibaca sebagai
+"i sama dengan 2". Sekarang **benar**, dan tanpa ragu.
+
+`i !== 1` artinya **i bukan 1** → i = 2 dan i = 3 → `total += 2` jalan dua kali → **4**.
+
+### Tiga pola yang sekarang pulih
+
+| Pola                                            | Kapan pulih    |
+|-------------------------------------------------|----------------|
+| `const` dikira bisa berubah                     | 2026-11-23     |
+| baris di dalam kurung dikira jalan tiap putaran | 2026-11-23     |
+| `i !== 1` dibaca "i sama dengan 2"              | **2026-12-07** |
