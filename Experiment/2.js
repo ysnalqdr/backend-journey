@@ -2,7 +2,7 @@ const nama = [1, 2, 3]
 function absen(nama) {
 let totalAbsen = 0; 
 for ( let i = 0; i < nama.length; i++) {
-totalAbsen += nama[i];
+totalAbsen += nama[i]; //1+2+3
 }
 return totalAbsen;
 }
