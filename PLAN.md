@@ -29,6 +29,15 @@ Master plan. Kalau ada aturan yang bentrok dengan README, file ini yang menang.
 **TypeScript, Python, frontend, AI engineering masuk daftar tunggu**
 - Alasan: Anggaran waktu 720–960 jam sudah terpakai ±685 jam
 
+**Karya portofolio mulai dari API, bukan program CLI (diputuskan 2026-12-07)**
+- Alasan: syarat backend entry-level adalah HTTP, SQL, satu proyek deploy dengan
+  database nyata. Program CLI tidak membuktikan satu pun dari ketiganya.
+  `Program/catat.js` tetap dipakai sebagai latihan, bukan sebagai karya.
+- Karya pertama: API setelah topik 08 selesai, dinaikkan ke PostgreSQL setelah topik 09-12.
+- Batas waktu: Phase 1 selesai 31 Januari 2027. Sisa 10 topik, 55 hari dari 7 Desember
+  berarti **5-6 hari per topik**. Topik yang lewat batas diparkir menurut #17b, bukan
+  diperpanjang.
+
 **Daftar bahasa dikunci 2026-11-28 — enam, tidak lebih**
 
 Diputuskan setelah learner mengusulkan sembilan teknologi sekaligus (JS, TS, Node,
