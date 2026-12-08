@@ -1569,3 +1569,92 @@ Gerbang dikosongkan lagi. Aturan baru di `KESALAHAN_ASSISTANT.md`:
 
 **Peringatan:** sesi ini 7 commit untuk satu topik. Kalau besok lebih dari 3,
 berhenti dan tanya kenapa.
+
+---
+
+## 2026-12-08 — re-check `debug-01` dengan soal baru
+
+**Protokol buka:** health 45/52 (87%), tree bersih, 3 blok re-check lewat.
+
+### Soal re-check dibuat baru
+
+Soal lama `01_Stok Berkurang Dua Kali` sudah dipakai 2026-12-02. Re-check wajib
+soal **berbeda** dengan kemampuan sama.
+
+|        | Soal lama                              | Soal baru                          |
+|--------|----------------------------------------|------------------------------------|
+| Gejala | stok turun 2, uang 1                   | stok turun, saldo **tidak**        |
+| Akar   | baris pengurangan ditulis **dua kali** | baris pengurangan **salah posisi** |
+| Jenis  | salinan kode                           | urutan operasi                     |
+
+Bug baru: `stok = stok - jumlah` dijalankan **sebelum** pemeriksaan saldo, jadi
+stok terlanjur berkurang walau pembayaran gagal. Tidak error, hasilnya salah.
+
+### Hasil lima langkah
+
+| Langkah          | Hasil                                   |
+|------------------|-----------------------------------------|
+| 1 Bug report     | ✅ setelah dua kali perbaikan            |
+| 2 Baca kode      | ✅                                       |
+| 3a Reproduce     | ✅ setelah tiga baris diperbaiki         |
+| 3b Locate        | ✅ baris 6, dijalankan sebelum cek saldo |
+| 3c Root cause    | ✅ **posisi** salah, bukan isi           |
+| 3d Verifikasi    | ✅ enam baris, semua benar               |
+| 4 Perbaiki       | ✅ satu baris, pindah ke dalam `if`      |
+| 5 Cegah terulang | **belum dijawab**                       |
+
+Perbaikan learner diverifikasi `node`:
+
+```
+berhasil
+stok: 4
+saldo: 40000
+saldo kurang
+stok: 4
+saldo: 40000
+```
+
+Stok tidak turun saat saldo kurang. Bug hilang.
+
+### Dua kesalahan membaca — pola yang sama
+
+| #   | Kejadian                                                                         |
+|-----|----------------------------------------------------------------------------------|
+| 1   | Menulis bug report untuk soal **lama**, padahal soalnya baru. Salah jumlah tiket |
+| 2   | Menjawab 5 baris output, padahal `console.log` ada 6                             |
+
+**Polanya sama:** menjawab dari **ingatan**, bukan dari **yang tertulis**.
+
+Kemarin pola yang sama muncul di konsep 5 soal 3 (menjawab dua angka padahal
+`console.log` satu). Yang menyembuhkan: **menghitung dulu**.
+
+> Sebelum menebak hasil, hitung berapa yang dicetak.
+
+### Langkah 5 belum dijawab
+
+Pencegahan belum dijawab, jadi blok ini **belum lulus penuh**. Re-check
+berikutnya **2026-12-10** (2 hari), bukan 4 hari.
+
+---
+
+## Rencana sesi berikutnya
+
+**2026-12-09 (Rabu)**
+
+| #   | Blok                       | Waktu  | Isi                                     |
+|-----|----------------------------|--------|-----------------------------------------|
+| 1   | Protokol buka              | 5 mnt  | `check_system.js` + `working_skills.js` |
+| 2   | Langkah 5 `debug-01`       | 10 mnt | pencegahan, tutup blok                  |
+| 3   | Konsep 6 closure           | 40 mnt | materi, lalu 3 soal                     |
+| 4   | Gerbang `19` EASY + MEDIUM | 30 mnt | kalau konsep 6 lulus                    |
+| 5   | Catat + **1 commit**       | 10 mnt |                                         |
+
+**±1 jam 35 menit**
+
+**Batas:** 1 commit, nol `.md` baru, nol pemeriksaan baru, jangan push.
+
+**Peringatan:** `02_Function Scope` sudah hari ke-6. Kalau konsep 6 belum lulus
+besok, topik diparkir menurut #17b.
+
+**Yang TIDAK dikerjakan:** `review-02` (11 hari lewat) — tapi ini paling lama,
+kerjakan kalau ada waktu lebih.
