@@ -131,9 +131,98 @@
     tambahSkor5();
     console.log(skor5);
 
+//!BELAJAR KONSEP 6: closure
+
+// Konsep soal 1 nama fungsi tanpa kurung adalah fungsinya sendiri.
+// Apa jenis p6 dan berapa isi q6?
+    function kaliDua6(angka6) {
+        return angka6 * 2;
+    }
+    const p6 = kaliDua6;
+    const q6 = kaliDua6(5);
+    console.log(typeof p6);
+    console.log(q6);
+
+// Konsep soal 2 fungsi mengembalikan fungsi. Apa yang tercetak?
+    function buatAngka6() {
+        return function () {
+            return 42;
+        };
+    }
+    const ambil6 = buatAngka6();
+    console.log(ambil6());
+
+// Konsep soal 3 closure memegang variabel luar. Berapa tiga angkanya?
+    function buatPenghitung6() {
+        let hitung6 = 0;
+        return function () {
+            hitung6++;
+            return hitung6;
+        };
+    }
+    const tambah6 = buatPenghitung6();
+    console.log(tambah6());
+    console.log(tambah6());
+    console.log(tambah6());
+
 //!GERBANG: EASY
 
+// Easy 1 satu blok berisi let pesanE1, lalu dicetak di dalam blok
+    {
+        let pesanE1 = "halo";
+        console.log(pesanE1);
+    }
+
+// Easy 2 variabel bernama angkaE2 di dua blok terpisah. Cetak keduanya.
+    {
+        let angkaE2 = 1;
+        console.log(angkaE2);
+    }
+    {
+        let angkaE2 = 2;
+        console.log(angkaE2);
+    }
+
+// Easy 3 fungsi membaca variabel luar bernama kotaE3
+    let kotaE3 = "Bandung";
+    function tampilKotaE3() {
+        console.log(kotaE3);
+    }
+    tampilKotaE3();
+
 //!GERBANG: MEDIUM
+
+// Medium 1 let di dalam fungsi membuat variabel baru, luar tidak berubah.
+// Berapa dua angkanya?
+    let totalM1 = 100;
+    function ubahM1() {
+        let totalM1 = 50;
+        return totalM1;
+    }
+    console.log(ubahM1());
+    console.log(totalM1);
+
+// Medium 2 parameter menutupi variabel luar bernama sama. Berapa dua angkanya?
+    let skorM2 = 10;
+    function naikkanM2(skorM2) {
+        return skorM2 + 5;
+    }
+    console.log(naikkanM2(100));
+    console.log(skorM2);
+
+// Medium 3 dua penghitung terpisah. Berapa tiga angkanya?
+    function buatPenghitungM3() {
+        let hitung = 0;
+        return function () {
+            hitung++;
+            return hitung;
+        };
+    }
+    const tambahA = buatPenghitungM3();
+    const tambahB = buatPenghitungM3();
+    console.log(tambahA());
+    console.log(tambahA());
+    console.log(tambahB());
 
 //!GERBANG: HARD
 

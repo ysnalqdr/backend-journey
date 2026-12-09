@@ -128,9 +128,9 @@
         "Debugging sistematis"
       ],
       "status": "selesai",
-      "terakhir": "2026-12-08",
-      "catatan": "Selesai 2026-12-02. Re-check 2026-12-08 memakai soal BERBEDA (stok turun walau saldo kurang). Lima langkah dijalankan. Langkah 1-4 benar: bug report menemukan pertentangan stok vs saldo, baris 6 ditemukan, posisi (bukan isi) yang salah, perbaikan satu baris. Langkah 5 (pencegahan) BELUM dijawab. Dua kesalahan saat membaca laporan: mengira soal yang lama (jumlah tiket salah), lalu melewatkan satu baris output saat menghitung.",
-      "recheck_berikut": "2026-12-10",
+      "terakhir": "2026-12-09",
+      "catatan": "Selesai 2026-12-02. Re-check 2026-12-08 memakai soal BERBEDA (stok turun walau saldo kurang). Lima langkah lengkap. Langkah 5 (2026-12-09): pencegahan dijawab setelah dituntun dua kali — bandingkan stok sebelum dan sesudah, bukan sekadar mencetak nilai. Dua kesalahan saat membaca laporan: mengira soal lama, melewatkan satu baris output. Pola: menjawab dari ingatan, bukan dari yang tertulis.",
+      "recheck_berikut": "2026-12-13",
       "level": 1,
       "hari_sejak": 0
     },
