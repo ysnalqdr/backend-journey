@@ -354,3 +354,57 @@ Enam penanda gerbang ada, isinya **kosong** — diisi setelah konsep 6 selesai.
 
 Dasar untuk closure sudah kuat: learner paham bahwa fungsi **tidak menyalin nilai**,
 tapi membaca isi variabel **saat dipanggil** (konsep 3).
+
+---
+
+## Kemajuan 2026-12-09 — konsep 6 closure, materi baru
+
+Learner menyatakan terus terang bahwa **function di dalam function** belum pernah
+dipelajari. Materi tidak dilanjutkan ke soal sebelum itu dijelaskan.
+
+### Dipecah jadi tiga bagian
+
+| Bagian | Konsep                         | Contoh                        | Hasil |
+|--------|--------------------------------|-------------------------------|-------|
+| 6a     | fungsi itu nilai               | `sapa` vs `sapa()`            | ✅     |
+| 6b     | fungsi mengembalikan fungsi    | `buatAngka()` → `42`          | ✅     |
+| 6c     | closure memegang variabel luar | `tambah()` → `1,2,3`          | ✅     |
+| 6d     | dua penghitung terpisah        | `tambahA`/`tambahB` → `1,2,1` | ✅     |
+
+**6d awalnya salah** (`1,2,3`). Yang menyembuhkan: menghitung berapa kali
+`buatPenghitung()` dipanggil.
+
+### Kenapa closure tidak bertentangan dengan konsep 4
+
+Konsep 4 mengajarkan variabel dalam **hilang** saat fungsi selesai. Itu tetap benar.
+
+Yang ditambahkan: variabel hilang **kalau tidak ada lagi yang memegangnya**.
+Fungsi dalam **memegang** `hitung` — jadi hidup terus.
+
+|          |                                               |
+|----------|-----------------------------------------------|
+| Konsep 4 | variabel hilang kalau tidak ada yang memegang |
+| Closure  | fungsi dalam memegang — jadi bertahan         |
+
+### Status konsep 6
+
+|                    |                                  |
+|--------------------|----------------------------------|
+| Materi             | ✅ paham                          |
+| MEDIUM lulus (17d) | ❌ belum — MEDIUM 3 belum dijawab |
+
+**Menurut 17d, konsep belum lulus tanpa satu MEDIUM.** Jadi konsep 6 berstatus
+**materi lulus, gerbang belum**.
+
+### Batas topik
+
+Topik ini dimulai 2026-12-03. **Hari ini hari ke-6** — batas menurut batas #4.
+
+**Keputusan:** besok 10 menit untuk MEDIUM 3, lalu topik ditutup. Kalau tidak
+lulus, konsep 6 masuk `## Deferred` di bawah.
+
+---
+
+## Deferred
+
+Belum ada. Konsep 6 akan masuk sini kalau MEDIUM 3 tidak lulus 2026-12-10.

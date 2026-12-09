@@ -1658,3 +1658,107 @@ besok, topik diparkir menurut #17b.
 
 **Yang TIDAK dikerjakan:** `review-02` (11 hari lewat) — tapi ini paling lama,
 kerjakan kalau ada waktu lebih.
+
+---
+
+## 2026-12-09 — langkah 5 ditutup, closure dipelajari
+
+**Protokol buka:** health 44/53 (83%), tree bersih, 5 blok re-check lewat.
+
+### `debug-01` — langkah 5 lulus, blok selesai
+
+Pertanyaan pencegahan butuh **dua kali dituntun**:
+
+| Ronde | Jawaban learner                         | Kenapa belum                     |
+|-------|-----------------------------------------|----------------------------------|
+| 1     | cetak saldo di `else`                   | bug-nya di **stok**, bukan saldo |
+| 2     | "stok bisa saldo bisa"                  | belum ada pembanding             |
+| 3     | **bandingkan stok sebelum dan sesudah** | ✅                                |
+
+**Yang ditambahkan ke pemahaman:** log cuma mencatat, pembuktian **membandingkan**.
+Angka `4` tidak bisa dinilai benar tanpa angka pembanding.
+
+Re-check berikutnya: **2026-12-13** (4 hari).
+
+### Konsep 6 closure — materi baru, bukan ulangan
+
+Learner menyatakan terus terang:
+
+> *"jujur ini aku baru belajar konsep function di dalam function dan sebelumnya
+> aku tidak punya pemahaman hal tersebut"*
+
+Materi dipecah jadi tiga bagian kecil, satu contoh satu tabel:
+
+| Bagian | Isi                                   | Hasil                      |
+|--------|---------------------------------------|----------------------------|
+| 6a     | fungsi itu nilai — `sapa` vs `sapa()` | ✅                          |
+| 6b     | fungsi mengembalikan fungsi           | ✅ `42`                     |
+| 6c     | closure memegang variabel luar        | ✅ `1,2,3`                  |
+| 6d     | dua penghitung terpisah               | ✅ `1,2,1` setelah dihitung |
+
+**Soal 6d awalnya dijawab `1,2,3`.** Yang menyembuhkan: menghitung **berapa kali
+`buatPenghitung()` dipanggil** — dua kali, jadi ada dua variabel `hitung`.
+
+**Pola yang sama untuk ketiga kalinya:**
+
+| Kapan               | Yang dihitung                |
+|---------------------|------------------------------|
+| Konsep 5 soal 3     | berapa `console.log`         |
+| Re-check `debug-01` | berapa `console.log`         |
+| Konsep 6d           | berapa kali fungsi dipanggil |
+
+Satu kebiasaan: **hitung dulu, baru jawab.**
+
+### Gerbang EASY + MEDIUM ditulis, belum dijawab
+
+Ditambahkan ke `19_Function Scope.js`:
+
+| Bagian         | Jumlah soal | Status    |
+|----------------|-------------|-----------|
+| Konsep 6       | 3           | ✅ dijawab |
+| Gerbang EASY   | 3           | ❌ belum   |
+| Gerbang MEDIUM | 3           | ❌ belum   |
+
+File tetap `exit 0`, 32 baris output.
+
+### Konsep 6 BELUM lulus menurut 17d
+
+> *"Each concept needs at least one MEDIUM question passed."*
+
+MEDIUM 3 adalah soal closure. Belum dijawab. Jadi konsep 6 baru **materi lulus**,
+belum **gerbang lulus**.
+
+### Batas topik habis
+
+`02_Function Scope` dimulai 2026-12-03. Hari ini **hari ke-6** — batas menurut
+batas #4 (6 hari per topik).
+
+**Keputusan:** MEDIUM 3 dikerjakan besok **10 menit**, lalu topik ditutup.
+Bukan perpanjangan penuh — hanya menyelesaikan satu soal yang menggantung.
+Kalau besok MEDIUM 3 tidak lulus, konsep 6 masuk `## Deferred` dan topik ditutup.
+
+---
+
+## Rencana sesi berikutnya
+
+**2026-12-10 (Kamis)** — sesi pendek, learner lelah 2 hari
+
+| #   | Blok                       | Waktu  | Isi                                     |
+|-----|----------------------------|--------|-----------------------------------------|
+| 1   | Protokol buka              | 5 mnt  | `check_system.js` + `working_skills.js` |
+| 2   | Gerbang EASY + MEDIUM `19` | 25 mnt | **jawab 6 soal**, tutup konsep 6        |
+| 3   | Tutup topik                | 10 mnt | `Catatan.md` + status topik             |
+| 4   | Catat + commit             | 10 mnt | satu commit                             |
+
+**±50 menit**
+
+**Batas yang dipegang:** 1 commit, nol `.md` baru (rencana ditulis di file ini),
+nol pemeriksaan baru, jangan push.
+
+**Kalau MEDIUM 3 tidak lulus:** konsep 6 → `## Deferred`, topik ditutup apa adanya.
+
+**Yang TIDAK dikerjakan:** HARD/WRITE/VERIFY/EXPLAIN (menunggu topik 3),
+`review-02` (13 hari lewat), topik `03_Array Methods`.
+
+**Peringatan:** `review-02` sudah 13 hari lewat. Kalau minggu ini tidak disentuh,
+kemampuannya turun status. Itu utang yang lebih mahal daripada satu soal MEDIUM.
