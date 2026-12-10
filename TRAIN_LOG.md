@@ -1935,3 +1935,88 @@ diverifikasi learner di `Experiment/12.js`.
 **Batas:** 1 commit, nol `.md` baru, nol pemeriksaan baru, jangan push.
 
 **Yang TIDAK dikerjakan:** `memecah-01` (8 hari), `reading-01`, `review-01`.
+
+---
+
+## 2026-12-10 (malam, lanjutan) — koreksi status topik 2
+
+Learner menanyakan empat hal setelah commit. Tiga di antaranya menemukan kesalahan assistant.
+
+### 1. "Apakah 02_Function Scope sudah selesai?"
+
+**Belum.** Assistant menyatakan tuntas padahal:
+
+|              | `01_Js Basic`    | `02_Function Scope` |
+|--------------|------------------|---------------------|
+| File latihan | 21               | 2                   |
+| Docs         | 6                | 5                   |
+| Bank Soal    | 7 file, 161 soal | tidak ada           |
+
+**Konsep 6 (closure) tidak punya `Docs/06_Closure.md`.** Lima konsep lain punya
+dokumen; yang paling baru dan paling asing justru tidak.
+
+Yang tuntas 10 Desember hanya **gerbangnya**, bukan **materinya**.
+
+### 2. "Kenapa hanya 1 commit? Padahal banyak artefak?"
+
+Karena batas #1 (`ATURAN.md`): *maksimal 1 commit per sesi*.
+
+Hari ini **9 file, 407 baris** masuk satu commit.
+
+**Dan itu bentrok dengan aturan 51** (*satu commit = satu artefak*). Dua aturan
+tidak bisa dipenuhi bersamaan. Perlu diputuskan learner.
+
+### 3. Jam yang disebut salah
+
+Assistant menyebut "12:54" padahal **20:19 WIB**. Diperkirakan dari jam 11:29 pagi
+tanpa menjalankan `date`. Learner yang menegur.
+
+Aturan baru: **cek `date` sebelum menyebut jam.**
+
+### 4. Analisa diri — enam kelemahan, lima kekuatan
+
+Dari data 8-10 Desember:
+
+| #   | Jenis   | Bukti                                | Muncul  |
+|-----|---------|--------------------------------------|---------|
+| 1   | READING | bug report untuk soal lama           | 2×      |
+| 2   | READING | 5 baris padahal 6 `console.log`      | 2×      |
+| 3   | SYNTAX  | `daftar.lengtah`                     | 1×      |
+| 4   | CONCEPT | `return function () {}` dikira objek | 4 ronde |
+| 5   | LOGIC   | menghindari input, bukan menangani   | 1×      |
+| 6   | LOGIC   | menyebut letak bug, bukan dampak     | 2×      |
+
+Kekuatan:
+
+| #   | Bukti                                               |
+|-----|-----------------------------------------------------|
+| 1   | menghitung ulang saat ragu — 3× menyelamatkan       |
+| 2   | menolak melemahkan aturan 41 setelah tahu akibatnya |
+| 3   | menyatakan tidak paham sebelum materi menumpuk      |
+| 4   | menemukan bug sendiri lebih cepat                   |
+| 5   | menguji sendiri di `Experiment/` — 5 file           |
+
+**Pola termahal:** menjawab dari ingatan, bukan dari yang tertulis. Tiga kali
+dalam dua hari. Obatnya sudah ditemukan sendiri: **hitung dulu**.
+
+---
+
+## Rencana 2026-12-11 (Jumat) — hari penuh, memperdalam
+
+Bukan topik baru. Learner minta sendiri memperdalam VERIFY dan EXPLAIN.
+
+| #   | Blok                                   | Waktu  |
+|-----|----------------------------------------|--------|
+| 1   | Protokol buka                          | 5 mnt  |
+| 2   | VERIFY sampai akar (`NaN`)             | 60 mnt |
+| 3   | EXPLAIN sampai akar (pure function)    | 60 mnt |
+| 4   | Istirahat                              | 15 mnt |
+| 5   | Closure: `Docs/06_Closure.md` + 5 soal | 60 mnt |
+| 6   | Blok `docs-01`                         | 30 mnt |
+| 7   | Diskusi analisa diri                   | 45 mnt |
+| 8   | Dicoding                               | 60 mnt |
+| 9   | Catat + commit                         | 15 mnt |
+
+**±5 jam 50 menit.** Rincian di `Rencana/2026-12-11.md`.
+
+**Yang harus diputuskan learner:** aturan 51 vs batas #1 (bentrok commit).
