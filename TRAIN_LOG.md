@@ -1762,3 +1762,176 @@ nol pemeriksaan baru, jangan push.
 
 **Peringatan:** `review-02` sudah 13 hari lewat. Kalau minggu ini tidak disentuh,
 kemampuannya turun status. Itu utang yang lebih mahal daripada satu soal MEDIUM.
+
+---
+
+## 2026-12-10 — topik `02_Function Scope` ditutup
+
+**Protokol buka:** health 45/52 (87%), tree bersih.
+
+### Gerbang EASY + MEDIUM — 6 dari 6 tanpa salah
+
+| Gerbang  | Soal                   | Jawaban learner | Output nyata  |
+|----------|------------------------|-----------------|---------------|
+| EASY 1   | blok berisi `let`      | `halo`          | `halo`        |
+| EASY 2   | dua blok, nama sama    | `1`, `2`        | `1`, `2`      |
+| EASY 3   | fungsi baca luar       | `Bandung`       | `Bandung`     |
+| MEDIUM 1 | `let` dalam, luar utuh | `50`, `100`     | `50`, `100`   |
+| MEDIUM 2 | parameter menutupi     | `105`, `10`     | `105`, `10`   |
+| MEDIUM 3 | dua penghitung         | `1`, `2`, `1`   | `1`, `2`, `1` |
+
+Diverifikasi `node`: **32 baris, exit 0**, cocok seluruhnya.
+
+**MEDIUM 3 lulus** — itu syarat 17d. **Konsep 6 lulus.**
+
+### Topik ditutup
+
+|                |                                               |
+|----------------|-----------------------------------------------|
+| Konsep         | 6 dari 6 lulus                                |
+| Mulai          | 2026-12-03                                    |
+| Selesai        | 2026-12-10 (hari ke-7 kalender, 6 hari kerja) |
+| Gerbang terisi | EASY + MEDIUM                                 |
+| Gerbang kosong | HARD, WRITE, VERIFY, EXPLAIN                  |
+
+Gerbang HARD ke atas **belum diisi** karena butuh menggabung dengan konsep lain
+(17d). Diisi saat mengulang, bukan sekarang.
+
+### Yang paling berharga
+
+Satu kebiasaan yang menyelamatkan **tiga kali**:
+
+> Sebelum menebak hasil, **hitung dulu** berapa yang dicetak.
+
+| Kapan               | Yang dihitung                | Salah → benar     |
+|---------------------|------------------------------|-------------------|
+| Konsep 5 soal 3     | jumlah `console.log`         | `15, 10` → `15`   |
+| Re-check `debug-01` | jumlah `console.log`         | 5 → 6 baris       |
+| Konsep 6d           | berapa kali fungsi dipanggil | `1,2,3` → `1,2,1` |
+
+### Yang masih lemah
+
+| #   | Kelemahan                                  | Bukti                      |
+|-----|--------------------------------------------|----------------------------|
+| 1   | Menjawab dari ingatan, bukan yang tertulis | bug report untuk soal lama |
+| 2   | Tidak memisahkan gejala dari akar          | perlu dituntun             |
+| 3   | Belum bisa menulis pencegahan              | langkah 5 butuh tiga ronde |
+
+---
+
+## Rencana sesi berikutnya
+
+**2026-12-11 (Jumat)** — mulai topik `03_Array Methods`
+
+| #   | Blok                     | Waktu  | Isi                                     |
+|-----|--------------------------|--------|-----------------------------------------|
+| 1   | Protokol buka            | 5 mnt  | `check_system.js` + `working_skills.js` |
+| 2   | **Re-check `review-02`** | 20 mnt | **14 hari lewat — paling lama**         |
+| 3   | Topik 3 konsep 1         | 30 mnt | `03_Array Methods`, materi pertama      |
+| 4   | Catat + commit           | 10 mnt | satu commit                             |
+
+**±1 jam 5 menit**
+
+**Kenapa `review-02` dulu:** 14 hari lewat. Kalau minggu ini tidak disentuh,
+statusnya turun dan kemampuannya hilang tanpa ketahuan. Itu lebih mahal daripada
+satu konsep baru.
+
+**Batas yang dipegang:** 1 commit, nol `.md` baru, nol pemeriksaan baru, jangan push.
+
+**Yang TIDAK dikerjakan:** gerbang HARD topik 2, `docs-01`, `memecah-01`.
+
+---
+
+## 2026-12-10 (malam) — enam gate `02_Function Scope` selesai
+
+### Blok `review-02` lunas lebih dulu
+
+Hook `pre-commit` menolak commit karena belum ada blok hari ini. Learner bertanya
+kenapa, dan assistant menjelaskan: aturan 41 menaruh blok **sebelum** gate, hook
+hanya menagih di titik commit.
+
+Learner sempat minta aturan 41 diubah supaya commit tetap bisa tanpa blok. Setelah
+dijelaskan akibatnya (`review-02` akan jadi 30 hari), learner memilih **mengerjakan
+bloknya** — bukan melemahkan aturan.
+
+**Soal `review-02` baru** (yang lama `while` + `continue`):
+
+|       |                                                     |
+|-------|-----------------------------------------------------|
+| Bug   | `total = daftar[i]` seharusnya `total += daftar[i]` |
+| Hasil | `25000`, seharusnya `60000`                         |
+| Level | **3** (target minimal 3)                            |
+
+Empat ronde sampai lulus. Diagnosis awal salah (mengira `daftar.length` harus
+`belanja.length`). Yang menyembuhkan: **dua angka** `25000` dan `60000`.
+
+> Angka membuat komentar review bisa diuji. Kalimat saja tidak.
+
+### Enam gate dijawab
+
+| Gate    | Soal | Hasil |
+|---------|------|-------|
+| EASY    | 3    | ✅ 3/3 |
+| MEDIUM  | 3    | ✅ 3/3 |
+| HARD    | 2    | ✅ 2/2 |
+| WRITE   | 1    | ✅     |
+| VERIFY  | 1    | ✅     |
+| EXPLAIN | 1    | ✅     |
+
+Output `19_Function Scope.js` diverifikasi `node`: **41 baris, exit 0**.
+
+### Yang paling berharga: typo `lengtah`
+
+VERIFY memakai soal rata-rata daftar kosong. Learner menulis
+`if (daftar.lengtah === 0)` — salah ketik satu huruf.
+
+Kode **jalan tanpa error**, dan `hitungRata([])` tetap `NaN`. Tidak ada yang berbunyi.
+
+Ini tepat yang dimaksud `ATURAN.md` 17e:
+
+> *"This is the only test that catches typing-level gaps such as `>+` instead of `>=`."*
+
+**Hanya menjalankan yang menangkapnya.** Membaca kode tidak.
+
+### WRITE butuh empat ronde
+
+Learner menulis `return function () { ... }` — mengembalikan fungsi, bukan objek.
+Butuh empat ronde sebelum sadar pembungkusnya harus dibuang.
+
+Dua hal yang akhirnya dia temukan sendiri:
+1. `return function () {}` mengembalikan **fungsi**
+2. `umur: 21` tidak diminta — mengembalikan lebih banyak dari yang diminta
+   adalah sumber kebocoran data di backend
+
+### Kelemahan yang tercatat
+
+| #   | Kelemahan                                | Bukti                                       |
+|-----|------------------------------------------|---------------------------------------------|
+| 1   | Menyebut **letak** bug, bukan **dampak** | review-02 butuh dua kali ditanya            |
+| 2   | Menghindari input, bukan menangani       | VERIFY: "buat array saja yang berisi value" |
+| 3   | Tidak memeriksa ketikan sendiri          | `lengtah`                                   |
+
+### File rusak yang diperbaiki
+
+`19_Function Scope.js` sempat berisi versi HARD 1 yang berbeda dari yang diverifikasi
+(`hitunganh1` salah huruf, `ReferenceError`). Diganti dengan versi yang sudah
+diverifikasi learner di `Experiment/12.js`.
+
+---
+
+## Rencana sesi berikutnya
+
+**2026-12-11 (Jumat)** — mulai topik `03_Array Methods`
+
+| #   | Blok             | Waktu  | Isi                                     |
+|-----|------------------|--------|-----------------------------------------|
+| 1   | Protokol buka    | 5 mnt  | `check_system.js` + `working_skills.js` |
+| 2   | Blok `docs-01`   | 20 mnt | 11 hari lewat                           |
+| 3   | Topik 3 konsep 1 | 30 mnt | `03_Array Methods`                      |
+| 4   | Catat + commit   | 10 mnt | satu commit                             |
+
+**±1 jam 5 menit**
+
+**Batas:** 1 commit, nol `.md` baru, nol pemeriksaan baru, jangan push.
+
+**Yang TIDAK dikerjakan:** `memecah-01` (8 hari), `reading-01`, `review-01`.
