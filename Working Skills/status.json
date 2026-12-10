@@ -79,11 +79,11 @@
         "Menjelaskan alasan"
       ],
       "status": "selesai",
-      "terakhir": "2026-11-23",
-      "catatan": "Selesai 2026-11-23. Diagnosis E1 tepat: continue melewati i++ sehingga infinite loop di i=5. Perbaikan benar (i++ di dalam if + kurung kurawal), tapi ditulis dengan satu `{` nyasar yang membuat SyntaxError. Pola baru dicatat: kurung kurawal tidak berpasangan.",
-      "recheck_berikut": "2026-11-27",
+      "terakhir": "2026-12-10",
+      "catatan": "Selesai 2026-11-23 (while + continue, infinite loop). Re-check 2026-12-10 soal BERBEDA: akumulasi dengan `=` bukan `+=` (totalBelanja mengembalikan 25000, seharusnya 60000). Level 3. Diagnosis awal salah (mengira daftar.length seharusnya belanja.length), lalu menemukan sendiri. Dua hal masih lemah: (1) menyebut LETAK bug, bukan DAMPAK — perlu ditanya dua kali sebelum menyebut angka 25000 vs 60000; (2) komentar 'bagaimana' awalnya menyuruh buka file sendiri, bukan menjelaskan perbaikan. Pelajaran: angka membuat komentar review bisa diuji, kalimat saja tidak.",
+      "recheck_berikut": "2026-12-14",
       "level": 1,
-      "hari_sejak": 11
+      "hari_sejak": 0
     },
     {
       "id": "docs-01",

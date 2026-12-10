@@ -2,7 +2,7 @@
 
 Satu halaman. Diperbarui setiap akhir minggu.
 
-**Terakhir diperbarui:** 2026-12-07 (hari ke-28)
+**Terakhir diperbarui:** 2026-12-10 (hari ke-31)
 
 ---
 
@@ -21,12 +21,12 @@ Satu halaman. Diperbarui setiap akhir minggu.
 
 Minggu 1 dari 12. Empat topik di minggu ini:
 
-| #   | Topik                | Status                |
-|-----|----------------------|-----------------------|
-| 1   | Js Basic             | selesai, Day 1-7      |
-| 2   | Function Scope       | 5 dari 6 konsep lulus |
-| 3   | Array Methods        | belum                 |
-| 4   | Object Destructuring | belum                 |
+| #   | Topik                | Status                       |
+|-----|----------------------|------------------------------|
+| 1   | Js Basic             | selesai, Day 1-7             |
+| 2   | Function Scope       | **selesai**, 6 dari 6 konsep |
+| 3   | Array Methods        | belum                        |
+| 4   | Object Destructuring | belum                        |
 
 ---
 

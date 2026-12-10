@@ -226,8 +226,96 @@
 
 //!GERBANG: HARD
 
+// Hard 1 tulis fungsi yang mengubah variabel luar bernama hitunganH1.
+// Setelah dipanggil 3 kali, hitunganH1 harus bernilai 3.
+let hitunganH1 = 0;
+
+function perhitunganh1 () {
+    return function () {
+        hitunganH1++;
+        return hitunganH1
+    }
+}
+const penambahan = perhitunganh1 ();
+console.log(penambahan());
+console.log(penambahan());
+console.log(penambahan());
+
+// Hard 2 tulis dua fungsi yang masing-masing punya variabel lokal
+// bernama sama, lalu cetak hasil keduanya.
+function kurang1 () {
+    const pengurangan = 1;
+    return pengurangan;
+}
+function kurang2 () {
+    const pengurangan = 1;
+    return pengurangan;
+}
+console.log(kurang1());
+console.log(kurang2());
+
 //!GERBANG: WRITE
+
+// Write tulis fungsi buatAkun(nama) yang mengembalikan objek berisi
+// nama dan status "aktif". Cetak hasilnya.
+function buatAkun (nama) {
+    const profil = {
+        nama: nama,
+        status: "aktif"
+    };
+    return profil;
+};
+console.log(buatAkun("yasin"));
 
 //!GERBANG: VERIFY
 
+// Verify kode ini jalan tanpa error, tapi hasilnya bukan angka yang masuk akal.
+// Kode ini memakai daftar kosong sebagai pemicu.
+function hitungRata(daftar) {
+    if (daftar.length === 0) {
+        return 0;
+    }
+
+    let total = 0;
+    for (let i = 0; i < daftar.length; i++) {
+        total += daftar[i];
+    }
+
+    return total / daftar.length;
+}
+
+console.log(hitungRata([10, 20, 30]));
+console.log(hitungRata([]));
+//
+// Tugas:
+// 1. Apa yang tercetak?
+// 2. Baris mana yang salah?
+// 3. Kenapa baris itu salah?
+// Jawaban:
+// 1. Sebelum diperbaiki tercetak NaN, karena total 0 dibagi daftar.length 0.
+// 2. return total / daftar.length; tidak dijaga saat daftar kosong.
+// 3. 0 / 0 menghasilkan NaN. Perbaikannya: periksa daftar.length === 0 di awal
+//    dan kembalikan 0 sebelum pembagian.
+
 //!GERBANG: EXPLAIN
+
+// Explain tulis komentar review untuk kode ini
+let saldo = 100;
+
+function tarik(jumlah) {
+    saldo = saldo - jumlah;
+    return saldo;
+}
+
+console.log(tarik(30));
+//
+// Tugas:
+// 1. Apa yang dilakukan fungsi ini?
+// 2. Berapa hasil tarik(30)?
+// 3. Satu hal yang membuatnya rapuh?
+// Jawaban:
+// 1. Fungsi ini mengurangi saldo sebanyak jumlah yang ditarik, lalu
+//    mengembalikan saldo terbaru. Saldo yang diubah adalah variabel luar.
+// 2. 70.
+// 3. Fungsi ini tidak memeriksa apakah saldo cukup. Setelah tarik(30), saldo 70;
+//    kalau tarik(200) dipanggil, saldo jadi -130 dan saldo negatif tidak wajar.

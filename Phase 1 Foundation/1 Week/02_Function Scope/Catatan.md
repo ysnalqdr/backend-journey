@@ -1,8 +1,8 @@
 # Functions & Scope
 
-**Status:** berjalan
+**Status:** selesai — 6 dari 6 konsep lulus
 **Mulai:** 2026-12-03
-**Selesai:** -
+**Selesai:** 2026-12-10
 
 ## Goal
 
@@ -41,7 +41,7 @@ berbeda**, dan ruang itu punya nama — **scope**.
 - [x] Konsep 3 — variabel luar bisa dibaca dari dalam fungsi
 - [x] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
 - [x] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
-- [ ] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
+- [x] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
 
 **File latihan:** `Exercises/19_Function Scope.js` — **dikosongkan 2026-12-06.**
 
@@ -408,3 +408,67 @@ lulus, konsep 6 masuk `## Deferred` di bawah.
 ## Deferred
 
 Belum ada. Konsep 6 akan masuk sini kalau MEDIUM 3 tidak lulus 2026-12-10.
+
+---
+
+## Penutupan topik — 2026-12-10
+
+**Gerbang EASY + MEDIUM dijawab 6 dari 6, tanpa satu pun salah.**
+
+| Gerbang  | Soal                      | Output        | Hasil |
+|----------|---------------------------|---------------|-------|
+| EASY 1   | blok berisi `let`         | `halo`        | ✅     |
+| EASY 2   | dua blok, nama sama       | `1`, `2`      | ✅     |
+| EASY 3   | fungsi baca variabel luar | `Bandung`     | ✅     |
+| MEDIUM 1 | `let` di dalam, luar utuh | `50`, `100`   | ✅     |
+| MEDIUM 2 | parameter menutupi luar   | `105`, `10`   | ✅     |
+| MEDIUM 3 | dua penghitung terpisah   | `1`, `2`, `1` | ✅     |
+
+Output nyata diverifikasi `node`: **32 baris, exit 0**, cocok dengan jawaban learner
+seluruhnya.
+
+### Konsep 6 lulus 17d
+
+> *"Each concept needs at least one MEDIUM question passed."*
+
+MEDIUM 3 adalah soal closure — **lulus**. Jadi konsep 6 **materi lulus dan gerbang lulus**.
+
+### Keadaan akhir topik
+
+|                |                                            |
+|----------------|--------------------------------------------|
+| Konsep         | 6 dari 6 lulus                             |
+| File latihan   | `19_Function Scope.js` 15+3+6 soal, exit 0 |
+| File error     | `20_Scope Error.js` 1 soal, exit 1 sengaja |
+| Gerbang terisi | EASY + MEDIUM                              |
+| Gerbang kosong | HARD, WRITE, VERIFY, EXPLAIN               |
+
+**Gerbang HARD ke atas belum diisi.** Alasan: tiga gerbang itu butuh menggabung
+dengan konsep lain (17d), dan topik ini sudah hari ke-7. Diisi saat mengulang,
+bukan sekarang.
+
+### Yang paling berharga dari topik ini
+
+Satu kebiasaan yang menyelamatkan **tiga kali**:
+
+> Sebelum menebak hasil, **hitung dulu** berapa yang dicetak.
+
+| Kapan               | Yang dihitung                | Salah → benar     |
+|---------------------|------------------------------|-------------------|
+| Konsep 5 soal 3     | jumlah `console.log`         | `15, 10` → `15`   |
+| Re-check `debug-01` | jumlah `console.log`         | 5 baris → 6 baris |
+| Konsep 6d           | berapa kali fungsi dipanggil | `1,2,3` → `1,2,1` |
+
+### Yang masih lemah
+
+| #   | Kelemahan                                       | Bukti                        |
+|-----|-------------------------------------------------|------------------------------|
+| 1   | Menjawab dari ingatan, bukan dari yang tertulis | bug report untuk soal lama   |
+| 2   | Tidak memisahkan gejala dari akar               | perlu dituntun di `debug-01` |
+| 3   | Belum bisa menulis pencegahan                   | langkah 5 butuh tiga ronde   |
+
+---
+
+## Deferred
+
+Kosong. Tidak ada konsep yang gagal 3 kali di topik ini.
