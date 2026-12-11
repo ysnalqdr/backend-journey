@@ -95,9 +95,9 @@
         "Mencari di dokumentasi"
       ],
       "status": "selesai",
-      "terakhir": "2026-11-25",
-      "catatan": "Selesai 2026-11-25, tugas 3 dan 4 saja. Tugas 1, 2, 5 ditunda ke minggu 3 karena butuh array. Tugas 3 (Number.isNaN vs isNaN): 6/6 hasil benar, penjelasan dikoreksi (langkah konversi tipe). Tugas 4 (??): nama benar, jenis error benar (SyntaxError), tapi kutipan MDN yang diambil tidak mendukung jawaban.",
-      "recheck_berikut": "2026-11-29",
+      "terakhir": "2026-12-11",
+      "catatan": "Selesai 2026-11-29. Re-check 2026-12-11 (12 hari lewat) memakai halaman BERBEDA: MDN Closures, bukan ?? atau isNaN. Hasil: kutipan tepat ('a function bundled together with references to its surrounding state'), penjelasan sendiri benar setelah dua koreksi (kata 'iterasi' seharusnya 'memakai'; yang dipegang VARIABEL luar, bukan function luar). Temuan learner yang sah: terjemahan kata per kata terasa aneh. Dua miskonsepsi terkoreksi: (1) closure WAJIB pakai return — tidak, return hanya salah satu cara; (2) fungsi dalam tanpa memakai variabel luar disebut closure — tidak, itu nested function biasa. Kemampuan yang terbukti: tidak menyerah saat kutipan sulit, menerjemahkan, lalu bertanya.",
+      "recheck_berikut": "2026-12-15",
       "level": 1,
       "hari_sejak": 9
     },

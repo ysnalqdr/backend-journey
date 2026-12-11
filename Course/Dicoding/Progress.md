@@ -26,48 +26,48 @@ bukan di kepala.
 
 ## Fase 1 — JavaScript (hari 1-40)
 
-| Hari | Tanggal | Modul           | Hasil | Catatan                          |
-|------|---------|-----------------|-------|----------------------------------|
-| 1    | 23 Nov  | 4.1-4.3         | mulai | modul 1-3 selesai sebelum jadwal |
-| 2    | 24 Nov  | 4.4             | lulus | parameter dan argument           |
-| 3    | 24 Nov  | 4.5             | lulus | return value, baca dua kali      |
-| 4    | 24 Nov  | 4.6-4.7         | lulus | function expression, arrow       |
-| 5    | 24 Nov  | 4.8-4.11        | lulus | rangkuman + kuis                 |
-| 6    | 24 Nov  | 5.1             | lulus | object                           |
-| 7    | 5 Des   | 5.2             | lulus | array, push, splice, shift, pop  |
-| 8    | 5 Des   | 5.3-5.4         | lulus | map dan set                      |
-| 9    | 5 Des   | 5.5-5.7         | lulus | spread dan rest operator         |
-| 10   | 5 Des   | 5.8-5.10        | lulus | kuis coding + kuis modul, 100%   |
-| 11   |         | 6.1-6.3         |       |                                  |
-| 12   |         | 6.4-6.5         |       |                                  |
-| 13   |         | 6.6-6.9         |       |                                  |
-| 14   |         | 7.1-7.4         |       |                                  |
-| 15   |         | 7.5-7.6         |       |                                  |
-| 16   |         | 7.7-7.10        |       |                                  |
-| 17   |         | 9.1-9.2         |       |                                  |
-| 18   |         | 9.3             |       |                                  |
-| 19   |         | 9.4             |       |                                  |
-| 20   |         | 9.5             |       |                                  |
-| 21   |         | 9.6-9.9         |       |                                  |
-| 22   |         | 10.1-10.2       |       |                                  |
-| 23   |         | 10.3-10.4       |       |                                  |
-| 24   |         | 10.5-10.6       |       |                                  |
-| 25   |         | 10.7            |       |                                  |
-| 26   |         | 10.8            |       |                                  |
-| 27   |         | 10.9-10.12      |       |                                  |
-| 28   |         | 11.1-11.2       |       |                                  |
-| 29   |         | 11.3-11.4       |       |                                  |
-| 30   |         | 11.5-11.6       |       |                                  |
-| 31   |         | 11.7-11.9       |       |                                  |
-| 32   |         | 11.10           |       |                                  |
-| 33   |         | 11.11-11.13     |       |                                  |
-| 34   |         | 8.1-8.3         |       |                                  |
-| 35   |         | 8.4-8.6         |       |                                  |
-| 36   |         | 8.7-8.11        |       |                                  |
-| 37   |         | 12.1            |       |                                  |
-| 38   |         | 12.2 ujian      |       |                                  |
-| 39   |         | 13.1 submission |       |                                  |
-| 40   |         | cadangan        |       |                                  |
+| Hari | Tanggal | Modul           | Hasil | Catatan                             |
+|------|---------|-----------------|-------|-------------------------------------|
+| 1    | 23 Nov  | 4.1-4.3         | mulai | modul 1-3 selesai sebelum jadwal    |
+| 2    | 24 Nov  | 4.4             | lulus | parameter dan argument              |
+| 3    | 24 Nov  | 4.5             | lulus | return value, baca dua kali         |
+| 4    | 24 Nov  | 4.6-4.7         | lulus | function expression, arrow          |
+| 5    | 24 Nov  | 4.8-4.11        | lulus | rangkuman + kuis                    |
+| 6    | 24 Nov  | 5.1             | lulus | object                              |
+| 7    | 5 Des   | 5.2             | lulus | array, push, splice, shift, pop     |
+| 8    | 5 Des   | 5.3-5.4         | lulus | map dan set                         |
+| 9    | 5 Des   | 5.5-5.7         | lulus | spread dan rest operator            |
+| 10   | 5 Des   | 5.8-5.10        | lulus | kuis coding + kuis modul, 100%      |
+| 11   | 10 Des  | 6.1-6.3         | lulus | flow control, conditional, loop     |
+| 12   | 10 Des  | 6.4-6.5         | lulus | error handling: try, catch, finally |
+| 13   | 10 Des  | 6.6-6.9         | lulus | rangkuman + kuis, 9/9 materi        |
+| 14   | 10 Des  | 7.1-7.2         | mulai | modularisasi, import                |
+| 15   |         | 7.5-7.6         |       |                                     |
+| 16   |         | 7.7-7.10        |       |                                     |
+| 17   |         | 9.1-9.2         |       |                                     |
+| 18   |         | 9.3             |       |                                     |
+| 19   |         | 9.4             |       |                                     |
+| 20   |         | 9.5             |       |                                     |
+| 21   |         | 9.6-9.9         |       |                                     |
+| 22   |         | 10.1-10.2       |       |                                     |
+| 23   |         | 10.3-10.4       |       |                                     |
+| 24   |         | 10.5-10.6       |       |                                     |
+| 25   |         | 10.7            |       |                                     |
+| 26   |         | 10.8            |       |                                     |
+| 27   |         | 10.9-10.12      |       |                                     |
+| 28   |         | 11.1-11.2       |       |                                     |
+| 29   |         | 11.3-11.4       |       |                                     |
+| 30   |         | 11.5-11.6       |       |                                     |
+| 31   |         | 11.7-11.9       |       |                                     |
+| 32   |         | 11.10           |       |                                     |
+| 33   |         | 11.11-11.13     |       |                                     |
+| 34   |         | 8.1-8.3         |       |                                     |
+| 35   |         | 8.4-8.6         |       |                                     |
+| 36   |         | 8.7-8.11        |       |                                     |
+| 37   |         | 12.1            |       |                                     |
+| 38   |         | 12.2 ujian      |       |                                     |
+| 39   |         | 13.1 submission |       |                                     |
+| 40   |         | cadangan        |       |                                     |
 
 **Modul 5 selesai 2026-12-05.** Kuis modul butuh 7 percobaan:
 68% (tidak lulus), lalu 75, 87, 75, 81, 81, dan akhirnya **100%**.
@@ -129,3 +129,29 @@ Diisi setiap akhir pekan. Jangan diisi dari ingatan — hitung dari tabel di ata
 
 **Sertifikat tidak terbit kalau ujian akhir tidak dikerjakan.** Baris ini kosong
 sampai ujian benar-benar selesai.
+
+**Modul 6 selesai 2026-12-10.** Sembilan materi (6.1-6.9) dalam satu hari.
+Modul 7 dimulai hari yang sama: 7.1 selesai, 7.2 sedang berjalan.
+
+**Progres materi: 54 dari 111 (49%).** Naik dari 44 (39%) pada 5 Desember.
+
+### Yang dipelajari 10 Desember
+
+| Modul   | Isi                                           |
+|---------|-----------------------------------------------|
+| 6.1-6.3 | flow control, conditional, looping            |
+| **6.4** | **error handling: `try`, `catch`, `finally`** |
+| 6.5     | implementasi flow control                     |
+| 6.6-6.9 | rangkuman, kuis coding, kuis modul            |
+| 7.1-7.2 | modularisasi, `import`                        |
+
+### Keputusan learner soal `try/catch`
+
+Learner menyatakan sendiri:
+
+> *"aku juga sempat belajar handling error seperti try, catch dan juga finally tapi
+> ingat sesuai aturan tetap akan belajar di backend journey"*
+
+Artinya: **materi Dicoding tidak memotong kurikulum Journey.** `try/catch` tetap akan
+diajarkan di Journey dengan gerbang sendiri. Yang berubah hanya satu hal — sekarang
+`try/catch` **bukan lagi bahan di luar jadwal** untuk keperluan soal.

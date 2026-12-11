@@ -2020,3 +2020,64 @@ Bukan topik baru. Learner minta sendiri memperdalam VERIFY dan EXPLAIN.
 **±5 jam 50 menit.** Rincian di `Rencana/2026-12-11.md`.
 
 **Yang harus diputuskan learner:** aturan 51 vs batas #1 (bentrok commit).
+
+---
+
+## 2026-12-10 (malam) — Dicoding modul 6 selesai, modul 7 dimulai
+
+Dikerjakan di sesi lain, dilaporkan malam ini.
+
+| Modul   | Isi                                           | Hasil                 |
+|---------|-----------------------------------------------|-----------------------|
+| 6.1-6.3 | flow control, conditional, looping            | lulus                 |
+| 6.4     | **error handling: `try`, `catch`, `finally`** | lulus                 |
+| 6.5     | implementasi flow control                     | lulus                 |
+| 6.6-6.9 | rangkuman + kuis coding + kuis modul          | **lulus, 9/9 materi** |
+| 7.1-7.2 | modularisasi, `import`                        | mulai                 |
+
+**Progres materi: 54 dari 111 (49%)** — naik dari 44 (39%) pada 5 Desember.
+
+### `try/catch` sudah dipelajari — dan keputusannya
+
+Learner menyatakan sendiri:
+
+> *"aku juga sempat belajar handling error seperti try, catch dan juga finally tapi
+> ingat sesuai aturan tetap akan belajar di backend journey"*
+
+**Dua hal berbeda, dua keputusan berbeda:**
+
+|                   | Keputusan                                                              |
+|-------------------|------------------------------------------------------------------------|
+| Kurikulum Journey | **tidak dipotong.** `try/catch` tetap diajarkan dengan gerbang sendiri |
+| Bahan soal        | `try/catch` **bukan lagi** `BAHAN-DILUAR-JADWAL` — sudah boleh dipakai |
+
+Keputusan 5 Desember (*"kurikulum tidak boleh dipotong"*) tetap berlaku. Yang berubah
+hanya status `try/catch` sebagai bahan soal.
+
+### Yang perlu dicatat untuk topik `02_Function Scope`
+
+`Catatan.md` topik 2 menulis bahwa file latihan dikosongkan karena `try/catch`
+melanggar aturan 42. **Alasan itu sudah tidak berlaku** — tapi pengosongan filenya
+tetap benar, karena masalah sebenarnya bukan `try/catch`-nya, melainkan
+**soal error yang menghentikan file**. Itu sudah diselesaikan dengan
+`20_Scope Error.js`.
+
+---
+
+## Rencana 2026-12-11 (Jumat) — hari penuh
+
+Tidak berubah. Rincian di `Rencana/2026-12-11.md`.
+
+| #   | Blok                                   | Waktu  |
+|-----|----------------------------------------|--------|
+| 1   | Protokol buka                          | 5 mnt  |
+| 2   | VERIFY sampai akar (`NaN`)             | 60 mnt |
+| 3   | EXPLAIN sampai akar (pure function)    | 60 mnt |
+| 4   | Istirahat                              | 15 mnt |
+| 5   | Closure: `Docs/06_Closure.md` + 5 soal | 60 mnt |
+| 6   | Blok `docs-01`                         | 30 mnt |
+| 7   | Diskusi analisa diri                   | 45 mnt |
+| 8   | Dicoding modul 7                       | 60 mnt |
+| 9   | Catat + commit (3 kelompok)            | 20 mnt |
+
+**±5 jam 55 menit**
