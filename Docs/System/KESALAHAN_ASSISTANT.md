@@ -40,6 +40,14 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 
 ## Catatan
 
+- **2026-12-11 (malam)** · INSTAN · ke-16 · belum
+  - Materi `try/catch` lapis 2 dan 3 dijelaskan langsung, bukan dituntun
+  - Learner: *"aduh dibenerin kamu bukan dari koreksi dariku ini"*
+  - Yang dijelaskan tanpa ditanya: alur `return` + `finally`, dan tabel kapan `try/catch`
+    merusak. Keduanya bisa ditemukan learner sendiri lewat pertanyaan pemandu
+  - Penanganan: kalau learner salah, tanya dulu. Menjelaskan hanya setelah satu
+    pertanyaan pemandu gagal
+
 - **2026-12-11** · COMMIT · ke-4 · belum
   - Learner bertanya *"kok baru dua commit? padahal aku ngerjain banyak"* — pertanyaan itu benar
   - Tiga kesalahan sekaligus: (1) 5 artefak digabung jadi 1 commit; (2) `Experiment/15.js`
@@ -134,7 +142,7 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 | KUNCI  | 3      | 3                |
 | BACA   | 2      | 2                |
 | BOCOR  | 2      | 1                |
-| INSTAN | 7      | 1                |
+| INSTAN | 8      | 1                |
 | SISTEM | 3      | 3                |
 | COMMIT | 4      | 1                |
 

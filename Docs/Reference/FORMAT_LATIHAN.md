@@ -69,20 +69,20 @@ Satu angka, tidak perlu tafsir.
 
 ### Aturan
 
-| #   | Aturan                           | Alasan                       |
-|-----|----------------------------------|------------------------------|
-| 1   | `//!BELAJAR KONSEP N: <judul>`   | memisah bagian               |
-| 2   | Deskripsi satu baris tiap soal   | ringkas                      |
-| 3   | Kode indentasi **4 spasi**       | beda dari komentar           |
-| 4   | Tiap soal diakhiri `console.log` | jawaban terlihat             |
-| 5   | **Tanpa** `{ }` pembungkus       | dibaca berurutan             |
-| 6   | Nama variabel berakhiran         | `let` tidak bisa dua kali    |
-| 7   | Variabel hilang diuji `typeof`   | tidak menghentikan program   |
-| 8   | Pertanyaan minta **nilai**       | README 43                    |
-| 9   | **Tanpa** kode dikomentari       | kode mati tak bisa dibedakan |
-| 10  | **Tanpa** `try/catch`            | belum diajarkan              |
-| 11  | Enam gerbang di akhir            | EASY sampai EXPLAIN          |
-| 12  | Harus `exit 0`                   | soal setelahnya harus jalan  |
+| #   | Aturan                           | Alasan                         |
+|-----|----------------------------------|--------------------------------|
+| 1   | `//!BELAJAR KONSEP N: <judul>`   | memisah bagian                 |
+| 2   | Deskripsi satu baris tiap soal   | ringkas                        |
+| 3   | Kode indentasi **4 spasi**       | beda dari komentar             |
+| 4   | Tiap soal diakhiri `console.log` | jawaban terlihat               |
+| 5   | **Tanpa** `{ }` pembungkus       | dibaca berurutan               |
+| 6   | Nama variabel berakhiran         | `let` tidak bisa dua kali      |
+| 7   | Variabel hilang diuji `typeof`   | tidak menghentikan program     |
+| 8   | Pertanyaan minta **nilai**       | README 43                      |
+| 9   | **Tanpa** kode dikomentari       | kode mati tak bisa dibedakan   |
+| 10  | **Tanpa** `try/catch`            | menahan error = menyembunyikan |
+| 11  | Enam gerbang di akhir            | EASY sampai EXPLAIN            |
+| 12  | Harus `exit 0`                   | soal setelahnya harus jalan    |
 
 ### Contoh
 
@@ -175,10 +175,36 @@ Materi yang sering terlewat:
 
 ## Yang tidak boleh
 
-| Larangan                                   | Kenapa                       |
-|--------------------------------------------|------------------------------|
-| Dua error dalam satu file                  | error kedua tak tercapai     |
-| Kode dikomentari ganti file error          | kode mati tak bisa dibedakan |
-| `try/catch` menahan error                  | belum diajarkan              |
-| Nama variabel sama tanpa akhiran           | `SyntaxError`                |
-| `{ }` di satu konsep, tidak di konsep lain | bentuk tak seragam           |
+| Larangan                                   | Kenapa                              |
+|--------------------------------------------|-------------------------------------|
+| Dua error dalam satu file                  | error kedua tak tercapai            |
+| Kode dikomentari ganti file error          | kode mati tak bisa dibedakan        |
+| `try/catch` menahan error                  | menyembunyikan bug, bukan mengatasi |
+| Nama variabel sama tanpa akhiran           | `SyntaxError`                       |
+| `{ }` di satu konsep, tidak di konsep lain | bentuk tak seragam                  |
+
+---
+
+## Kelompok artefak untuk commit
+
+Satu commit = satu **kelompok**, bukan satu file. Diputuskan 2026-12-11.
+
+| Kelompok           | Isi                                                        | Commit |
+|--------------------|------------------------------------------------------------|--------|
+| Kode latihan       | satu file latihan                                          | 1      |
+| Catatan sesi       | `Catatan.md`, `TRAIN_LOG.md`, `PROGRESS.md`, `status.json` | 1      |
+| Experiment         | `Experiment/*.js`                                          | 1      |
+| Sistem (kalau ada) | `ATURAN.md`, `check_system.js`, `working_skills.js`        | 1      |
+
+**Wajar 3 commit per sesi belajar. Tidak dipaksa.**
+
+Kalau satu kelompok tidak berubah, commit itu dilewati.
+
+**Kenapa bukan 1 commit untuk semua:** kalau digabung, revert catatan ikut membatalkan
+kode latihan. Riwayat jadi tidak bisa dipakai untuk kembali ke satu bagian saja.
+
+**Kenapa bukan 1 commit per file:** `Catatan.md` dan `TRAIN_LOG.md` mencatat hal yang
+sama. Memisahnya jadi dua commit tanpa guna.
+
+**Sebelum melapor selesai:** jalankan `git status`, cocokkan jumlah file dengan jumlah
+commit yang direncanakan. Jangan melapor sebelum memeriksa.
