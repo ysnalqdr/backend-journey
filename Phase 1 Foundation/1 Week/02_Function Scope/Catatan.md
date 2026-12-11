@@ -42,6 +42,8 @@ berbeda**, dan ruang itu punya nama — **scope**.
 - [x] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
 - [x] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
 - [x] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
+- [ ] Konsep 7 — global scope dan scope chain: bagaimana JavaScript mencari variabel
+- [ ] Konsep 8 — closure di dalam loop: kenapa `var` menghasilkan `3,3,3` dan `let` menghasilkan `0,1,2`
 
 **File latihan:** `Exercises/19_Function Scope.js` — **dikosongkan 2026-12-06.**
 
@@ -495,3 +497,65 @@ diselesaikan dengan memisah `20_Scope Error.js`.
 **Pelajaran:** alasan sebuah keputusan bisa kedaluwarsa, sementara keputusannya
 tetap benar. Kalau alasannya ditulis, ini bisa diperiksa. Kalau tidak, keputusan
 yang benar akan dibuang bersama alasan yang salah.
+
+---
+
+## Audit kelengkapan topik — 2026-12-11
+
+Riset MDN `Closures` dan tiga sumber lain. Hasil: **topik ini belum lengkap**
+walau enam konsep pertama sudah lulus.
+
+### Yang ada di MDN tapi belum di repo
+
+| Bagian MDN                 | Verdict    | Alasan                                     |
+|----------------------------|------------|--------------------------------------------|
+| Closure scope chain        | **WAJIB**  | fondasi konsep 5 dan 6                     |
+| Creating closures in loops | **WAJIB**  | bug klasik, dan muncul di `05_Async Await` |
+| Practical closures         | NANTI      | lebih baik dipelajari di `08_Express Api`  |
+| Emulating private methods  | NANTI      | Java punya enkapsulasi bawaan, fase 2      |
+| Performance considerations | **LEWATI** | tidak relevan di 798 baris kode            |
+
+Ditambah dari sumber lain:
+
+| Topik        | Verdict                                      |
+|--------------|----------------------------------------------|
+| Global scope | **WAJIB** — belum pernah dibahas sama sekali |
+| Scope chain  | **WAJIB** — belum pernah dibahas sama sekali |
+
+### Konsep 7 — global scope dan scope chain
+
+**Kenapa wajib:** learner sudah memakai konsep ini lima minggu tanpa tahu namanya.
+Konsep 5 (shadowing) dan 6 (closure) hanya bisa **dihafal** tanpa scope chain,
+tidak bisa **dijelaskan**.
+
+**Yang diuji:** kalau `dalam` menyebut variabel yang tidak ada di dirinya,
+JavaScript mencarinya ke mana? Dan kenapa hasilnya `ReferenceError`, bukan `undefined`?
+
+### Konsep 8 — closure di dalam loop
+
+**Kenapa wajib:** ini bug klasik JavaScript, hampir pasti ditanya saat interview,
+dan **muncul persis di topik `05_Async Await`** yang akan datang.
+
+```javascript
+for (var i = 0; i < 3; i++) {
+    setTimeout(function () {
+        console.log(i);
+    }, 100);
+}
+```
+
+Mencetak `3, 3, 3` — bukan `0, 1, 2`. Ganti `var` jadi `let` → `0, 1, 2`.
+
+**Kenapa ini penting bagi learner:** dia sudah menulis `for (let i = 0; ...)`
+selama berminggu-minggu **tanpa tahu kenapa `let`, bukan `var`**.
+
+### Yang sengaja tidak diambil
+
+| Topik              | Alasan                                                          |
+|--------------------|-----------------------------------------------------------------|
+| Practical closures | abstrak kalau diajarkan sekarang; middleware Express lebih baik |
+| Private methods    | JS meniru enkapsulasi; Java mengajarkannya langsung di fase 2   |
+| Performance        | optimasi sebelum ada masalah adalah sumber bug baru             |
+
+**Batas topik:** 6 hari per topik (batas #4). Topik ini sudah 9 hari. Dua konsep
+tambahan, dua sesi, lalu tutup — bukan mengejar kelengkapan.
