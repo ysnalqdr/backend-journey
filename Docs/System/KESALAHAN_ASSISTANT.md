@@ -40,6 +40,15 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 
 ## Catatan
 
+- **2026-12-11** · COMMIT · ke-4 · belum
+  - Learner bertanya *"kok baru dua commit? padahal aku ngerjain banyak"* — pertanyaan itu benar
+  - Tiga kesalahan sekaligus: (1) 5 artefak digabung jadi 1 commit; (2) `Experiment/15.js`
+    dan `16.js` dipisah padahal sekelompok; (3) **`Docs/06_Closure.md` tidak di-commit sama sekali**
+  - Yang paling serius nomor 3: dokumen closure yang learner susah payah tulis hanya ada di disk,
+    tidak masuk riwayat. Kalau learner tidak bertanya, hilang dari GitHub
+  - Penanganan: sebelum melapor "selesai", jalankan `git status` dan **cocokkan jumlah file
+    dengan jumlah commit yang direncanakan**. Jangan melapor sebelum memeriksa
+
 - **2026-12-07** · INSTAN · ke-14 · belum
   - Learner masih di konsep 5. Assistant langsung mengisi enam gerbang, lalu commit.
   - Learner: *"loh di kosongin dulu ajaa kan aku masih ada di konsep"*
@@ -127,7 +136,7 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 | BOCOR  | 2      | 1                |
 | INSTAN | 7      | 1                |
 | SISTEM | 3      | 3                |
-| COMMIT | 3      | 1                |
+| COMMIT | 4      | 1                |
 
 **Yang paling sering: INSTAN (7 kali).** Itu yang paling merusak, karena
 mengubah latihan menjadi menonton.

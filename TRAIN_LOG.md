@@ -2081,3 +2081,118 @@ Tidak berubah. Rincian di `Rencana/2026-12-11.md`.
 | 9   | Catat + commit (3 kelompok)            | 20 mnt |
 
 **±5 jam 55 menit**
+
+---
+
+## 2026-12-11 (sore-malam) — docs-01 lunas, VERIFY dan EXPLAIN sampai akar
+
+**Protokol buka:** health 46/52, `docs-01` 12 hari lewat, 3 file belum commit.
+
+### `docs-01` — re-check 12 hari lewat
+
+Soal **berbeda** dari yang lama (`??`, `isNaN`). Kali ini halaman **MDN Closures**.
+
+| Tugas              | Hasil                                       |
+|--------------------|---------------------------------------------|
+| Kutipan MDN        | tepat: *"bundled together with references"* |
+| Penjelasan sendiri | benar setelah dua koreksi kata              |
+| Yang membingungkan | *"terjemahan aneh"* — jawaban sah           |
+
+**Dua miskonsepsi terkoreksi:**
+
+| Sebelum                                          | Sesudah                        |
+|--------------------------------------------------|--------------------------------|
+| Closure wajib pakai `return`                     | `return` hanya salah satu cara |
+| Fungsi dalam tanpa pakai variabel luar = closure | itu *nested function* biasa    |
+
+### VERIFY sampai akar — `NaN`
+
+Lima tebakan, **3 dari 5** benar. Dua yang salah punya sebab sama: menjawab **isi**
+ketika yang ditanya **jenis** (`typeof`) atau **ya/tidak** (`Number.isNaN`).
+
+Lapis 3 yang paling berharga:
+
+|                       | `ReferenceError` | `NaN`     |
+|-----------------------|------------------|-----------|
+| Program berhenti      | ya               | **tidak** |
+| Ada pesan             | ya               | **tidak** |
+| `try/catch` menangkap | ya               | **tidak** |
+| Menyebar              | —                | **ya**    |
+
+**Dua miskonsepsi terkoreksi:**
+
+| Sebelum                               | Sesudah                               |
+|---------------------------------------|---------------------------------------|
+| Loop berhenti saat `total` jadi `NaN` | loop **jalan terus**, tidak ada error |
+| `try/catch` menangkap `NaN`           | **tidak** — `NaN` bukan error         |
+
+Learner sendiri menambahkan `Number("abc")` di `Experiment/17.js` — membuktikan
+`NaN` juga muncul dari konversi gagal, bukan hanya `0/0`.
+
+### EXPLAIN sampai akar — pure function
+
+Tiga fungsi dibandingkan: A (mengubah luar, tanpa periksa), B (mengubah luar,
+periksa), C (pure).
+
+Diuji dengan dua panggilan:
+
+| Kasus | Output     | Sebab                                |
+|-------|------------|--------------------------------------|
+| C     | `70`, `70` | argumen sama → hasil sama            |
+| A     | `70`, `40` | `saldo` berubah di panggilan pertama |
+
+Learner menyimpulkan sendiri: *"saldo variabel global, bukan lokal dari function,
+dan saldo akan selalu berkurang"*.
+
+### Closure — dokumen dan 5 soal
+
+`Docs/06_Closure.md` **dibuat** (3.096 byte), lima bagian sesuai bentuk
+`Docs/05_Shadowing.md`. Isi dari jawaban learner, dirapikan assistant.
+
+**5 soal: 5 dari 5 benar.**
+
+Soal 5 (cari bug) dijawab tepat: `let hitung = hitung + 1` → `ReferenceError:
+Cannot access 'hitung' before initialization`. Itu **shadowing + TDZ** digabung.
+
+### Kesalahan assistant — commit
+
+Learner bertanya *"kok baru dua commit?"*. Tiga kesalahan:
+
+| #   | Kesalahan                                            |
+|-----|------------------------------------------------------|
+| 1   | 5 artefak digabung jadi 1 commit                     |
+| 2   | `Experiment/15` dan `16` dipisah padahal sekelompok  |
+| 3   | **`Docs/06_Closure.md` tidak di-commit sama sekali** |
+
+Nomor 3 paling serius: dokumen hanya ada di disk, tidak di riwayat.
+Diperbaiki → **4 commit**.
+
+### Keadaan akhir
+
+|                      |                               |
+|----------------------|-------------------------------|
+| Commit hari ini      | **4**                         |
+| `docs-01`            | lunas, re-check 2026-12-15    |
+| `Docs/06_Closure.md` | ada                           |
+| Dicoding             | modul 6 selesai, 54/111 (49%) |
+
+---
+
+## Rencana sesi berikutnya
+
+**2026-12-12 (Sabtu)**
+
+| #   | Blok                            | Waktu  | Isi                                     |
+|-----|---------------------------------|--------|-----------------------------------------|
+| 1   | Protokol buka                   | 5 mnt  | `check_system.js` + `working_skills.js` |
+| 2   | **`try/catch` + `finally`**     | 45 mnt | kapan justru merusak                    |
+| 3   | `Math.sqrt`, `Number.isInteger` | 20 mnt | kode dari AI wajib bisa dijelaskan      |
+| 4   | Diskusi analisa diri            | 30 mnt | 6 kelemahan, 5 kekuatan                 |
+| 5   | Blok `memecah-01`               | 30 mnt | 9 hari lewat                            |
+| 6   | Catat + commit                  | 20 mnt | per kelompok artefak                    |
+
+**±2 jam 30 menit**
+
+**Batas:** nol `.md` baru, nol pemeriksaan baru, jangan push.
+
+**Yang TIDAK dikerjakan:** topik `03_Array Methods`, `reading-01`, `review-01`.
