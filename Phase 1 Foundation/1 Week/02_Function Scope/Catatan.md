@@ -472,3 +472,26 @@ Satu kebiasaan yang menyelamatkan **tiga kali**:
 ## Deferred
 
 Kosong. Tidak ada konsep yang gagal 3 kali di topik ini.
+
+---
+
+## Koreksi 2026-12-11 — alasan pengosongan file sudah tidak berlaku
+
+Bagian di atas menulis file `19_Function Scope.js` dikosongkan karena memakai
+`try/catch`, yang "tidak pernah diajarkan — melanggar README #42/#58".
+
+**Alasan itu sudah tidak berlaku sejak 2026-12-10.** Learner mempelajari
+`try/catch` dan `finally` di Dicoding modul 6.4.
+
+|                   | Keputusan                                                              |
+|-------------------|------------------------------------------------------------------------|
+| Kurikulum Journey | **tidak dipotong.** `try/catch` tetap diajarkan dengan gerbang sendiri |
+| Bahan soal        | **bukan lagi** `BAHAN-DILUAR-JADWAL`                                   |
+
+**Tapi pengosongan filenya tetap benar** — karena masalah sebenarnya bukan
+`try/catch`-nya, melainkan **soal error yang menghentikan file**. Itu sudah
+diselesaikan dengan memisah `20_Scope Error.js`.
+
+**Pelajaran:** alasan sebuah keputusan bisa kedaluwarsa, sementara keputusannya
+tetap benar. Kalau alasannya ditulis, ini bisa diperiksa. Kalau tidak, keputusan
+yang benar akan dibuang bersama alasan yang salah.
