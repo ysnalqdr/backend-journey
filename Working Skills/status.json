@@ -111,11 +111,11 @@
         "Memecah masalah"
       ],
       "status": "selesai",
-      "terakhir": "2026-11-28",
-      "catatan": "Selesai 2026-11-28, soal 2 dan 3. Soal 1 ditunda ke minggu 3 karena butuh array of object. Soal 2: learner mengoreksi KUNCI — kunci bilang 'berhenti kalau stok 0', padahal harus lanjut supaya totalGagal lengkap. Soal 3: urutan periksa-terkunci sempat salah (ditaruh setelah password), dan sempat mau memberi tahu 'email tidak terdaftar' (username enumeration). Keduanya sudah benar setelah dituntun.",
-      "recheck_berikut": "2026-12-02",
+      "terakhir": "2026-12-12",
+      "catatan": "Selesai 2026-11-28 (soal 2 dan 3). Re-check 2026-12-12 memakai soal BERBEDA: biaya parkir tarif bertingkat + pembulatan ke atas. Tiga kesalahan, semuanya pola yang sama: (1) menuliskan TARIF sebagai input padahal itu aturan sistem; (2) lama parkir negatif dijawab 'free' padahal itu salah hitung (biaya negatif); (3) jenis kendaraan asing dijawab 'ReferenceError' padahal crash bukan pesan. Learner juga menolak aturan pembulatan soal, bukan merencanakannya. Yang menyembuhkan: pertanyaan 'kalau kamu petugas parkir dan layar menampilkan ReferenceError, apa yang kamu lakukan?' -> 'lapor atasan' -> dia melihat masalahnya sendiri.",
+      "recheck_berikut": "2026-12-16",
       "level": 1,
-      "hari_sejak": 6
+      "hari_sejak": 0
     },
     {
       "id": "debug-01",
