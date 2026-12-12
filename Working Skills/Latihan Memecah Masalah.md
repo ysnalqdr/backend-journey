@@ -240,3 +240,63 @@ Yang diuji: apakah kamu memikirkan keamanan, bukan cuma "benar atau salah".
 | menguji pemahaman konsep  | menguji pemecahan masalah               |
 
 Yang kedua itu yang ditanya di interview: "bagaimana kamu akan membangun ini?"
+
+---
+
+# Re-check 2026-12-12 — soal baru: biaya parkir
+
+Soal **berbeda** dari tiga soal di atas. Tarif bertingkat, dan pembulatan ke atas.
+Semua isi rencana di bawah adalah jawaban learner.
+
+## Masalah
+
+Gedung parkir, dua tarif:
+
+| Kendaraan | Jam pertama | Jam berikutnya |
+|-----------|-------------|----------------|
+| Motor     | 2.000       | 1.000 per jam  |
+| Mobil     | 5.000       | 3.000 per jam  |
+
+Jam dihitung **dibulatkan ke atas** — 30 menit = 1 jam, 1 jam 1 menit = 2 jam.
+
+## Rencana
+
+```
+1. Masuk  : jenis kendaraan (string), lama parkir dalam jam (angka)
+             Tarif BUKAN input — itu aturan yang sudah diketahui sistem
+
+2. Keluar : satu angka — total biaya parkir
+
+3. Langkah:
+   a. periksa jenis kendaraan; kalau bukan motor atau mobil, tolak
+   b. tentukan tarif jam pertama dan tarif jam berikutnya sesuai jenis
+   c. bulatkan lama parkir ke atas, jadi jumlah jam yang ditagih
+   d. jam pertama ditagih tarif jam pertama
+   e. sisanya (jumlah jam dikurangi 1) ditagih tarif jam berikutnya
+   f. jumlahkan keduanya, kembalikan sebagai total
+
+4. Kasus:
+   - lama parkir 0        -> gratis, biaya 0, tidak error
+   - lama parkir negatif  -> TOLAK. Kalau dihitung, hasilnya biaya negatif
+                             (-5 x 2000 = -10.000) — itu salah hitung, bukan gratis
+   - jenis tak dikenal    -> TOLAK dengan pesan jelas "jenis kendaraan tidak dikenal".
+                             Jangan sampai program berhenti (ReferenceError):
+                             petugas tidak bisa bekerja dan harus lapor atasan
+```
+
+## Catatan proses
+
+| Bagian        | Salah dulu                  | Koreksi                         |
+|---------------|-----------------------------|---------------------------------|
+| Masuk         | tarif ditulis sebagai input | tarif itu aturan sistem         |
+| Kasus negatif | dijawab "free"              | **salah hitung**, biaya negatif |
+| Jenis asing   | dijawab `ReferenceError`    | crash bukan pesan               |
+
+**Pola yang sama muncul lagi:** learner menolak aturan soal (pembulatan ke atas)
+alih-alih merencanakannya. Setelah diminta membaca ulang, dia sadar sendiri:
+*"ohh sorry berarti aku salah, aku gak baca hal itu"*.
+
+**Yang mengubah jawabannya:** bukan penjelasan, tapi pertanyaan
+*"kalau kamu jadi petugas parkir dan layar menampilkan `ReferenceError`,
+apa yang kamu lakukan?"* — dia menjawab *"lapor atasan"*, dan langsung melihat
+masalahnya sendiri.
