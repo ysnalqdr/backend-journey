@@ -2196,3 +2196,50 @@ Diperbaiki → **4 commit**.
 **Batas:** nol `.md` baru, nol pemeriksaan baru, jangan push.
 
 **Yang TIDAK dikerjakan:** topik `03_Array Methods`, `reading-01`, `review-01`.
+
+---
+
+## 2026-12-13 (Minggu) — blok dimulai, belum selesai
+
+**Protokol buka:** health 47/52 (90%), tree bersih, 6 blok re-check lewat.
+
+### `pattern-01` — dicoba, dihentikan
+
+Drill 01 dipakai (terakhir 18 November, 25 hari lalu). Empat potongan pertama:
+
+| #   | Jawaban learner | Kunci                       |       |
+|-----|-----------------|-----------------------------|-------|
+| 1   | `0`             | **5** batas tidak diperiksa | salah |
+| 2   | `2` shadowing   | `2`                         | benar |
+| 3   | `6`             | **3** reset di loop         | salah |
+| 4   | `0`             | **4** guard salah posisi    | salah |
+
+**1 dari 4.** Learner memilih berhenti dan pindah ke `reading-03`.
+
+**Kesalahan assistant:** potongan 5 dikirim **terpotong**, lalu dilengkapi dengan kode
+karangan sendiri (`console.log(harga * jumlah)`) — padahal aslinya `total += 1`
+di dalam loop. Learner menjawab `7` untuk kode yang bukan soalnya.
+
+**Pelajaran:** kalau mengirim potongan kode, ambil **utuh** dari file. Jangan
+melengkapi dari ingatan.
+
+### `reading-03` — soal 1 selesai, soal 2 belum
+
+| #   | Jawaban                   |                          |
+|-----|---------------------------|--------------------------|
+| 1a  | `BATAS_DISKON` = `3`      | benar                    |
+| 1b  | dipakai di `hitungDiskon` | benar                    |
+| 1c  | **5 detik**               | masuk target 10-20 detik |
+
+Soal 2 (`hitungTotal(cariTiket(3), 5)`) belum dijawab. Learner berhenti untuk
+mempersiapkan presentasi.
+
+**Kemampuan yang terbukti:** mencari dengan `Ctrl + F`, bukan membaca berurutan.
+
+### Commit ini memakai `--no-verify`
+
+Alasannya: belum ada blok yang **selesai**, jadi hook menolak. Satu-satunya perubahan
+adalah komentar learner di `reading_03.js` (`// ---------- jalankan ----------`
+menjadi `// running`). Perubahan kecil, milik learner, tidak boleh hilang.
+
+Dicatat sesuai aturan: setiap pemakaian `--no-verify` ditulis di sini.

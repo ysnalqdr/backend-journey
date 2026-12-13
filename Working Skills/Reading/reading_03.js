@@ -105,7 +105,7 @@ function laporan() {
     console.log("TOTAL PENDAPATAN: Rp" + totalPendapatan);
 }
 
-// ---------- jalankan ----------
+// running
 
 console.log(pesan(cariTiket(1), 2));
 console.log(pesan(cariTiket(2), 1));
