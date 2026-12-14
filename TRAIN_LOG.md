@@ -2243,3 +2243,81 @@ adalah komentar learner di `reading_03.js` (`// ---------- jalankan ----------`
 menjadi `// running`). Perubahan kecil, milik learner, tidak boleh hilang.
 
 Dicatat sesuai aturan: setiap pemakaian `--no-verify` ditulis di sini.
+
+---
+
+## 2026-12-14 (Senin) — `reading-03` selesai, Working Skills 10 dari 11
+
+**Protokol buka:** health 47/52 (90%), tree bersih, 7 blok re-check lewat.
+Learner sudah menyelesaikan 1 dari 3 presentasi minggu ini.
+
+### `reading-03` — blok baru, selesai penuh
+
+File 114 baris. Lima soal, semua benar.
+
+| Soal | Isi                                  | Hasil                                          |
+|------|--------------------------------------|------------------------------------------------|
+| 1    | cari `BATAS_DISKON`                  | `3`, di `hitungDiskon`, **5 detik**            |
+| 2    | lacak `hitungTotal(cariTiket(3), 5)` | `1250000` / `125000` / `25000` / `1150000`     |
+| 3    | fungsi mengubah vs membaca           | 9 fungsi, 1 mengubah langsung, 7 hanya membaca |
+| 4    | bug tersembunyi                      | `catatPenjualan` tidak idempoten               |
+| 5    | yang tidak ada                       | `pesan()` tidak memeriksa `null`               |
+
+Diverifikasi `node`: output nyata `total Rp1150000` cocok dengan jawaban 2e.
+
+### Tiga hal yang learner temukan sendiri
+
+**1. Beda variabel lokal dan properti objek**
+
+Awalnya `hitungTotal` dijawab "mengubah", karena ada `const subtotal = ...`.
+Setelah ditanya *"yang ditulis itu `tiket` atau `subtotal`?"*, dia menjawab:
+*"membuat variabel lokal, jadinya tidak mengubah objek"*.
+
+|                 |                                         |
+|-----------------|-----------------------------------------|
+| `const x = ...` | variabel **lokal** — data tidak berubah |
+| `tiket.x = ...` | properti **objek** — data berubah       |
+
+**2. Fungsi yang memanggil pengubah, ikut jadi pengubah**
+
+`pesan()` tidak menulis `=` sendiri, tapi memanggil `catatPenjualan()`.
+Learner awalnya menyebut `pesan` "hanya membaca".
+
+**3. Nama untuk bug yang dia lihat**
+
+Learner menyebutnya *"ketidakkonsistenan"*. Istilah backend-nya: **tidak idempoten**.
+
+> Idempoten = operasi yang boleh dijalankan berkali-kali dengan hasil sama.
+
+`catatPenjualan` jalan 2x -> `terjual` 15, padahal seharusnya 10. Lima tiket
+"hilang" padahal tidak ada yang membeli.
+
+**Kenapa ini penting:** learner akan bertemu istilah ini lagi di webhook Midtrans
+(proyek SoundWave). Webhook yang tidak idempoten membuat saldo bertambah dua kali.
+
+### Keadaan akhir
+
+|                |                                       |
+|----------------|---------------------------------------|
+| Working Skills | **10 dari 11 selesai**                |
+| Sisa           | `kritis-01` (belum pernah dikerjakan) |
+| Re-check lewat | 7 blok                                |
+
+---
+
+## Rencana sesi berikutnya
+
+**2026-12-15 (Selasa)**
+
+| #   | Blok                           | Waktu  | Isi                                     |
+|-----|--------------------------------|--------|-----------------------------------------|
+| 1   | Protokol buka                  | 5 mnt  | `check_system.js` + `working_skills.js` |
+| 2   | **Konsep 7** — scope chain     | 40 mnt | materi, lalu 3 soal                     |
+| 3   | **Konsep 8** — closure di loop | 40 mnt | materi, lalu 3 soal                     |
+| 4   | Catat + commit                 | 20 mnt | per kelompok artefak                    |
+
+**±1 jam 45 menit**
+
+**Batas:** nol `.md` baru kecuali `Docs/07` dan `Docs/08`, nol pemeriksaan baru, jangan push.
+
+**Yang TIDAK dikerjakan:** topik `03_Array Methods`, `kritis-01`, Dicoding modul 7.
