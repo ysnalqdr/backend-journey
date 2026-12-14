@@ -160,11 +160,12 @@
         "Membaca file besar",
         "Mencari tanpa membaca semua"
       ],
-      "status": "belum",
-      "terakhir": null,
-      "recheck_berikut": null,
+      "status": "selesai",
+      "terakhir": "2026-12-14",
+      "recheck_berikut": "2026-12-18",
       "level": 3,
-      "catatan": "Dibuat 2026-12-04. Alasan: 20% junior menyebut codebase besar/legacy sebagai celah paling mengejutkan. Level 1-2 hanya 20-50 baris; ini ~120 baris. Yang diukur: berapa lama menemukan satu nama, bukan apakah bisa membaca semua."
+      "catatan": "Selesai 2026-12-14 (blok baru, belum pernah dikerjakan). File 114 baris. Soal 1: BATAS_DISKON = 3, dipakai hitungDiskon, ditemukan 5 detik dengan Ctrl+F (target 10-20 detik) — terbukti mencari, bukan membaca berurutan. Soal 2: 1250000 / 125000 / 25000 / 1150000, semua benar setelah mengganti angka satu per satu. Diverifikasi node: output nyata 'total Rp1150000' cocok. Soal 3: 9 fungsi; mengubah = catatPenjualan; pesan mengubah TIDAK LANGSUNG; 7 fungsi hanya membaca. Learner awalnya bingung beda 'const x =' (variabel lokal) dan 'tiket.x =' (properti objek) — terkoreksi setelah ditanya. Soal 4: bug = tidak idempoten. catatPenjualan jalan 2x -> terjual 15 padahal seharusnya 10. Learner menyebutnya 'ketidakkonsistenan'; istilah backend: idempoten. Soal 5: pesan() tidak memeriksa null -> null.stok -> TypeError, program berhenti. Jenis bug nomor 5 (batas tidak diperiksa).",
+      "hari_sejak": 0
     },
     {
       "id": "kritis-01",
