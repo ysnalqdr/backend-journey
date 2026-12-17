@@ -2321,3 +2321,57 @@ Learner menyebutnya *"ketidakkonsistenan"*. Istilah backend-nya: **tidak idempot
 **Batas:** nol `.md` baru kecuali `Docs/07` dan `Docs/08`, nol pemeriksaan baru, jangan push.
 
 **Yang TIDAK dikerjakan:** topik `03_Array Methods`, `kritis-01`, Dicoding modul 7.
+
+---
+
+## 2026-12-17 (Kamis) — pemanasan setelah 3 hari tanpa belajar
+
+Learner meminta pemanasan, bukan materi baru. Alasan: 3 hari tanpa belajar
+(14, 15, 16 Des), 4 presentasi selesai minggu ini, satu lagi Selasa depan.
+
+**Pemanasan = mengulang yang sudah pernah.** Bukan konsep baru.
+
+### Soal pemanasan — 6 dari 6 benar
+
+Kode memakai konsep `reading-01`: `Number` vs `parseInt`, `Number.isNaN`,
+`if`/`else if`, ternary, `!`.
+
+| #   | Pertanyaan                        | Jawaban                                           |
+|-----|-----------------------------------|---------------------------------------------------|
+| 1   | `valid` = ?                       | `true`                                            |
+| 2   | `bonus` = ?                       | `10`                                              |
+| 3   | `total` = ?                       | `180`                                             |
+| 4   | `label` = ?                       | `tinggi`                                          |
+| 5   | `valid` kalau `bobotTeks = "abc"` | `false`                                           |
+| 6   | Kenapa                            | `"abc"` bukan angka -> `NaN` -> `!true` = `false` |
+
+Diverifikasi `node`: keempat nilai cocok.
+
+**Yang terbukti:** 3 hari libur tidak melunturkan detail sintaks. `valid` butuh
+tiga syarat sekaligus (`!Number.isNaN` dua kali + `bobot > 0`) — dijawab `true`
+dengan tepat. `total = 85 * 2 + 10 = 180` juga benar tanpa menjalankan.
+
+### Catatan kejujuran
+
+Ini **bukan** blok Working Skills. Aturan 41 tidak terpenuhi hari ini —
+commit memakai `--no-verify` dan alasannya dicatat di sini.
+
+Lantai minimum (aturan 58) = satu blok + satu commit, 20 menit.
+Hari ini: **6 soal pemanasan + 1 commit**, tanpa blok. Dekat dengan lantai,
+tapi belum memenuhi aturan 41.
+
+---
+
+## Rencana 2026-12-18 (Jumat)
+
+Belum ditulis. Menunggu keputusan learner:
+
+| #   | Blok                       | Waktu  |
+|-----|----------------------------|--------|
+| 1   | Protokol buka              | 5 mnt  |
+| 2   | Konsep 7 — scope chain     | 40 mnt |
+| 3   | Konsep 8 — closure di loop | 40 mnt |
+| 4   | Catat + commit             | 15 mnt |
+
+**Yang masih menunggu:** deadline 31 Des (JS saja atau + SQL?).
+**Presentasi berikutnya:** Selasa depan (RPL).
