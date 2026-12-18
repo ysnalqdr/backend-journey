@@ -26,48 +26,48 @@ bukan di kepala.
 
 ## Fase 1 — JavaScript (hari 1-40)
 
-| Hari | Tanggal | Modul           | Hasil | Catatan                                         |
-|------|---------|-----------------|-------|-------------------------------------------------|
-| 1    | 23 Nov  | 4.1-4.3         | mulai | modul 1-3 selesai sebelum jadwal                |
-| 2    | 24 Nov  | 4.4             | lulus | parameter dan argument                          |
-| 3    | 24 Nov  | 4.5             | lulus | return value, baca dua kali                     |
-| 4    | 24 Nov  | 4.6-4.7         | lulus | function expression, arrow                      |
-| 5    | 24 Nov  | 4.8-4.11        | lulus | rangkuman + kuis                                |
-| 6    | 24 Nov  | 5.1             | lulus | object                                          |
-| 7    | 5 Des   | 5.2             | lulus | array, push, splice, shift, pop                 |
-| 8    | 5 Des   | 5.3-5.4         | lulus | map dan set                                     |
-| 9    | 5 Des   | 5.5-5.7         | lulus | spread dan rest operator                        |
-| 10   | 5 Des   | 5.8-5.10        | lulus | kuis coding + kuis modul, 100%                  |
-| 11   | 10 Des  | 6.1-6.3         | lulus | flow control, conditional, loop                 |
-| 12   | 10 Des  | 6.4-6.5         | lulus | error handling: try, catch, finally             |
-| 13   | 10 Des  | 6.6-6.9         | lulus | rangkuman + kuis, 9/9 materi                    |
-| 14   | 10 Des  | 7.1-7.2         | mulai | modularisasi, import                            |
-| 15   | 18 Des  | 7.3-7.6         | lulus | export, module, ESM di Node dan browser         |
-| 16   | 18 Des  | 7.7-7.10        | lulus | rangkuman + kuis coding + kuis modul, 10/10     |
-| 17   | 18 Des  | 8.1-8.2         | mulai | paradigma pemrograman, paradigma berbasis objek |
-| 18   |         | 9.3             |       |                                                 |
-| 19   |         | 9.4             |       |                                                 |
-| 20   |         | 9.5             |       |                                                 |
-| 21   |         | 9.6-9.9         |       |                                                 |
-| 22   |         | 10.1-10.2       |       |                                                 |
-| 23   |         | 10.3-10.4       |       |                                                 |
-| 24   |         | 10.5-10.6       |       |                                                 |
-| 25   |         | 10.7            |       |                                                 |
-| 26   |         | 10.8            |       |                                                 |
-| 27   |         | 10.9-10.12      |       |                                                 |
-| 28   |         | 11.1-11.2       |       |                                                 |
-| 29   |         | 11.3-11.4       |       |                                                 |
-| 30   |         | 11.5-11.6       |       |                                                 |
-| 31   |         | 11.7-11.9       |       |                                                 |
-| 32   |         | 11.10           |       |                                                 |
-| 33   |         | 11.11-11.13     |       |                                                 |
-| 34   |         | 8.1-8.3         |       |                                                 |
-| 35   |         | 8.4-8.6         |       |                                                 |
-| 36   |         | 8.7-8.11        |       |                                                 |
-| 37   |         | 12.1            |       |                                                 |
-| 38   |         | 12.2 ujian      |       |                                                 |
-| 39   |         | 13.1 submission |       |                                                 |
-| 40   |         | cadangan        |       |                                                 |
+| Hari | Tanggal | Modul           | Hasil | Catatan                                               |
+|------|---------|-----------------|-------|-------------------------------------------------------|
+| 1    | 23 Nov  | 4.1-4.3         | mulai | modul 1-3 selesai sebelum jadwal                      |
+| 2    | 24 Nov  | 4.4             | lulus | parameter dan argument                                |
+| 3    | 24 Nov  | 4.5             | lulus | return value, baca dua kali                           |
+| 4    | 24 Nov  | 4.6-4.7         | lulus | function expression, arrow                            |
+| 5    | 24 Nov  | 4.8-4.11        | lulus | rangkuman + kuis                                      |
+| 6    | 24 Nov  | 5.1             | lulus | object                                                |
+| 7    | 5 Des   | 5.2             | lulus | array, push, splice, shift, pop                       |
+| 8    | 5 Des   | 5.3-5.4         | lulus | map dan set                                           |
+| 9    | 5 Des   | 5.5-5.7         | lulus | spread dan rest operator                              |
+| 10   | 5 Des   | 5.8-5.10        | lulus | kuis coding + kuis modul, 100%                        |
+| 11   | 10 Des  | 6.1-6.3         | lulus | flow control, conditional, loop                       |
+| 12   | 10 Des  | 6.4-6.5         | lulus | error handling: try, catch, finally                   |
+| 13   | 10 Des  | 6.6-6.9         | lulus | rangkuman + kuis, 9/9 materi                          |
+| 14   | 10 Des  | 7.1-7.2         | mulai | modularisasi, import                                  |
+| 15   | 18 Des  | 7.3-7.6         | lulus | export, module, ESM di Node dan browser               |
+| 16   | 18 Des  | 7.7-7.10        | lulus | rangkuman + kuis coding + kuis modul, 10/10           |
+| 17   | 18 Des  | 8.1-8.3         | lulus | paradigma, berbasis objek, tonggak OOP                |
+| 18   | 18 Des  | 8.4-8.7         | lulus | inheritance, encapsulation, polymorphism, composition |
+| 19   | 18 Des  | 8.8-8.11        | lulus | rangkuman + kuis coding + kuis modul                  |
+| 20   | 18 Des  | 9.1             | mulai | pengantar functional programming                      |
+| 21   |         | 9.2-9.5         |       | functional programming lanjutan                       |
+| 22   |         | 9.6-9.9         |       | rangkuman + kuis functional programming               |
+| 23   |         | 10.3-10.4       |       |                                                       |
+| 24   |         | 10.5-10.6       |       |                                                       |
+| 25   |         | 10.7            |       |                                                       |
+| 26   |         | 10.8            |       |                                                       |
+| 27   |         | 10.9-10.12      |       |                                                       |
+| 28   |         | 11.1-11.2       |       |                                                       |
+| 29   |         | 11.3-11.4       |       |                                                       |
+| 30   |         | 11.5-11.6       |       |                                                       |
+| 31   |         | 11.7-11.9       |       |                                                       |
+| 32   |         | 11.10           |       |                                                       |
+| 33   |         | 11.11-11.13     |       |                                                       |
+| 34   |         | 8.1-8.3         |       |                                                       |
+| 35   |         | 8.4-8.6         |       |                                                       |
+| 36   |         | 8.7-8.11        |       |                                                       |
+| 37   |         | 12.1            |       |                                                       |
+| 38   |         | 12.2 ujian      |       |                                                       |
+| 39   |         | 13.1 submission |       |                                                       |
+| 40   |         | cadangan        |       |                                                       |
 
 **Modul 5 selesai 2026-12-05.** Kuis modul butuh 7 percobaan:
 68% (tidak lulus), lalu 75, 87, 75, 81, 81, dan akhirnya **100%**.
@@ -187,3 +187,121 @@ Materi yang akan datang:
 **Java + Spring Boot**, dan Java adalah bahasa OOP. Materi ini akan terpakai
 langsung di sana. Ditambah lagi: `docs-01` dan konsep 7-8 topik 2 (scope chain,
 closure) adalah fondasi untuk memahami `this` dan method di OOP.
+
+**Modul 8 selesai 2026-12-18.** Sebelas materi (8.1-8.11) dalam satu sesi.
+Modul 9 dimulai hari yang sama: 9.1 selesai.
+
+**Progres materi: 75 dari 111 (68%).** Naik dari 64 (58%) pada 18 Desember pagi.
+
+### Modul 8 — Menyelami Dunia OOP
+
+| Materi   | Isi                                                |
+|----------|----------------------------------------------------|
+| 8.1-8.3  | paradigma pemrograman, berbasis objek, tonggak OOP |
+| 8.4      | **Inheritance**                                    |
+| 8.5      | **Encapsulation**                                  |
+| 8.6      | **Polymorphism** + overriding                      |
+| 8.7      | **Object Composition** (`Object.assign`)           |
+| 8.8-8.10 | rangkuman + kuis coding + kuis modul               |
+
+**Yang dicatat learner:** constructor function, ES6 class, tiga pilar OOP,
+overriding (constructor dan method), dan object composition sebagai pengganti
+pewarisan yang rumit.
+
+**Kenapa modul ini penting:** fase 2 Backend Journey memakai Java + Spring Boot —
+bahasa OOP. Tiga pilar di sini akan muncul terus di Java.
+
+### Modul 9 — Functional Programming (dimulai)
+
+| Materi  | Isi                                      |
+|---------|------------------------------------------|
+| 9.1     | pengantar functional programming         |
+| 9.2     | berkenalan dengan functional programming |
+| 9.3     | **pure function**                        |
+| 9.4     | **high-order function**                  |
+| 9.5     | **recursive**                            |
+| 9.6     | **immutability**                         |
+| 9.7-9.9 | rangkuman + kuis                         |
+
+**Catatan:** 9.3 pure function sudah pernah dibahas di Backend Journey
+(EXPLAIN 11 Desember: pure vs impure). Itu akan mempercepat modul ini.
+
+### Aturan penting — materi Dicoding tidak boleh dipublikasikan
+
+Learner menegaskan:
+
+> *"ingat dicoding tidak memperbolehkan isi latihan atau materinya dipublikasikan"*
+
+**Yang ditulis di repo ini hanya progres, bukan isi materi.** Semua catatan
+tentang modul 8 di atas adalah ringkasan satu baris — bukan salinan materi.
+
+**Yang harus dihindari:**
+- Menyalin teks materi Dicoding ke file repo
+- Menyalin soal kuis ke repo
+- Menyimpan isi materi di `Catatan.md` atau `Experiment/`
+
+**Yang boleh:**
+- Mencatat bahwa modul X selesai
+- Mencatat tanggal dan hasil kuis
+- Menulis pemahaman sendiri dengan kalimat sendiri (bukan salinan)
+
+**Modul 8 selesai 2026-12-18.** Sebelas materi (8.1-8.11) dalam satu sesi.
+Modul 9 dimulai hari yang sama: pengantar + 9.1.
+
+**Progres materi: 75 dari 111 (68%).** Naik dari 64 (58%) pagi ini.
+
+### Modul 8 — Menyelami Dunia OOP (11/11)
+
+| Materi   | Isi                                                |
+|----------|----------------------------------------------------|
+| 8.1-8.3  | paradigma pemrograman, berbasis objek, tonggak OOP |
+| 8.4      | Inheritance                                        |
+| 8.5      | Encapsulation                                      |
+| 8.6      | Polymorphism                                       |
+| 8.7      | Object Composition                                 |
+| 8.8-8.10 | rangkuman, kuis coding, kuis modul                 |
+
+### Modul 9 — Functional Programming (dimulai)
+
+| Materi  | Isi                               |
+|---------|-----------------------------------|
+| 9.1-9.2 | pengantar, berkenalan dengan FP   |
+| 9.3     | **Pure Function** — fungsi sejati |
+| 9.4     | High-Order Function               |
+| 9.5     | Recursive                         |
+| 9.6     | Immutability                      |
+| 9.7-9.9 | rangkuman + kuis                  |
+
+**Catatan:** materi 9.3 `Pure Function` adalah **materi yang sama** dengan yang
+dipelajari di `EXPLAIN` topik 2 (`tarikC` vs `tarikA`). Learner sudah punya dasarnya.
+
+---
+
+## PERINGATAN — materi Dicoding disalin ke repo
+
+Learner menyatakan:
+
+> *"dicoding tidak memperbolehkan isi latihan atau materinya dipublikasikan"*
+
+**Repo ini publik** (`github.com/ysnalqdr/backend-journey`). Dua hal perlu diperiksa:
+
+| #   | Yang ada                                           | Status                |
+|-----|----------------------------------------------------|-----------------------|
+| 1   | `KuisV1.js` — soal kuis Dicoding, **sudah di git** | **perlu diputuskan**  |
+| 2   | Materi Dicoding yang disalin untuk latihan         | **jangan masuk repo** |
+
+`KuisV1.js` masuk lewat commit `0b04599` (5 Des). Isinya: soal kuis "addEmployee"
+beserta jawaban learner.
+
+**Pilihan:**
+
+| #   | Cara                                                                                     |
+|-----|------------------------------------------------------------------------------------------|
+| A   | Tambah ke `.gitignore`, `git rm --cached` — file tetap di disk, keluar dari riwayat baru |
+| B   | Biarkan — hanya 1 file, dan sudah publik sejak 5 Des                                     |
+| C   | Hapus dari riwayat (`git filter-repo`) — paling bersih, tapi mengubah semua hash         |
+
+**Rekomendasi: A.** Cukup cepat, dan mencegah yang berikutnya.
+
+**Untuk materi yang kamu salin:** simpan di luar repo, atau di folder yang
+di-`.gitignore`. Jangan di `Course/Dicoding/`.
