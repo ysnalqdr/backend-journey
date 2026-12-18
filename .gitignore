@@ -32,3 +32,7 @@ __pycache__/
 # Data
 *.sqlite
 *.db
+
+# Materi Dicoding — jangan dipublikasikan
+Course/Dicoding/materi/
+Course/Dicoding/*Kuis*
