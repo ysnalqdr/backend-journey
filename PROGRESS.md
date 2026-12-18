@@ -25,8 +25,9 @@ Minggu 1 dari 12. Empat topik di minggu ini:
 |-----|----------------------|------------------------------|
 | 1   | Js Basic             | selesai, Day 1-7             |
 | 2   | Function Scope       | **selesai**, 6 dari 6 konsep |
-| 3   | Array Methods        | belum                        |
-| 4   | Object Destructuring | belum                        |
+| 3   | Object Oriented      | belum — baru 2026-12-18      |
+| 4   | Array Methods        | belum                        |
+| 5   | Object Destructuring | belum                        |
 
 ---
 
@@ -70,8 +71,8 @@ Belum ada layanan HTTP, database, atau test. Itu jadwal minggu 6-12.
 
 ## Batas waktu per topik
 
-Phase 1 harus selesai 31 Januari 2027. Sisa 10 topik dalam 55 hari.
-Artinya **5-6 hari per topik**. Topik yang lewat batas diparkir menurut
+Phase 1 harus selesai 31 Januari 2027. Sisa 11 topik dalam 44 hari.
+Artinya **4 hari per topik**. Topik yang lewat batas diparkir menurut
 ATURAN.md #17b, bukan diperpanjang.
 
 Tanpa batas ini, 10 topik x 2 minggu = 20 minggu, dan Phase 1 baru
@@ -83,10 +84,10 @@ selesai April.
 
 | Minggu | Target                                     |
 |--------|--------------------------------------------|
-| 1      | Function Scope tuntas, 4 re-check dilunasi |
+| 1      | Function Scope tuntas, Object Oriented     |
 | 2      | Array Methods                              |
 | 3      | Object Destructuring                       |
 | 4      | Async Await, mulai HTTP                    |
 
 Karya portofolio bukan program CLI. Karya pertama adalah API, dibuat
-setelah topik 08, lalu dinaikkan ke PostgreSQL setelah topik 09-12.
+setelah topik 09, lalu dinaikkan ke PostgreSQL setelah topik 10-13.

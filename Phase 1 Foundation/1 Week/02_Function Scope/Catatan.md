@@ -510,8 +510,8 @@ walau enam konsep pertama sudah lulus.
 | Bagian MDN                 | Verdict    | Alasan                                     |
 |----------------------------|------------|--------------------------------------------|
 | Closure scope chain        | **WAJIB**  | fondasi konsep 5 dan 6                     |
-| Creating closures in loops | **WAJIB**  | bug klasik, dan muncul di `05_Async Await` |
-| Practical closures         | NANTI      | lebih baik dipelajari di `08_Express Api`  |
+| Creating closures in loops | **WAJIB**  | bug klasik, dan muncul di `06_Async Await` |
+| Practical closures         | NANTI      | lebih baik dipelajari di `09_Express Api`  |
 | Emulating private methods  | NANTI      | Java punya enkapsulasi bawaan, fase 2      |
 | Performance considerations | **LEWATI** | tidak relevan di 798 baris kode            |
 
@@ -534,7 +534,7 @@ JavaScript mencarinya ke mana? Dan kenapa hasilnya `ReferenceError`, bukan `unde
 ### Konsep 8 — closure di dalam loop
 
 **Kenapa wajib:** ini bug klasik JavaScript, hampir pasti ditanya saat interview,
-dan **muncul persis di topik `05_Async Await`** yang akan datang.
+dan **muncul persis di topik `06_Async Await`** yang akan datang.
 
 ```javascript
 for (var i = 0; i < 3; i++) {

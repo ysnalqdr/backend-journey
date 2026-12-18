@@ -580,18 +580,19 @@ Fase mengikuti PLAN.md §2 (5 fase). README sebelumnya memakai 4 fase dan bentro
 
 | Week | Topic                | Done                     |
 |------|----------------------|--------------------------|
-| 01   | Js Basic             | in progress (day 3 of 5) |
-| 02   | Function Scope       | [ ]                      |
-| 03   | Array Methods        | [ ]                      |
-| 04   | Object Destructuring | [ ]                      |
-| 05   | Async Await          | [ ]                      |
-| 06   | Http Fundamental     | [ ]                      |
-| 07   | Nodejs Basics        | [ ]                      |
-| 08   | Express Api          | [ ]                      |
-| 09   | Sql Crud             | [ ]                      |
-| 10   | Sql Query            | [ ]                      |
-| 11   | Sql Join             | [ ]                      |
-| 12   | Database Design      | [ ]                      |
+| 01   | Js Basic             | selesai                  |
+| 02   | Function Scope       | 6 dari 8 konsep          |
+| 03   | Object Oriented      | [ ]  (baru 2026-12-18)   |
+| 04   | Array Methods        | [ ]                      |
+| 05   | Object Destructuring | [ ]                      |
+| 06   | Async Await          | [ ]                      |
+| 07   | Http Fundamental     | [ ]                      |
+| 08   | Nodejs Basics        | [ ]  (+ modularisasi)    |
+| 09   | Express Api          | [ ]                      |
+| 10   | Sql Crud             | [ ]                      |
+| 11   | Sql Query            | [ ]                      |
+| 12   | Sql Join             | [ ]                      |
+| 13   | Database Design      | [ ]                      |
 
 ### Phase 2 Second Language - 1 Feb to 25 Apr 2027 (minggu 13-24)
 
@@ -793,3 +794,23 @@ artinya pintunya dipersempit supaya isinya tetap bisa dibaca dan diingat.
 | Menjawab "yang seharusnya"     | 2×     | **belum** — tunggu sekali lagi |
 
 Baris terakhir itu contoh aturan yang **belum** naik. Benar, tapi baru 2 kali.
+
+### Perubahan 2026-12-18 — OOP masuk, 13 topik
+
+| Perubahan | Alasan |
+|---|---|
+| **03 Object Oriented** ditambahkan | OOP lebih awal; materi baru selesai di Dicoding modul 8 |
+| Semua nomor 03-12 bergeser | OOP jadi topik 03 |
+| **Modularisasi** masuk ke `08_Nodejs Basics` | `import`/`export` baru terpakai di Node.js |
+
+**Kenapa OOP dua kali:**
+
+| Kapan | Bentuk |
+|---|---|
+| Phase 1 topik 03 (JS) | class, constructor, `this`, encapsulation |
+| Phase 2 (Java) | tingkat lanjut: abstract, interface, inheritance |
+
+Sesuai permintaan learner: *"mulai dari awal dan tingkat lanjut"*.
+
+**Batas waktu:** Phase 1 sekarang 13 topik dalam 44 hari (18 Des - 31 Jan)
+= **3,4 hari per topik**.

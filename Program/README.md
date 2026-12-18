@@ -71,7 +71,7 @@ Data disimpan di `Program/data.json`.
 | #   | Ide                                | Butuh materi       |
 |-----|------------------------------------|--------------------|
 | 2   | Pencatat kebiasaan (habit tracker) | sudah cukup        |
-| 3   | Pembaca file CSV sederhana         | `03_Array Methods` |
+| 3   | Pembaca file CSV sederhana         | `04_Array Methods` |
 | 4   | API kecil dengan Express           | minggu 2           |
 
 Program berikutnya **tidak** dibuat sebelum materi pendukungnya dipelajari.
