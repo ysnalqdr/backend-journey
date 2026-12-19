@@ -8,23 +8,24 @@
 
 ## Struktur sebenarnya kelas JavaScript
 
-| Modul  | Nama                                           | Item | Status  |
-|--------|------------------------------------------------|------|---------|
-| 1      | Berkenalan dengan JavaScript                   | —    | selesai |
-| 2      | —                                              | —    | selesai |
-| 3      | —                                              | —    | selesai |
-| **4**  | Bermain dengan Function                        | 11   | belum   |
-| **5**  | Bukan Sembarang Data (object, array, map, set) | 10   | belum   |
-| **6**  | Sang Pengatur Program (flow, error handling)   | 9    | belum   |
-| **7**  | Modularisasi Harmonis (import/export)          | 10   | belum   |
-| **8**  | Menyelami Dunia OOP                            | 11   | belum   |
-| **9**  | Functional Programming                         | 9    | belum   |
-| **10** | Asynchronous Process                           | 12   | belum   |
-| **11** | Code Quality (TypeScript, testing)             | 13   | belum   |
-| **12** | Penutup + Ujian Akhir                          | 2    | belum   |
-| **13** | Submission                                     | 1    | belum   |
+| Modul  | Nama                                           | Item | Status      |
+|--------|------------------------------------------------|------|-------------|
+| 1      | Berkenalan dengan JavaScript                   | —    | selesai     |
+| 2      | —                                              | —    | selesai     |
+| 3      | —                                              | —    | selesai     |
+| **4**  | Bermain dengan Function                        | 11   | selesai     |
+| **5**  | Bukan Sembarang Data (object, array, map, set) | 10   | selesai     |
+| **6**  | Sang Pengatur Program (flow, error handling)   | 9    | selesai     |
+| **7**  | Modularisasi Harmonis (import/export)          | 10   | selesai     |
+| **8**  | Menyelami Dunia OOP                            | 11   | selesai     |
+| **9**  | Functional Programming                         | 9    | 9.1 selesai |
+| **10** | Asynchronous Process                           | 12   | belum       |
+| **11** | Code Quality (TypeScript, testing)             | 13   | belum       |
+| **12** | Penutup + Ujian Akhir                          | 2    | belum       |
+| **13** | Submission                                     | 1    | belum       |
 
-**Sisa 88 item** dari modul 4 sampai 13.
+**Progres: 75 dari 111 item (68%).** Sisa **36 item** di modul 9-13.
+Modul 4-8 selesai 10-18 Desember.
 
 ---
 

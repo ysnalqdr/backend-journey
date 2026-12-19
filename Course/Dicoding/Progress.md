@@ -50,23 +50,23 @@ bukan di kepala.
 | 20   | 18 Des  | 9.1             | mulai | pengantar functional programming                      |
 | 21   |         | 9.2-9.5         |       | functional programming lanjutan                       |
 | 22   |         | 9.6-9.9         |       | rangkuman + kuis functional programming               |
-| 23   |         | 10.3-10.4       |       |                                                       |
-| 24   |         | 10.5-10.6       |       |                                                       |
-| 25   |         | 10.7            |       |                                                       |
-| 26   |         | 10.8            |       |                                                       |
-| 27   |         | 10.9-10.12      |       |                                                       |
-| 28   |         | 11.1-11.2       |       |                                                       |
-| 29   |         | 11.3-11.4       |       |                                                       |
-| 30   |         | 11.5-11.6       |       |                                                       |
-| 31   |         | 11.7-11.9       |       |                                                       |
-| 32   |         | 11.10           |       |                                                       |
-| 33   |         | 11.11-11.13     |       |                                                       |
-| 34   |         | 8.1-8.3         |       |                                                       |
-| 35   |         | 8.4-8.6         |       |                                                       |
-| 36   |         | 8.7-8.11        |       |                                                       |
-| 37   |         | 12.1            |       |                                                       |
-| 38   |         | 12.2 ujian      |       |                                                       |
-| 39   |         | 13.1 submission |       |                                                       |
+| 23   |         | 10.1-10.2       |       |                                                       |
+| 24   |         | 10.3-10.4       |       |                                                       |
+| 25   |         | 10.5-10.6       |       |                                                       |
+| 26   |         | 10.7            |       |                                                       |
+| 27   |         | 10.8            |       |                                                       |
+| 28   |         | 10.9-10.12      |       |                                                       |
+| 29   |         | 11.1-11.2       |       |                                                       |
+| 30   |         | 11.3-11.4       |       |                                                       |
+| 31   |         | 11.5-11.6       |       |                                                       |
+| 32   |         | 11.7-11.9       |       |                                                       |
+| 33   |         | 11.10           |       |                                                       |
+| 34   |         | 11.11-11.13     |       |                                                       |
+| 35   |         | 12.1            |       |                                                       |
+| 36   |         | 12.2 ujian      |       |                                                       |
+| 37   |         | 13.1 submission |       |                                                       |
+| 38   |         | cadangan        |       |                                                       |
+| 39   |         | cadangan        |       |                                                       |
 | 40   |         | cadangan        |       |                                                       |
 
 **Modul 5 selesai 2026-12-05.** Kuis modul butuh 7 percobaan:
@@ -305,3 +305,21 @@ beserta jawaban learner.
 
 **Untuk materi yang kamu salin:** simpan di luar repo, atau di folder yang
 di-`.gitignore`. Jangan di `Course/Dicoding/`.
+
+---
+
+## 2026-12-19 (Sabtu) — hari libur, keluarga
+
+Learner tidak belajar. Waktu dihabiskan bersama keluarga.
+
+> *"aku senang walapun seperti masih sayu dan resah dengan pembelajaranku"*
+
+**Yang dicatat di sini: perasaan itu wajar, dan bukan tanda kemunduran.**
+Lantai minimum (aturan 58) memang tidak terpenuhi hari ini — dan itu boleh.
+
+### Baris jadwal yang basi diperbaiki
+
+Tabel hari 21-40 masih mencantumkan `8.1-8.11` (modul 8) padahal modul 8 sudah
+selesai 18 Desember. `10.1-10.2` juga hilang. Diperbaiki.
+
+**Progres tetap: 75 dari 111 (68%).**
