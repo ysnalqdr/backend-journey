@@ -211,20 +211,10 @@ pewarisan yang rumit.
 **Kenapa modul ini penting:** fase 2 Backend Journey memakai Java + Spring Boot —
 bahasa OOP. Tiga pilar di sini akan muncul terus di Java.
 
-### Modul 9 — Functional Programming (dimulai)
+### Modul 9 — Functional Programming (selesai)
 
-| Materi  | Isi                                      |
-|---------|------------------------------------------|
-| 9.1     | pengantar functional programming         |
-| 9.2     | berkenalan dengan functional programming |
-| 9.3     | **pure function**                        |
-| 9.4     | **high-order function**                  |
-| 9.5     | **recursive**                            |
-| 9.6     | **immutability**                         |
-| 9.7-9.9 | rangkuman + kuis                         |
-
-**Catatan:** 9.3 pure function sudah pernah dibahas di Backend Journey
-(EXPLAIN 11 Desember: pure vs impure). Itu akan mempercepat modul ini.
+**Poin:** cara menulis fungsi yang tidak mengubah data luar.
+**Lanjut di Journey:** `04_Array Methods`.
 
 ### Aturan penting — materi course tidak boleh dipublikasikan
 
