@@ -48,15 +48,15 @@ bukan di kepala.
 | 18   | 18 Des  | 8.4-8.7         | lulus | inheritance, encapsulation, polymorphism, composition |
 | 19   | 18 Des  | 8.8-8.11        | lulus | rangkuman + kuis coding + kuis modul                  |
 | 20   | 18 Des  | 9.1             | mulai | pengantar functional programming                      |
-| 21   |         | 9.2-9.5         |       | functional programming lanjutan                       |
-| 22   |         | 9.6-9.9         |       | rangkuman + kuis functional programming               |
-| 23   |         | 10.1-10.2       |       |                                                       |
-| 24   |         | 10.3-10.4       |       |                                                       |
-| 25   |         | 10.5-10.6       |       |                                                       |
-| 26   |         | 10.7            |       |                                                       |
-| 27   |         | 10.8            |       |                                                       |
-| 28   |         | 10.9-10.12      |       |                                                       |
-| 29   |         | 11.1-11.2       |       |                                                       |
+| 21   | 20 Des  | 9.2-9.5         | lulus | FP: pure, HOF, recursive, immutability                |
+| 22   | 20 Des  | 9.6-9.9         | lulus | rangkuman + kuis, 9/9 materi                          |
+| 23   | 20 Des  | 10.1-10.2       | lulus | async process, simulasi setTimeout                    |
+| 24   | 20 Des  | 10.3-10.4       | lulus | callback, error dengan callback                       |
+| 25   | 20 Des  | 10.5-10.6       | lulus | promise: pending, fulfilled, rejected                 |
+| 26   | 20 Des  | 10.7            | lulus | chaining then, catch                                  |
+| 27   | 20 Des  | 10.8            | lulus | async-await, try-catch                                |
+| 28   | 20 Des  | 10.9-10.12      | lulus | concurrency, Promise.all, allSettled, 12/12           |
+| 29   | 20 Des  | 11.1            | mulai | pengantar code quality                                |
 | 30   |         | 11.3-11.4       |       |                                                       |
 | 31   |         | 11.5-11.6       |       |                                                       |
 | 32   |         | 11.7-11.9       |       |                                                       |
@@ -323,3 +323,32 @@ Tabel hari 21-40 masih mencantumkan `8.1-8.11` (modul 8) padahal modul 8 sudah
 selesai 18 Desember. `10.1-10.2` juga hilang. Diperbaiki.
 
 **Progres tetap: 75 dari 111 (68%).**
+
+---
+
+## 2026-12-20 (Minggu) — modul 9 dan 10 selesai
+
+**Progres: 95 dari 111 (86%).** Sisa **16 item**.
+
+| Modul                    | Status     | Item           |
+|--------------------------|------------|----------------|
+| 9 Functional Programming | selesai    | 9/9            |
+| 10 Asynchronous Process  | selesai    | 12/12          |
+| 11 Code Quality          | **sedang** | 11.1 pengantar |
+| 12 Penutup + Ujian       | belum      | 2              |
+| 13 Submission            | belum      | 1              |
+
+**Yang tersisa:** modul 11 (13 item), modul 12 (2), modul 13 (1).
+
+### Catatan materi
+
+| Materi            | Kaitan dengan Journey                                              |
+|-------------------|--------------------------------------------------------------------|
+| 9.3 Pure Function | sudah pernah di `EXPLAIN` topik 2 — fungsi yang mengubah data luar |
+| 9.4 HOF           | `map`, `filter`, `reduce` — akan dipakai di `04_Array Methods`     |
+| 9.6 Immutability  | mutator (`push`, `sort`, `splice`) vs salinan (`spread`)           |
+| 10.7 chaining     | `then` harus `return` Promise, kalau tidak berhenti                |
+| 10.8 async-await  | `try/catch` — sudah dipelajari 10 Des di modul 6                   |
+| 10.9 Promise.all  | gagal satu = gagal semua; `allSettled` tidak                       |
+
+**Belum ada catatan pemahaman learner untuk modul 9-10** — hanya status selesai.

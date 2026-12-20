@@ -18,14 +18,14 @@
 | **6**  | Sang Pengatur Program (flow, error handling)   | 9    | selesai     |
 | **7**  | Modularisasi Harmonis (import/export)          | 10   | selesai     |
 | **8**  | Menyelami Dunia OOP                            | 11   | selesai     |
-| **9**  | Functional Programming                         | 9    | 9.1 selesai |
-| **10** | Asynchronous Process                           | 12   | belum       |
-| **11** | Code Quality (TypeScript, testing)             | 13   | belum       |
+| **9**  | Functional Programming                         | 9    | selesai     |
+| **10** | Asynchronous Process                           | 12   | selesai     |
+| **11** | Code Quality (TypeScript, testing)             | 13   | 11.1        |
 | **12** | Penutup + Ujian Akhir                          | 2    | belum       |
 | **13** | Submission                                     | 1    | belum       |
 
-**Progres: 75 dari 111 item (68%).** Sisa **36 item** di modul 9-13.
-Modul 4-8 selesai 10-18 Desember.
+**Progres: 95 dari 111 item (86%).** Sisa **16 item** di modul 11-13.
+Modul 4-10 selesai 10-20 Desember.
 
 ---
 
