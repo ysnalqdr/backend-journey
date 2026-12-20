@@ -1,4 +1,4 @@
-# Progress — Dicoding
+# Progress — course
 
 Satu baris per hari. **Isi walau hanya satu modul.**
 
@@ -26,48 +26,48 @@ bukan di kepala.
 
 ## Fase 1 — JavaScript (hari 1-40)
 
-| Hari | Tanggal | Modul           | Hasil | Catatan                                               |
-|------|---------|-----------------|-------|-------------------------------------------------------|
-| 1    | 23 Nov  | 4.1-4.3         | mulai | modul 1-3 selesai sebelum jadwal                      |
-| 2    | 24 Nov  | 4.4             | lulus | parameter dan argument                                |
-| 3    | 24 Nov  | 4.5             | lulus | return value, baca dua kali                           |
-| 4    | 24 Nov  | 4.6-4.7         | lulus | function expression, arrow                            |
-| 5    | 24 Nov  | 4.8-4.11        | lulus | rangkuman + kuis                                      |
-| 6    | 24 Nov  | 5.1             | lulus | object                                                |
-| 7    | 5 Des   | 5.2             | lulus | array, push, splice, shift, pop                       |
-| 8    | 5 Des   | 5.3-5.4         | lulus | map dan set                                           |
-| 9    | 5 Des   | 5.5-5.7         | lulus | spread dan rest operator                              |
-| 10   | 5 Des   | 5.8-5.10        | lulus | kuis coding + kuis modul, 100%                        |
-| 11   | 10 Des  | 6.1-6.3         | lulus | flow control, conditional, loop                       |
-| 12   | 10 Des  | 6.4-6.5         | lulus | error handling: try, catch, finally                   |
-| 13   | 10 Des  | 6.6-6.9         | lulus | rangkuman + kuis, 9/9 materi                          |
-| 14   | 10 Des  | 7.1-7.2         | mulai | modularisasi, import                                  |
-| 15   | 18 Des  | 7.3-7.6         | lulus | export, module, ESM di Node dan browser               |
-| 16   | 18 Des  | 7.7-7.10        | lulus | rangkuman + kuis coding + kuis modul, 10/10           |
-| 17   | 18 Des  | 8.1-8.3         | lulus | paradigma, berbasis objek, tonggak OOP                |
-| 18   | 18 Des  | 8.4-8.7         | lulus | inheritance, encapsulation, polymorphism, composition |
-| 19   | 18 Des  | 8.8-8.11        | lulus | rangkuman + kuis coding + kuis modul                  |
-| 20   | 18 Des  | 9.1             | mulai | pengantar functional programming                      |
-| 21   | 20 Des  | 9.2-9.5         | lulus | FP: pure, HOF, recursive, immutability                |
-| 22   | 20 Des  | 9.6-9.9         | lulus | rangkuman + kuis, 9/9 materi                          |
-| 23   | 20 Des  | 10.1-10.2       | lulus | async process, simulasi setTimeout                    |
-| 24   | 20 Des  | 10.3-10.4       | lulus | callback, error dengan callback                       |
-| 25   | 20 Des  | 10.5-10.6       | lulus | promise: pending, fulfilled, rejected                 |
-| 26   | 20 Des  | 10.7            | lulus | chaining then, catch                                  |
-| 27   | 20 Des  | 10.8            | lulus | async-await, try-catch                                |
-| 28   | 20 Des  | 10.9-10.12      | lulus | concurrency, Promise.all, allSettled, 12/12           |
-| 29   | 20 Des  | 11.1            | mulai | pengantar code quality                                |
-| 30   |         | 11.3-11.4       |       |                                                       |
-| 31   |         | 11.5-11.6       |       |                                                       |
-| 32   |         | 11.7-11.9       |       |                                                       |
-| 33   |         | 11.10           |       |                                                       |
-| 34   |         | 11.11-11.13     |       |                                                       |
-| 35   |         | 12.1            |       |                                                       |
-| 36   |         | 12.2 ujian      |       |                                                       |
-| 37   |         | 13.1 submission |       |                                                       |
-| 38   |         | cadangan        |       |                                                       |
-| 39   |         | cadangan        |       |                                                       |
-| 40   |         | cadangan        |       |                                                       |
+| Hari | Tanggal | Modul           | Hasil | Catatan                                     |
+|------|---------|-----------------|-------|---------------------------------------------|
+| 1    | 23 Nov  | 4.1-4.3         | mulai | modul 1-3 selesai sebelum jadwal            |
+| 2    | 24 Nov  | 4.4             | lulus | parameter dan argument                      |
+| 3    | 24 Nov  | 4.5             | lulus | return value, baca dua kali                 |
+| 4    | 24 Nov  | 4.6-4.7         | lulus | function expression, arrow                  |
+| 5    | 24 Nov  | 4.8-4.11        | lulus | rangkuman + kuis                            |
+| 6    | 24 Nov  | 5.1             | lulus | object                                      |
+| 7    | 5 Des   | 5.2             | lulus | array, push, splice, shift, pop             |
+| 8    | 5 Des   | 5.3-5.4         | lulus | map dan set                                 |
+| 9    | 5 Des   | 5.5-5.7         | lulus | spread dan rest operator                    |
+| 10   | 5 Des   | 5.8-5.10        | lulus | kuis coding + kuis modul, 100%              |
+| 11   | 10 Des  | 6.1-6.3         | lulus | flow control, conditional, loop             |
+| 12   | 10 Des  | 6.4-6.5         | lulus | modul 6 bagian 2                            |
+| 13   | 10 Des  | 6.6-6.9         | lulus | rangkuman + kuis, 9/9 materi                |
+| 14   | 10 Des  | 7.1-7.2         | mulai | modularisasi, import                        |
+| 15   | 18 Des  | 7.3-7.6         | lulus | modul 7 bagian 2                            |
+| 16   | 18 Des  | 7.7-7.10        | lulus | rangkuman + kuis coding + kuis modul, 10/10 |
+| 17   | 18 Des  | 8.1-8.3         | lulus | modul 8 bagian 1                            |
+| 18   | 18 Des  | 8.4-8.7         | lulus | modul 8 bagian 2                            |
+| 19   | 18 Des  | 8.8-8.11        | lulus | modul 8 selesai                             |
+| 20   | 18 Des  | 9.1             | mulai | modul 9 mulai                               |
+| 21   | 20 Des  | 9.2-9.5         | lulus | modul 9 bagian 1                            |
+| 22   | 20 Des  | 9.6-9.9         | lulus | modul 9 selesai, 9/9                        |
+| 23   | 20 Des  | 10.1-10.2       | lulus | modul 10 bagian 1                           |
+| 24   | 20 Des  | 10.3-10.4       | lulus | modul 10 bagian 2                           |
+| 25   | 20 Des  | 10.5-10.6       | lulus | modul 10 bagian 3                           |
+| 26   | 20 Des  | 10.7            | lulus | modul 10 bagian 4                           |
+| 27   | 20 Des  | 10.8            | lulus | modul 10 bagian 5                           |
+| 28   | 20 Des  | 10.9-10.12      | lulus | modul 10 selesai, 12/12                     |
+| 29   | 20 Des  | 11.1            | mulai | modul 11 bagian 1                           |
+| 30   |         | 11.3-11.4       |       |                                             |
+| 31   |         | 11.5-11.6       |       |                                             |
+| 32   |         | 11.7-11.9       |       |                                             |
+| 33   |         | 11.10           |       |                                             |
+| 34   |         | 11.11-11.13     |       |                                             |
+| 35   |         | 12.1            |       |                                             |
+| 36   |         | 12.2 ujian      |       |                                             |
+| 37   |         | 13.1 submission |       |                                             |
+| 38   |         | cadangan        |       |                                             |
+| 39   |         | cadangan        |       |                                             |
+| 40   |         | cadangan        |       |                                             |
 
 **Modul 5 selesai 2026-12-05.** Kuis modul butuh 7 percobaan:
 68% (tidak lulus), lalu 75, 87, 75, 81, 81, dan akhirnya **100%**.
@@ -152,7 +152,7 @@ Learner menyatakan sendiri:
 > *"aku juga sempat belajar handling error seperti try, catch dan juga finally tapi
 > ingat sesuai aturan tetap akan belajar di backend journey"*
 
-Artinya: **materi Dicoding tidak memotong kurikulum Journey.** `try/catch` tetap akan
+Artinya: **materi course tidak memotong kurikulum Journey.** `try/catch` tetap akan
 diajarkan di Journey dengan gerbang sendiri. Yang berubah hanya satu hal — sekarang
 `try/catch` **bukan lagi bahan di luar jadwal** untuk keperluan soal.
 
@@ -226,17 +226,17 @@ bahasa OOP. Tiga pilar di sini akan muncul terus di Java.
 **Catatan:** 9.3 pure function sudah pernah dibahas di Backend Journey
 (EXPLAIN 11 Desember: pure vs impure). Itu akan mempercepat modul ini.
 
-### Aturan penting — materi Dicoding tidak boleh dipublikasikan
+### Aturan penting — materi course tidak boleh dipublikasikan
 
 Learner menegaskan:
 
-> *"ingat dicoding tidak memperbolehkan isi latihan atau materinya dipublikasikan"*
+> *"ingat course tidak memperbolehkan isi latihan atau materinya dipublikasikan"*
 
 **Yang ditulis di repo ini hanya progres, bukan isi materi.** Semua catatan
 tentang modul 8 di atas adalah ringkasan satu baris — bukan salinan materi.
 
 **Yang harus dihindari:**
-- Menyalin teks materi Dicoding ke file repo
+- Menyalin teks materi course ke file repo
 - Menyalin soal kuis ke repo
 - Menyimpan isi materi di `Catatan.md` atau `Experiment/`
 
@@ -277,18 +277,18 @@ dipelajari di `EXPLAIN` topik 2 (`tarikC` vs `tarikA`). Learner sudah punya dasa
 
 ---
 
-## PERINGATAN — materi Dicoding disalin ke repo
+## PERINGATAN — materi course disalin ke repo
 
 Learner menyatakan:
 
-> *"dicoding tidak memperbolehkan isi latihan atau materinya dipublikasikan"*
+> *"course tidak memperbolehkan isi latihan atau materinya dipublikasikan"*
 
 **Repo ini publik** (`github.com/ysnalqdr/backend-journey`). Dua hal perlu diperiksa:
 
-| #   | Yang ada                                           | Status                |
-|-----|----------------------------------------------------|-----------------------|
-| 1   | `KuisV1.js` — soal kuis Dicoding, **sudah di git** | **perlu diputuskan**  |
-| 2   | Materi Dicoding yang disalin untuk latihan         | **jangan masuk repo** |
+| #   | Yang ada                                         | Status                |
+|-----|--------------------------------------------------|-----------------------|
+| 1   | `KuisV1.js` — soal kuis course, **sudah di git** | **perlu diputuskan**  |
+| 2   | Materi course yang disalin untuk latihan         | **jangan masuk repo** |
 
 `KuisV1.js` masuk lewat commit `0b04599` (5 Des). Isinya: soal kuis "addEmployee"
 beserta jawaban learner.
@@ -304,7 +304,7 @@ beserta jawaban learner.
 **Rekomendasi: A.** Cukup cepat, dan mencegah yang berikutnya.
 
 **Untuk materi yang kamu salin:** simpan di luar repo, atau di folder yang
-di-`.gitignore`. Jangan di `Course/Dicoding/`.
+di-`.gitignore`. Jangan di `Course/`.
 
 ---
 
@@ -340,15 +340,12 @@ selesai 18 Desember. `10.1-10.2` juga hilang. Diperbaiki.
 
 **Yang tersisa:** modul 11 (13 item), modul 12 (2), modul 13 (1).
 
-### Catatan materi
+### Yang dipelajari, dan lanjutannya di Journey
 
-| Materi            | Kaitan dengan Journey                                              |
-|-------------------|--------------------------------------------------------------------|
-| 9.3 Pure Function | sudah pernah di `EXPLAIN` topik 2 — fungsi yang mengubah data luar |
-| 9.4 HOF           | `map`, `filter`, `reduce` — akan dipakai di `04_Array Methods`     |
-| 9.6 Immutability  | mutator (`push`, `sort`, `splice`) vs salinan (`spread`)           |
-| 10.7 chaining     | `then` harus `return` Promise, kalau tidak berhenti                |
-| 10.8 async-await  | `try/catch` — sudah dipelajari 10 Des di modul 6                   |
-| 10.9 Promise.all  | gagal satu = gagal semua; `allSettled` tidak                       |
+| Modul | Poin                                              | Lanjut di Journey                  |
+|-------|---------------------------------------------------|------------------------------------|
+| 9     | cara menulis fungsi yang tidak mengubah data luar | `04_Array Methods`                 |
+| 10    | cara menangani proses yang tidak ditunggu         | `06_Async Await`                   |
+| 11    | cara menjaga kualitas kode                        | `08_Nodejs Basics` + topik testing |
 
 **Belum ada catatan pemahaman learner untuk modul 9-10** — hanya status selesai.

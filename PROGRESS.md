@@ -82,12 +82,12 @@ selesai April.
 
 ## Empat minggu berikutnya
 
-| Minggu | Target                                     |
-|--------|--------------------------------------------|
-| 1      | Function Scope tuntas, Object Oriented     |
-| 2      | Array Methods                              |
-| 3      | Object Destructuring                       |
-| 4      | Async Await, mulai HTTP                    |
+| Minggu | Target                                 |
+|--------|----------------------------------------|
+| 1      | Function Scope tuntas, Object Oriented |
+| 2      | Array Methods                          |
+| 3      | Object Destructuring                   |
+| 4      | Async Await, mulai HTTP                |
 
 Karya portofolio bukan program CLI. Karya pertama adalah API, dibuat
 setelah topik 09, lalu dinaikkan ke PostgreSQL setelah topik 10-13.

@@ -483,7 +483,7 @@ Bagian di atas menulis file `19_Function Scope.js` dikosongkan karena memakai
 `try/catch`, yang "tidak pernah diajarkan — melanggar README #42/#58".
 
 **Alasan itu sudah tidak berlaku sejak 2026-12-10.** Learner mempelajari
-`try/catch` dan `finally` di Dicoding modul 6.4.
+`try/catch` dan `finally` di course modul 6.4.
 
 |                   | Keputusan                                                              |
 |-------------------|------------------------------------------------------------------------|

@@ -1,4 +1,4 @@
-# Course/Dicoding
+# Course
 
 ## POSISI SEKARANG — 2026-12-20
 
@@ -21,36 +21,34 @@ batas 31 Des juga berlaku.
 
 ---
 
-## Pemetaan Dicoding → Backend Journey — 2026-12-20
+## Pemetaan course → Backend Journey — 2026-12-20
 
 Permintaan learner:
 
-> *"catatan aku ingin tetap belajar juga yang aku pelajari di dicoding di backend
+> *"catatan aku ingin tetap belajar juga yang aku pelajari di course di backend
 > journey nantinya"*
 
-**Artinya: tidak ada modul Dicoding yang dianggap "sudah cukup".** Semua materi
+**Artinya: tidak ada modul course yang dianggap "sudah cukup".** Semua materi
 tetap masuk kurikulum Journey, dengan gerbang enam level.
 
-### Modul 9-11 (baru selesai) → topik Journey
+### Modul 9-11 → topik Journey
 
-| Modul Dicoding    | Isi                         | Topik Journey          |
-|-------------------|-----------------------------|------------------------|
-| 9 Functional Prog | pure, HOF, recursive        | **`04_Array Methods`** |
-| 9 Immutability    | mutator vs spread           | `04_Array Methods`     |
-| 10 Async Process  | callback, promise, async    | **`06_Async Await`**   |
-| 10 Concurrency    | `Promise.all`, `allSettled` | `06_Async Await`       |
-| 11 Type System    | JSDoc, Flow, TypeScript     | **daftar tunggu**      |
-| 11 Style Guide    | linter, code convention     | **`08_Nodejs Basics`** |
-| 11 Testing        | unit test, Node.js, Bun     | **belum ada topik**    |
+| Modul course             | Topik Journey          |
+|--------------------------|------------------------|
+| 9 Functional Programming | **`04_Array Methods`** |
+| 10 Asynchronous Process  | **`06_Async Await`**   |
+| 11 Type System           | daftar tunggu          |
+| 11 Style Guide           | **`08_Nodejs Basics`** |
+| 11 Testing               | **belum ada topik**    |
 
 ### Utang yang muncul dari permintaan ini
 
-| #   | Utang                                         | Kenapa                               |
-|-----|-----------------------------------------------|--------------------------------------|
-| 1   | **Testing belum punya topik Journey**         | modul 11.7-11.10 mengajarkan testing |
-| 2   | **Linter belum punya topik Journey**          | modul 11.6 code convention           |
-| 3   | **`04_Array Methods` harus memuat HOF**       | materi 9.4 dan 9.6                   |
-| 4   | **`06_Async Await` harus memuat Promise.all** | materi 10.9                          |
+| #   | Utang                                         | Kenapa            |
+|-----|-----------------------------------------------|-------------------|
+| 1   | **Testing belum punya topik Journey**         | modul 11.7-11.10  |
+| 2   | **Linter belum punya topik Journey**          | modul 11.6        |
+| 3   | **`04_Array Methods` harus memuat HOF**       | modul 9.4 dan 9.6 |
+| 4   | **`06_Async Await` harus memuat Promise.all** | modul 10.9        |
 
 **Catatan:** `PLAN.md` §11 menaruh TypeScript di daftar tunggu dengan pemicu
 *"ada proyek nyata yang butuh TS"*. Modul 11.4-11.5 hanya **pengenalan** — bukan
@@ -87,7 +85,7 @@ lalu **100%**. Progres materi 44 dari 111 (39%).
 
 ---
 
-Kelas Dicoding dari program **Bangun Negeri (DBN) 2026**, dikerjakan berdampingan
+Kelas course dari program **Bangun Negeri (DBN) 2026**, dikerjakan berdampingan
 dengan Backend Journey.
 
 **Mulai:** 2026-11-24 · **Selesai:** 2027-01-22 · **Total:** 60 hari
@@ -143,13 +141,13 @@ menggantung dihitung sebagai utang.
 
 | Peran               | Sumber                  |
 |---------------------|-------------------------|
-| Input — baca materi | Kelas Dicoding          |
+| Input — baca materi | Kelas course            |
 | Latihan — uji paham | Gerbang Backend Journey |
 | Catatan harian      | `TRAIN_LOG.md` di root  |
 
 **Satu topik, dua bentuk.** Bukan dua kurikulum.
 
-Kuis Dicoding itu **pilihan ganda**. Lulus kuis tidak berarti bisa menulis kode.
+Kuis course itu **pilihan ganda**. Lulus kuis tidak berarti bisa menulis kode.
 Karena itu gerbang Journey tetap wajib.
 
 ---
@@ -158,26 +156,26 @@ Karena itu gerbang Journey tetap wajib.
 
 Keputusan learner:
 
-> *"jangan mengubah kurikulum kita. Jika kita sudah belajar di Dicoding, kurikulum akan
-> tetap kita pelajari walaupun di Dicoding aku juga belajar. Itu akan menjadi bahan
+> *"jangan mengubah kurikulum kita. Jika kita sudah belajar di course, kurikulum akan
+> tetap kita pelajari walaupun di course aku juga belajar. Itu akan menjadi bahan
 > belajarku untuk paham."*
 
 ### Artinya
 
-| Situasi                  | Yang dilakukan                    |
-|--------------------------|-----------------------------------|
-| Dicoding ajarkan topik X | Journey tetap ajarkan, enam level |
-| Topik terasa mudah       | jangan lewati gerbang Journey     |
-| Journey ajarkan topik Y  | Dicoding modul Y boleh dilewati   |
+| Situasi                 | Yang dilakukan                    |
+|-------------------------|-----------------------------------|
+| course ajarkan topik X  | Journey tetap ajarkan, enam level |
+| Topik terasa mudah      | jangan lewati gerbang Journey     |
+| Journey ajarkan topik Y | course modul Y boleh dilewati     |
 
-**Arahnya satu: yang boleh dilewati adalah modul Dicoding, bukan materi Journey.**
+**Arahnya satu: yang boleh dilewati adalah modul course, bukan materi Journey.**
 
 ### Kenapa
 
 | Alasan                  | Penjelasan                           |
 |-------------------------|--------------------------------------|
 | Kuis pilihan ganda      | tidak buktikan bisa menulis kode     |
-| Dicoding tanpa gerbang  | tidak ada VERIFY, EXPLAIN, WRITE     |
+| course tanpa gerbang    | tidak ada VERIFY, EXPLAIN, WRITE     |
 | Pengulangan disengaja   | dua sudut pandang, bukan buang waktu |
 | Journey yang menentukan | target magang, bukan sertifikat      |
 
@@ -185,11 +183,11 @@ Keputusan learner:
 
 | Jangan                                            | Kenapa                               |
 |---------------------------------------------------|--------------------------------------|
-| Hapus konsep Journey karena "sudah di Dicoding"   | Journey punya gerbang                |
-| Tandai lulus karena kuis Dicoding                 | bukti berbeda                        |
+| Hapus konsep Journey karena "sudah di course"     | Journey punya gerbang                |
+| Tandai lulus karena kuis course                   | bukti berbeda                        |
 | Memotong level gerbang jadi 3 karena "sudah tahu" | enam level itu syarat, bukan pilihan |
 
-**Satu-satunya yang boleh dilewati: modul Dicoding yang materinya sudah tuntas di
+**Satu-satunya yang boleh dilewati: modul course yang materinya sudah tuntas di
 Journey.** Bukan sebaliknya.
 
 ---
@@ -200,7 +198,7 @@ Journey.** Bukan sebaliknya.
 |-----|-------------------------------------------------------|------------------------------|
 | 1   | Topik yang sudah dikuasai: lewati modulnya, kuis saja | kelas self-paced             |
 | 2   | Gerbang Journey tetap wajib                           | kuis bukan menulis kode      |
-| 3   | Waktu habis: Dicoding dulu, Journey belakangan        | Dicoding punya tenggat       |
+| 3   | Waktu habis: course dulu, Journey belakangan          | course punya tenggat         |
 | 4   | Gerbang Journey tidak absen lebih dari 2 hari         | tanpa latihan tak menempel   |
 | 5   | Kuis dan ujian akhir wajib dikerjakan                 | tanpa itu tak ada sertifikat |
 | 6   | Satu hari satu baris di `Progress.md`                 | tanpa catatan, urutan hilang |
@@ -211,7 +209,7 @@ Journey.** Bukan sebaliknya.
 
 1. Buka `Progress.md`, lihat hari terakhir yang tercatat.
 2. Buka `Jadwal 60 Hari.md`, cari baris hari berikutnya.
-3. Kerjakan modul Dicoding.
+3. Kerjakan modul course.
 4. Kalau sudah dikuasai, lewati modulnya dan langsung kuis.
 5. Kerjakan gerbang Journey untuk topik yang sama.
 6. Catat satu baris di `Progress.md`.
@@ -221,10 +219,10 @@ Journey.** Bukan sebaliknya.
 
 ## Tanda peringatan
 
-| Tanda                 | Tindakan                                |
-|-----------------------|-----------------------------------------|
-| Tertinggal 3 hari     | pakai Pola A dua hari berturut          |
-| Tertinggal 7 hari     | hentikan Journey 3 hari, kejar Dicoding |
-| Tertinggal 14 hari    | evaluasi: lanjut atau lepas salah satu  |
-| Modul terasa mudah    | lewati, jangan buang waktu              |
-| Modul terasa mustahil | tandai, lanjut, kembali nanti           |
+| Tanda                 | Tindakan                               |
+|-----------------------|----------------------------------------|
+| Tertinggal 3 hari     | pakai Pola A dua hari berturut         |
+| Tertinggal 7 hari     | hentikan Journey 3 hari, kejar course  |
+| Tertinggal 14 hari    | evaluasi: lanjut atau lepas salah satu |
+| Modul terasa mudah    | lewati, jangan buang waktu             |
+| Modul terasa mustahil | tandai, lanjut, kembali nanti          |

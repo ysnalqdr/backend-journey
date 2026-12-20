@@ -369,30 +369,30 @@ konsep 1 belum masuk, konsep 2 (parameter) tidak akan masuk juga.
 
 ---
 
-## Perubahan rencana: Dicoding mulai 24 November
+## Perubahan rencana: course mulai 24 November
 
-Folder `Course/Dicoding/` sudah ada sejak `d581655` dengan jadwal 60 hari.
+Folder `Course/` sudah ada sejak `d581655` dengan jadwal 60 hari.
 Beban: 1 jam 26 menit/hari untuk JS (32 hari), 24 menit/hari untuk SQL (28 hari).
 
 **Dampak:** mulai besok ada dua sumber. Harus diputuskan mana yang jadi input.
 
 | Sumber                   | Peran                                     |
 |--------------------------|-------------------------------------------|
-| **Dicoding**             | input materi (menggantikan video YouTube) |
+| **course**               | input materi (menggantikan video YouTube) |
 | **Gerbang Journey**      | latihan dan uji paham                     |
-| ~~YouTube PZN~~          | **dibatalkan** — duplikat dengan Dicoding |
-| ~~9 pertanyaan ChatGPT~~ | **dibatalkan** — duplikat dengan Dicoding |
+| ~~YouTube PZN~~          | **dibatalkan** — duplikat dengan course   |
+| ~~9 pertanyaan ChatGPT~~ | **dibatalkan** — duplikat dengan course   |
 
-Alasan: Dicoding JS mengajarkan topik yang sama. Menonton video 50 menit untuk
+Alasan: course JS mengajarkan topik yang sama. Menonton video 50 menit untuk
 topik yang diajarkan besok = kerja dua kali untuk satu hasil. Audit 2026-11-19
 sudah memperingatkan soal menambah sumber tanpa menambah hasil.
 
-**Kabar baik:** struktur asli Dicoding ternyata **dimulai dari modul 4 (fungsi)**,
+**Kabar baik:** struktur asli course ternyata **dimulai dari modul 4 (fungsi)**,
 bukan modul 1. Modul 1-3 (variabel, operator, `if`, loop) dilewati karena sudah
 dikuasai. Jadi beban berat langsung di hari pertama — tapi topiknya persis sama
 dengan Day 5 Journey.
 
-**Koreksi 23 Nov malam:** rencana 2026-11-24 semula menulis "Dicoding 4.1-4.5".
+**Koreksi 23 Nov malam:** rencana 2026-11-24 semula menulis "course 4.1-4.5".
 Itu salah — 4.1-4.3 sudah dikerjakan 23 Nov. Besok seharusnya **4.4 + 4.5**
 (parameter dan return value). Sudah diperbaiki di `Rencana/2026-11-24.md`.
 
@@ -400,34 +400,34 @@ Itu salah — 4.1-4.3 sudah dikerjakan 23 Nov. Besok seharusnya **4.4 + 4.5**
 
 ## Rencana 2026-11-24
 
-| #   | Blok                                                        | Waktu  |
-|-----|-------------------------------------------------------------|--------|
-| 1   | Dicoding hari 1: buka kelas, cek modul, kerjakan yang perlu | 40 mnt |
-| 2   | Day 5 konsep 1 — ulang, soal baru                           | 15 mnt |
-| 3   | Day 5 konsep 2-3 (deklarasi, parameter)                     | 40 mnt |
-| 4   | Working Skills `docs-01`                                    | 20 mnt |
-| 5   | Catat di `Course/Dicoding/Progress.md` + commit             | 10 mnt |
+| #   | Blok                                                      | Waktu  |
+|-----|-----------------------------------------------------------|--------|
+| 1   | course hari 1: buka kelas, cek modul, kerjakan yang perlu | 40 mnt |
+| 2   | Day 5 konsep 1 — ulang, soal baru                         | 15 mnt |
+| 3   | Day 5 konsep 2-3 (deklarasi, parameter)                   | 40 mnt |
+| 4   | Working Skills `docs-01`                                  | 20 mnt |
+| 5   | Catat di `Course/Progress.md` + commit                    | 10 mnt |
 
 Total ±2 jam 5 menit.
 
-**Target:** konsep 1-3 lulus, dan Dicoding hari 1 tercatat.
+**Target:** konsep 1-3 lulus, dan course hari 1 tercatat.
 
 **Yang tidak dikerjakan:** video YouTube, 9 pertanyaan ChatGPT. Dibatalkan.
 
 ---
 
-## 2026-11-23 — kerja sistem, drill, dan mulai Dicoding
+## 2026-11-23 — kerja sistem, drill, dan mulai course
 
-| Item                     | Hasil                               |
-|--------------------------|-------------------------------------|
-| Re-check `reading-02`    | lulus setelah 3 percobaan           |
-| `pattern_drill_05`       | **14/15** — dua pola lama pulih     |
-| `review-02`              | selesai                             |
-| Working Skills           | **5 dari 8**                        |
-| Folder `Course/Dicoding` | dibuat, 3 file                      |
-| Jadwal 60 hari           | direvisi sesuai struktur modul asli |
-| Dicoding hari 1          | modul 4.1 dimulai                   |
-| Health check             | 40/41 (98%)                         |
+| Item                  | Hasil                               |
+|-----------------------|-------------------------------------|
+| Re-check `reading-02` | lulus setelah 3 percobaan           |
+| `pattern_drill_05`    | **14/15** — dua pola lama pulih     |
+| `review-02`           | selesai                             |
+| Working Skills        | **5 dari 8**                        |
+| Folder `Course`       | dibuat, 3 file                      |
+| Jadwal 60 hari        | direvisi sesuai struktur modul asli |
+| course hari 1         | modul 4.1 dimulai                   |
+| Health check          | 40/41 (98%)                         |
 
 **Pola yang pulih:** `const` dikira bisa berubah, dan baris di dalam `{ }` dikira
 jalan tiap putaran. Dua-duanya diuji di drill 05 dan dijawab benar.
@@ -435,7 +435,7 @@ jalan tiap putaran. Dua-duanya diuji di drill 05 dan dijawab benar.
 **Pola baru tercatat:** `i !== 1` dibaca sebagai "i sama dengan 2" (P12),
 dan kurung kurawal tidak berpasangan (`SyntaxError: Unexpected end of input`).
 
-**Keputusan:** dua kelas Dicoding dipilih — JavaScript (46 jam) dan SQL (11 jam).
+**Keputusan:** dua kelas course dipilih — JavaScript (46 jam) dan SQL (11 jam).
 Alasan: JS sama dengan materi Journey tapi bersertifikat; SQL dipakai tiap hari
 di backend. AWS dan Python ditolak.
 
@@ -449,8 +449,8 @@ di backend. AWS dan Python ditolak.
 |---------------------|------------------------------------------|
 | Tujuh konsep fungsi | **lulus semua**, dengan 6 koreksi        |
 | Gerbang fungsi      | **belum dimulai** — ditunda ke 25 Nov    |
-| Dicoding            | bab 4 lulus (4.1-4.11), sekarang 5.1     |
-| Dicoding dipause    | learner mau cari materi tambahan sendiri |
+| course              | bab 4 lulus (4.1-4.11), sekarang 5.1     |
+| course dipause      | learner mau cari materi tambahan sendiri |
 | Health check        | 39/41 (95%)                              |
 | Working Skills      | 5 dari 8                                 |
 
@@ -496,7 +496,7 @@ menanyakan "apa yang KELUAR", bukan "apa yang dihitung".
 
 Total ±2 jam 55 menit. **Satu target: gerbang fungsi enam level lulus.**
 
-Dicoding dipause 1-2 hari. Tenggatnya 2027-01-22, jadi masih aman. Kalau lebih
+course dipause 1-2 hari. Tenggatnya 2027-01-22, jadi masih aman. Kalau lebih
 dari 3 hari, ingatkan.
 
 ---
@@ -529,18 +529,18 @@ menanyakan output.
 
 ## Rencana 2026-11-26
 
-| #   | Blok                                           | Waktu  |
-|-----|------------------------------------------------|--------|
-| 1   | Protokol buka                                  | 5 mnt  |
-| 2   | Re-check fungsi (jeda 1 hari)                  | 15 mnt |
-| 3   | Working Skills `memecah-01`                    | 40 mnt |
-| 4   | Dicoding lanjut 5.1 object (kalau learner mau) | 40 mnt |
-| 5   | Catat + commit                                 | 10 mnt |
+| #   | Blok                                         | Waktu  |
+|-----|----------------------------------------------|--------|
+| 1   | Protokol buka                                | 5 mnt  |
+| 2   | Re-check fungsi (jeda 1 hari)                | 15 mnt |
+| 3   | Working Skills `memecah-01`                  | 40 mnt |
+| 4   | course lanjut 5.1 object (kalau learner mau) | 40 mnt |
+| 5   | Catat + commit                               | 10 mnt |
 
 **Target:** re-check fungsi lulus, dan `memecah-01` selesai.
 
-**Catatan:** Day 5 selesai, Day 6 (array) butuh keputusan. Dicoding sekarang di
-5.1 (object) — itu **minggu 4** Journey. Jadi ada pilihan: ikut Dicoding ke object,
+**Catatan:** Day 5 selesai, Day 6 (array) butuh keputusan. course sekarang di
+5.1 (object) — itu **minggu 4** Journey. Jadi ada pilihan: ikut course ke object,
 atau ikut Journey ke array dulu.
 
 ---
@@ -578,7 +578,7 @@ Dan yang lebih parah: `Docs/Learner/KESALAHAN.md` mencatat **60 kesalahan learne
 
 ## 2026-11-26 — kosong
 
-Tidak ada commit, tidak ada blok Working Skills, tidak ada Dicoding.
+Tidak ada commit, tidak ada blok Working Skills, tidak ada course.
 
 **Alasan (aturan #53):** learner sedang banyak tugas lain. Bukan karena sistem
 terlalu berat, bukan karena materi tidak jelas. Satu hari lewat.
@@ -624,7 +624,7 @@ dan menerjemahkan maksudnya.
 | Temuan baru        | hambatan bahasa Inggris di dokumentasi         |
 | `memecah-01`       | **belum** — learner lelah, 2 hari banyak tugas |
 | Commit             | 2                                              |
-| Dicoding           | pause hari ke-2                                |
+| course             | pause hari ke-2                                |
 
 **`--no-verify` dipakai sekali.** Alasannya: tidak ada blok Working Skills yang
 selesai. Re-check bukan blok Working Skills, dan `memecah-01` belum tuntas.
@@ -647,7 +647,7 @@ Hook menolak dengan benar. Ini kekurangan sesi, dicatat apa adanya.
 
 **Target:** `memecah-01` selesai, dan array konsep 1-4 lulus dengan soal.
 
-**Yang tidak dikerjakan:** Dicoding (masih pause), video YouTube.
+**Yang tidak dikerjakan:** course (masih pause), video YouTube.
 
 ---
 
@@ -1345,9 +1345,9 @@ dua re-check yang masing-masing butuh satu artefak.
 
 ---
 
-## 2026-12-05 (malam) — Dicoding modul 5 selesai, kurikulum dikunci
+## 2026-12-05 (malam) — course modul 5 selesai, kurikulum dikunci
 
-Learner menyelesaikan **modul 5** Dicoding di sesi lain:
+Learner menyelesaikan **modul 5** course di sesi lain:
 
 | Hari | Modul                 | Hasil           |
 |------|-----------------------|-----------------|
@@ -1363,20 +1363,20 @@ Progres materi: **44 dari 111 (39%)**.
 
 ## Keputusan learner — kurikulum Journey TIDAK BOLEH DIPOTONG
 
-> *"jangan mengubah kurikulum kita. Jika kita sudah belajar di Dicoding, kurikulum akan
-> tetap kita pelajari walaupun di Dicoding aku juga belajar. Itu akan menjadi bahan
+> *"jangan mengubah kurikulum kita. Jika kita sudah belajar di course, kurikulum akan
+> tetap kita pelajari walaupun di course aku juga belajar. Itu akan menjadi bahan
 > belajarku untuk paham."*
 
 **Artinya:** arah pemotongan hanya satu arah.
 
-| Boleh dilewati                   | Tidak boleh dilewati                      |
-|----------------------------------|-------------------------------------------|
-| modul Dicoding yang sudah tuntas | materi Journey karena "sudah di Dicoding" |
+| Boleh dilewati                 | Tidak boleh dilewati                    |
+|--------------------------------|-----------------------------------------|
+| modul course yang sudah tuntas | materi Journey karena "sudah di course" |
 
-Alasannya: kuis Dicoding itu **pilihan ganda**. Tidak ada VERIFY, EXPLAIN, atau WRITE.
+Alasannya: kuis course itu **pilihan ganda**. Tidak ada VERIFY, EXPLAIN, atau WRITE.
 Lulus kuis tidak membuktikan bisa menulis kode.
 
-Ditulis permanen di `Course/Dicoding/README.md` bagian **"Kurikulum Journey TIDAK BOLEH
+Ditulis permanen di `Course/README.md` bagian **"Kurikulum Journey TIDAK BOLEH
 DIPOTONG"**, dengan tabel "Yang TIDAK boleh terjadi".
 
 ---
@@ -2014,7 +2014,7 @@ Bukan topik baru. Learner minta sendiri memperdalam VERIFY dan EXPLAIN.
 | 5   | Closure: `Docs/06_Closure.md` + 5 soal | 60 mnt |
 | 6   | Blok `docs-01`                         | 30 mnt |
 | 7   | Diskusi analisa diri                   | 45 mnt |
-| 8   | Dicoding                               | 60 mnt |
+| 8   | course                                 | 60 mnt |
 | 9   | Catat + commit                         | 15 mnt |
 
 **±5 jam 50 menit.** Rincian di `Rencana/2026-12-11.md`.
@@ -2023,7 +2023,7 @@ Bukan topik baru. Learner minta sendiri memperdalam VERIFY dan EXPLAIN.
 
 ---
 
-## 2026-12-10 (malam) — Dicoding modul 6 selesai, modul 7 dimulai
+## 2026-12-10 (malam) — course modul 6 selesai, modul 7 dimulai
 
 Dikerjakan di sesi lain, dilaporkan malam ini.
 
@@ -2077,7 +2077,7 @@ Tidak berubah. Rincian di `Rencana/2026-12-11.md`.
 | 5   | Closure: `Docs/06_Closure.md` + 5 soal | 60 mnt |
 | 6   | Blok `docs-01`                         | 30 mnt |
 | 7   | Diskusi analisa diri                   | 45 mnt |
-| 8   | Dicoding modul 7                       | 60 mnt |
+| 8   | course modul 7                         | 60 mnt |
 | 9   | Catat + commit (3 kelompok)            | 20 mnt |
 
 **±5 jam 55 menit**
@@ -2174,7 +2174,7 @@ Diperbaiki → **4 commit**.
 | Commit hari ini      | **4**                         |
 | `docs-01`            | lunas, re-check 2026-12-15    |
 | `Docs/06_Closure.md` | ada                           |
-| Dicoding             | modul 6 selesai, 54/111 (49%) |
+| course               | modul 6 selesai, 54/111 (49%) |
 
 ---
 
@@ -2320,7 +2320,7 @@ Learner menyebutnya *"ketidakkonsistenan"*. Istilah backend-nya: **tidak idempot
 
 **Batas:** nol `.md` baru kecuali `Docs/07` dan `Docs/08`, nol pemeriksaan baru, jangan push.
 
-**Yang TIDAK dikerjakan:** topik `03_Array Methods`, `kritis-01`, Dicoding modul 7.
+**Yang TIDAK dikerjakan:** topik `03_Array Methods`, `kritis-01`, course modul 7.
 
 ---
 

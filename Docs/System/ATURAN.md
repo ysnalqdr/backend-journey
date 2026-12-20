@@ -551,10 +551,9 @@ Audit/
 Rencana/
   YYYY-MM-DD.md
 Course/
-  Dicoding/
-    README.md
-    Jadwal 60 Hari.md
-    Progress.md
+  README.md
+  Jadwal 60 Hari.md
+  Progress.md
 check_system.js
 working_skills.js
 Docs/Reference/BUG_TAXONOMY.md
@@ -799,7 +798,7 @@ Baris terakhir itu contoh aturan yang **belum** naik. Benar, tapi baru 2 kali.
 
 | Perubahan | Alasan |
 |---|---|
-| **03 Object Oriented** ditambahkan | OOP lebih awal; materi baru selesai di Dicoding modul 8 |
+| **03 Object Oriented** ditambahkan | OOP lebih awal; materi baru selesai di course modul 8 |
 | Semua nomor 03-12 bergeser | OOP jadi topik 03 |
 | **Modularisasi** masuk ke `08_Nodejs Basics` | `import`/`export` baru terpakai di Node.js |
 

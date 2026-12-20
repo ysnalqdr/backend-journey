@@ -23,7 +23,7 @@ disatukan dalam satu benda, dan siapa yang boleh mengubahnya diatur.
 
 ## Kenapa topik ini ada
 
-Materi ini **sudah dipelajari di Dicoding modul 8** (11/11 materi, 2026-12-18).
+Materi ini **sudah dipelajari di course modul 8** (11/11 materi, 2026-12-18).
 Topik ini adalah **penguatan**, bukan pengenalan pertama.
 
 Dan ini fondasi untuk **Phase 2 — Java**. Di sana OOP akan diajarkan lagi,
@@ -38,11 +38,11 @@ Dan ini fondasi untuk **Phase 2 — Java**. Di sana OOP akan diajarkan lagi,
 
 ## Yang tidak boleh terjadi
 
-| Larangan | Kenapa |
-|---|---|
-| Menyalin materi Dicoding ke repo | repo publik, Dicoding melarang |
-| Menulis ulang tanpa dipahami | yang penting bisa menjelaskan kenapa |
-| Melompat ke sintaks | OOP itu cara berpikir |
+| Larangan                       | Kenapa                               |
+|--------------------------------|--------------------------------------|
+| Menyalin materi course ke repo | repo publik, course melarang         |
+| Menulis ulang tanpa dipahami   | yang penting bisa menjelaskan kenapa |
+| Melompat ke sintaks            | OOP itu cara berpikir                |
 
 ## Utang
 

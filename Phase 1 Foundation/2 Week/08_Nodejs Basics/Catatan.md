@@ -19,7 +19,7 @@ module, fs, path, process — dan **modularisasi**: `import`/`export`, ESM di No
 
 ## Catatan
 
-Materi modularisasi **sudah dipelajari di Dicoding modul 7** (10/10, 2026-12-18).
+Materi modularisasi **sudah dipelajari di course modul 7** (10/10, 2026-12-18).
 Di sini dia dipakai untuk hal nyata: memecah `Program/` jadi beberapa file.
 
 ## What I built

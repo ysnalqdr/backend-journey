@@ -1,4 +1,4 @@
-# Jadwal 60 Hari — Dicoding JavaScript + SQL
+# Jadwal 60 Hari — course JavaScript + SQL
 
 **Dibuat:** 2026-11-23 · **Revisi:** 2026-11-23 (disesuaikan dengan struktur modul asli)
 
@@ -130,7 +130,7 @@ Fokus: materi yang **langsung terpakai** di backend.
 |-----|-------------------------------------------------------|------------------------------|
 | 1   | Topik yang sudah dikuasai: lewati modulnya, kuis saja | kelas self-paced             |
 | 2   | Gerbang Journey tetap wajib                           | kuis bukan menulis kode      |
-| 3   | Waktu habis: Dicoding dulu, Journey belakangan        | Dicoding punya tenggat       |
+| 3   | Waktu habis: course dulu, Journey belakangan          | course punya tenggat         |
 | 4   | Gerbang Journey tidak absen lebih dari 2 hari         | tanpa latihan tak menempel   |
 | 5   | Kuis dan ujian akhir wajib dikerjakan                 | tanpa itu tak ada sertifikat |
 | 6   | Satu hari satu baris di `Progress.md`                 | tanpa catatan, urutan hilang |
@@ -141,7 +141,7 @@ Fokus: materi yang **langsung terpakai** di backend.
 
 1. Buka `Progress.md`, lihat hari terakhir yang tercatat.
 2. Cari baris hari berikutnya di tabel di atas.
-3. Kerjakan modul Dicoding.
+3. Kerjakan modul course.
 4. Kalau sudah dikuasai, lewati modulnya dan langsung kuis.
 5. Kerjakan gerbang Journey untuk topik yang sama.
 6. Catat satu baris di `Progress.md`.
@@ -155,7 +155,7 @@ Fokus: materi yang **langsung terpakai** di backend.
 
 | Sesi  | Isi                             | Waktu  |
 |-------|---------------------------------|--------|
-| Pagi  | Dicoding — 1 modul              | 45 mnt |
+| Pagi  | course — 1 modul                | 45 mnt |
 | Siang | Gerbang Journey topik yang sama | 45 mnt |
 | Sore  | Working Skills                  | 35 mnt |
 | Malam | SQL + catat + commit            | 40 mnt |
@@ -166,7 +166,7 @@ Fokus: materi yang **langsung terpakai** di backend.
 
 | Sesi  | Isi                             | Waktu  |
 |-------|---------------------------------|--------|
-| Siang | Dicoding — 1 modul              | 40 mnt |
+| Siang | course — 1 modul                | 40 mnt |
 | Sore  | Gerbang Journey topik yang sama | 30 mnt |
 | Malam | Working Skills + commit         | 30 mnt |
 
@@ -174,9 +174,9 @@ Fokus: materi yang **langsung terpakai** di backend.
 
 ### Pola C — hari kerja / lelah
 
-| Sesi  | Isi                                             | Waktu  |
-|-------|-------------------------------------------------|--------|
-| Malam | **Satu** blok: Dicoding **atau** Working Skills | 30 mnt |
+| Sesi  | Isi                                           | Waktu  |
+|-------|-----------------------------------------------|--------|
+| Malam | **Satu** blok: course **atau** Working Skills | 30 mnt |
 
 **Total 30 menit**
 
@@ -184,13 +184,13 @@ Fokus: materi yang **langsung terpakai** di backend.
 
 ## Tanda peringatan
 
-| Tanda                 | Tindakan                                |
-|-----------------------|-----------------------------------------|
-| Tertinggal 3 hari     | pakai Pola A dua hari berturut          |
-| Tertinggal 7 hari     | hentikan Journey 3 hari, kejar Dicoding |
-| Tertinggal 14 hari    | evaluasi: lanjut atau lepas salah satu  |
-| Modul terasa mudah    | lewati, jangan buang waktu              |
-| Modul terasa mustahil | tandai, lanjut, kembali nanti           |
+| Tanda                 | Tindakan                               |
+|-----------------------|----------------------------------------|
+| Tertinggal 3 hari     | pakai Pola A dua hari berturut         |
+| Tertinggal 7 hari     | hentikan Journey 3 hari, kejar course  |
+| Tertinggal 14 hari    | evaluasi: lanjut atau lepas salah satu |
+| Modul terasa mudah    | lewati, jangan buang waktu             |
+| Modul terasa mustahil | tandai, lanjut, kembali nanti          |
 
 ---
 
