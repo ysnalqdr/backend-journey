@@ -1,6 +1,67 @@
 # Course/Dicoding
 
-## POSISI SEKARANG — 2026-12-05
+## POSISI SEKARANG — 2026-12-20
+
+| Item                 | Nilai                                  |
+|----------------------|----------------------------------------|
+| Progres materi       | **95 / 111 (86%)**                     |
+| Modul selesai        | 1-10                                   |
+| **Modul terakhir**   | **10 — Asynchronous Process (12/12)**  |
+| **Modul berikutnya** | **11 — Code Quality (11.1 pengantar)** |
+| Hari jadwal          | 29 dari 40 (fase 1)                    |
+| Kelas kedua (SQL)    | belum dimulai                          |
+| Working Skills       | **10 dari 11**                         |
+| Health check         | **46/52 (88%)**                        |
+
+**Lanjutkan dari:** `Jadwal 60 Hari.md` baris **hari 29** — modul **11.2**.
+Sisa **16 item**: modul 11 (12 item), 12 ujian (2), 13 submission (1).
+
+**Sisa waktu:** tenggat kelas 2027-01-22 — **33 hari**. Perlu dipastikan apakah
+batas 31 Des juga berlaku.
+
+---
+
+## Pemetaan Dicoding → Backend Journey — 2026-12-20
+
+Permintaan learner:
+
+> *"catatan aku ingin tetap belajar juga yang aku pelajari di dicoding di backend
+> journey nantinya"*
+
+**Artinya: tidak ada modul Dicoding yang dianggap "sudah cukup".** Semua materi
+tetap masuk kurikulum Journey, dengan gerbang enam level.
+
+### Modul 9-11 (baru selesai) → topik Journey
+
+| Modul Dicoding    | Isi                         | Topik Journey          |
+|-------------------|-----------------------------|------------------------|
+| 9 Functional Prog | pure, HOF, recursive        | **`04_Array Methods`** |
+| 9 Immutability    | mutator vs spread           | `04_Array Methods`     |
+| 10 Async Process  | callback, promise, async    | **`06_Async Await`**   |
+| 10 Concurrency    | `Promise.all`, `allSettled` | `06_Async Await`       |
+| 11 Type System    | JSDoc, Flow, TypeScript     | **daftar tunggu**      |
+| 11 Style Guide    | linter, code convention     | **`08_Nodejs Basics`** |
+| 11 Testing        | unit test, Node.js, Bun     | **belum ada topik**    |
+
+### Utang yang muncul dari permintaan ini
+
+| #   | Utang                                         | Kenapa                               |
+|-----|-----------------------------------------------|--------------------------------------|
+| 1   | **Testing belum punya topik Journey**         | modul 11.7-11.10 mengajarkan testing |
+| 2   | **Linter belum punya topik Journey**          | modul 11.6 code convention           |
+| 3   | **`04_Array Methods` harus memuat HOF**       | materi 9.4 dan 9.6                   |
+| 4   | **`06_Async Await` harus memuat Promise.all** | materi 10.9                          |
+
+**Catatan:** `PLAN.md` §11 menaruh TypeScript di daftar tunggu dengan pemicu
+*"ada proyek nyata yang butuh TS"*. Modul 11.4-11.5 hanya **pengenalan** — bukan
+mengubah keputusan itu.
+
+**Yang belum diputuskan:** apakah testing jadi topik baru (14), atau digabung ke
+`08_Nodejs Basics` seperti modularisasi. **Belum ada keputusan learner.**
+
+---
+
+## POSISI SEBELUMNYA — 2026-12-05
 
 | Item                 | Nilai                                           |
 |----------------------|-------------------------------------------------|
