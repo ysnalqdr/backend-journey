@@ -339,3 +339,59 @@ selesai 18 Desember. `10.1-10.2` juga hilang. Diperbaiki.
 | 11    | cara menjaga kualitas kode                        | `08_Nodejs Basics` + topik testing |
 
 **Belum ada catatan pemahaman learner untuk modul 9-10** — hanya status selesai.
+
+---
+
+## 2026-12-20 (Minggu) malam — submission dikirim
+
+**Waktu:** 20:46:40 · **Submission ID:** 5166177
+**Status:** menunggu review · **Antrian ke-1**
+
+### Tiga tugas wajib
+
+| #   | Tugas            | Hasil         |
+|-----|------------------|---------------|
+| 01  | menulis komentar | lulus         |
+| 02  | code style       | lulus         |
+| 03  | menulis test     | lulus, pass 1 |
+
+**Empat folder opsional tidak dikerjakan** — namanya `optional-*`, tidak ada di checklist Review Mandiri.
+
+### Yang terjadi di sesi ini
+
+| Kejadian                    | Catatan                                                           |
+|-----------------------------|-------------------------------------------------------------------|
+| Zip pertama **dua lapis**   | lapis luar berisi file asli kosong                                |
+| Zip ulang                   | satu lapis, benar                                                 |
+| `03/index.js` sempat diubah | learner menambah `console.log` — melanggar aturan 1, dikembalikan |
+| Nama test sempat salah      | `hasilnya 6` padahal `expected = 5`, diperbaiki                   |
+
+### Penilaian diri — penggunaan AI
+
+| Folder    | Perkiraan |
+|-----------|-----------|
+| 01        | 20%       |
+| 02        | 60%       |
+| 03        | 65%       |
+| Rata-rata | ±48%      |
+
+**Learner membantah angka 35% untuk 01** — argumennya: dia bisa sendiri, aku hanya menunjukkan 4 selisih teks. Diterima, direvisi ke 20%.
+
+### Pelajaran yang tercatat
+
+| #   | Pelajaran                                                                    |
+|-----|------------------------------------------------------------------------------|
+| 1   | `function f() { }` **tidak** butuh `;` — deklarasi, bukan statement bernilai |
+| 2   | `if (...) { }` juga tidak butuh `;`                                          |
+| 3   | `displayDetails()` harus `return` — "mengembalikan" di instruksi = return    |
+| 4   | Jangan mengubah file yang dilarang diubah — itu membatalkan test             |
+| 5   | Nama test harus jujur — kalau bilang 6, nilainya harus 6                     |
+| 6   | Zip harus **satu lapis** — cek dengan membuka zip sebelum upload             |
+
+### Yang menunggu
+
+| #   |                                                  |
+|-----|--------------------------------------------------|
+| 1   | **Hasil review submission**                      |
+| 2   | **Kelas SQL** — dimulai setelah JavaScript lolos |
+| 3   | **Modul 12 ujian akhir** — 110/111, sisa 1       |
