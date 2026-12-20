@@ -56,12 +56,12 @@ bukan di kepala.
 | 26   | 20 Des  | 10.7            | lulus | modul 10 bagian 4                           |
 | 27   | 20 Des  | 10.8            | lulus | modul 10 bagian 5                           |
 | 28   | 20 Des  | 10.9-10.12      | lulus | modul 10 selesai, 12/12                     |
-| 29   | 20 Des  | 11.1            | mulai | modul 11 bagian 1                           |
-| 30   |         | 11.3-11.4       |       |                                             |
-| 31   |         | 11.5-11.6       |       |                                             |
-| 32   |         | 11.7-11.9       |       |                                             |
-| 33   |         | 11.10           |       |                                             |
-| 34   |         | 11.11-11.13     |       |                                             |
+| 29   | 20 Des  | 11.1            | lulus | modul 11 bagian 1                           |
+| 30   | 20 Des  | 11.2-11.4       | lulus | modul 11 bagian 2                           |
+| 31   | 20 Des  | 11.5-11.6       | lulus | modul 11 bagian 3                           |
+| 32   | 20 Des  | 11.7-11.9       | lulus | modul 11 bagian 4                           |
+| 33   | 20 Des  | 11.10           | lulus | modul 11 bagian 5                           |
+| 34   | 20 Des  | 11.11-11.13     | lulus | modul 11 selesai, 13/13                     |
 | 35   |         | 12.1            |       |                                             |
 | 36   |         | 12.2 ujian      |       |                                             |
 | 37   |         | 13.1 submission |       |                                             |
@@ -318,7 +318,7 @@ selesai 18 Desember. `10.1-10.2` juga hilang. Diperbaiki.
 
 ## 2026-12-20 (Minggu) — modul 9 dan 10 selesai
 
-**Progres: 95 dari 111 (86%).** Sisa **16 item**.
+**Progres: 108 dari 111 (97%).** Sisa **3 item**.
 
 | Modul                    | Status     | Item           |
 |--------------------------|------------|----------------|

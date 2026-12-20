@@ -8,36 +8,36 @@
 
 ## Posisi sekarang
 
-| Item          | Nilai                        |
-|---------------|------------------------------|
-| Progres       | **95 / 111 (86%)**           |
-| Sisa          | **16 item**                  |
-| Modul selesai | 1-10                         |
-| Sedang        | **11 — Code Quality** (11.1) |
-| Berikutnya    | 11.2                         |
-| Kelas SQL     | belum dimulai                |
+| Item          | Nilai                    |
+|---------------|--------------------------|
+| Progres       | **108 / 111 (97%)**      |
+| Sisa          | **16 item**              |
+| Modul selesai | 1-10                     |
+| Sedang        | **12 — Penutup + Ujian** |
+| Berikutnya    | 12.1                     |
+| Kelas SQL     | belum dimulai            |
 
 ---
 
 ## Kelas JavaScript — status per modul
 
-| Modul  | Item   | Status            |
-|--------|--------|-------------------|
-| 1      | —      | selesai           |
-| 2      | —      | selesai           |
-| 3      | —      | selesai           |
-| 4      | 11     | selesai           |
-| 5      | 10     | selesai           |
-| 6      | 9      | selesai           |
-| 7      | 10     | selesai           |
-| 8      | 11     | selesai           |
-| 9      | 9      | selesai           |
-| 10     | 12     | selesai           |
-| **11** | **13** | **11.1 — sedang** |
-| 12     | 2      | belum             |
-| 13     | 1      | belum             |
+| Modul  | Item   | Status  |
+|--------|--------|---------|
+| 1      | —      | selesai |
+| 2      | —      | selesai |
+| 3      | —      | selesai |
+| 4      | 11     | selesai |
+| 5      | 10     | selesai |
+| 6      | 9      | selesai |
+| 7      | 10     | selesai |
+| 8      | 11     | selesai |
+| 9      | 9      | selesai |
+| 10     | 12     | selesai |
+| **11** | **13** | selesai |
+| 12     | 2      | belum   |
+| 13     | 1      | belum   |
 
-**Sisa 16 item:** modul 11 (12), modul 12 ujian (2), modul 13 submission (1).
+**Sisa 3 item:** modul 12 ujian (2), modul 13 submission (1).
 
 ---
 
