@@ -75,30 +75,38 @@ Progres materi saat itu: 44 dari 111 (39%).
 
 ---
 
-## Fase 2 — SQL (hari 41-60)
+## Kelas SQL — mulai 2026-12-21
+
+**Tenggat: 2027-01-12 19:07** — 23 hari. 44 item = **2 item per hari**.
 
 | Hari | Tanggal | Modul                      | Hasil | Catatan |
 |------|---------|----------------------------|-------|---------|
-| 41   |         | pengantar + instalasi      |       |         |
-| 42   |         | `SELECT`                   |       |         |
-| 43   |         | `WHERE`                    |       |         |
-| 44   |         | `ORDER BY`, `LIMIT`        |       |         |
-| 45   |         | agregat                    |       |         |
-| 46   |         | `GROUP BY`, `HAVING`       |       |         |
-| 47   |         | kuis modul awal            |       |         |
-| 48   |         | `INSERT`/`UPDATE`/`DELETE` |       |         |
-| 49   |         | `NULL`                     |       |         |
-| 50   |         | `JOIN` dasar               |       |         |
-| 51   |         | `INNER JOIN`               |       |         |
-| 52   |         | `LEFT`/`RIGHT JOIN`        |       |         |
-| 53   |         | kuis modul tengah          |       |         |
-| 54   |         | subquery                   |       |         |
-| 55   |         | `CASE`                     |       |         |
-| 56   |         | index                      |       |         |
-| 57   |         | normalisasi                |       |         |
-| 58   |         | constraint                 |       |         |
-| 59   |         | latihan query              |       |         |
-| 60   |         | ujian akhir                |       |         |
+| 1    | 21 Des  | pengantar + instalasi      |       |         |
+| 2    | 22 Des  | `SELECT`                   |       |         |
+| 3    | 23 Des  | `WHERE`                    |       |         |
+| 4    | 24 Des  | `ORDER BY`, `LIMIT`        |       |         |
+| 5    | 25 Des  | agregat                    |       |         |
+| 6    | 26 Des  | `GROUP BY`, `HAVING`       |       |         |
+| 7    | 27 Des  | kuis modul awal            |       |         |
+| 8    | 28 Des  | `INSERT`/`UPDATE`/`DELETE` |       |         |
+| 9    | 29 Des  | `NULL`                     |       |         |
+| 10   | 30 Des  | `JOIN` dasar               |       |         |
+| 11   | 31 Des  | `INNER JOIN`               |       |         |
+| 12   | 1 Jan   | `LEFT`/`RIGHT JOIN`        |       |         |
+| 13   | 2 Jan   | kuis modul tengah          |       |         |
+| 14   | 3 Jan   | subquery                   |       |         |
+| 15   | 4 Jan   | `CASE`                     |       |         |
+| 16   | 5 Jan   | index                      |       |         |
+| 17   | 6 Jan   | normalisasi                |       |         |
+| 18   | 7 Jan   | constraint                 |       |         |
+| 19   | 8 Jan   | latihan query              |       |         |
+| 20   | 9 Jan   | cadangan                   |       |         |
+| 21   | 10 Jan  | cadangan                   |       |         |
+| 22   | 11 Jan  | cadangan                   |       |         |
+| 23   | 12 Jan  | ujian akhir                |       |         |
+
+**Catatan:** jadwal ini perkiraan — modul asli SQL belum dilihat. Sesuaikan
+setelah modul 1 dibuka.
 
 ---
 
@@ -395,3 +403,28 @@ selesai 18 Desember. `10.1-10.2` juga hilang. Diperbaiki.
 | 1   | **Hasil review submission**                      |
 | 2   | **Kelas SQL** — dimulai setelah JavaScript lolos |
 | 3   | **Modul 12 ujian akhir** — 110/111, sisa 1       |
+
+---
+
+## 2026-12-21 (Senin) — sertifikat JavaScript, mulai SQL
+
+| Item             | Nilai                           |
+|------------------|---------------------------------|
+| Kelas JavaScript | **SELESAI — sertifikat terbit** |
+| Submission       | ID 5166177 — lolos              |
+| Progres materi   | **111 / 111 (100%)**            |
+| **Kelas SQL**    | **dimulai**                     |
+| **Tenggat SQL**  | **2027-01-12 19:07**            |
+| Sisa waktu       | **23 hari**                     |
+
+**44 item SQL dalam 23 hari = 2 item per hari.**
+
+### Yang belum ada
+
+| #   | Utang                                                               |
+|-----|---------------------------------------------------------------------|
+| 1   | **Jadwal SQL** — `Jadwal 60 Hari.md` masih berisi jadwal JavaScript |
+| 2   | **`Catatan SQL.md`** — belum dibuat                                 |
+| 3   | **Struktur modul SQL** — belum dilihat (44 item, 11 jam)            |
+
+**Langkah pertama: buka modul 1 SQL, lihat struktur modulnya, catat.**

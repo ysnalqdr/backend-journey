@@ -1,26 +1,26 @@
 # Course
 
-## POSISI SEKARANG — 2026-12-20
+## POSISI SEKARANG — 2026-12-21
 
-| Item                 | Nilai                          |
-|----------------------|--------------------------------|
-| Progres materi       | **108 / 111 (97%)**            |
-| Modul selesai        | 1-11                           |
-| **Modul terakhir**   | **11 — Code Quality (13/13)**  |
-| **Modul berikutnya** | **12 — Penutup + Ujian Akhir** |
-| Hari jadwal          | 34 dari 40 (fase 1)            |
-| Kelas kedua (SQL)    | belum dimulai                  |
-| Working Skills       | **10 dari 11**                 |
-| Health check         | **46/52 (88%)**                |
+| Item                  | Nilai                           |
+|-----------------------|---------------------------------|
+| Kelas JavaScript      | **SELESAI — sertifikat terbit** |
+| Progres materi        | **111 / 111 (100%)**            |
+| Modul selesai         | 1-13                            |
+| Submission            | ID 5166177 — **lolos**          |
+| **Kelas kedua (SQL)** | **dimulai — 0 / 44**            |
+| **Tenggat SQL**       | **2027-01-12 19:07**            |
+| Sisa waktu            | **3 minggu 1 hari 4 jam**       |
+| Working Skills        | **10 dari 11**                  |
+| Health check          | **46/52 (88%)**                 |
 
-**Lanjutkan dari:** modul **12** — ujian akhir.
-Sisa **3 item**: modul 12 ujian (2), modul 13 submission (1).
+**Lanjutkan dari:** kelas SQL — modul 1 (pengantar + instalasi).
 
-**Submission:** folder `final-assessment` sudah diunduh di
-`C:/Users/HP/Downloads/final-assessment/final-assessment`.
+**Tenggat SQL: 12 Jan 2027, 19:07.** Dari 21 Des = **22 hari**.
+44 item dalam 22 hari = **2 item per hari**.
 
-**Sisa waktu:** tenggat kelas 2027-01-22 — **33 hari**. Perlu dipastikan apakah
-batas 31 Des juga berlaku.
+**Kelas SQL belum punya jadwal sendiri.** `Jadwal 60 Hari.md` masih berisi
+jadwal JavaScript — perlu dibuat yang baru untuk SQL.
 
 ---
 
