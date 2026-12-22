@@ -592,6 +592,7 @@ Fase mengikuti PLAN.md §2 (5 fase). README sebelumnya memakai 4 fase dan bentro
 | 11   | Sql Query            | [ ]                      |
 | 12   | Sql Join             | [ ]                      |
 | 13   | Database Design      | [ ]                      |
+| 14   | Testing              | [ ]  (baru 2026-12-22)   |
 
 ### Phase 2 Second Language - 1 Feb to 25 Apr 2027 (minggu 13-24)
 
@@ -813,3 +814,17 @@ Sesuai permintaan learner: *"mulai dari awal dan tingkat lanjut"*.
 
 **Batas waktu:** Phase 1 sekarang 13 topik dalam 44 hari (18 Des - 31 Jan)
 = **3,4 hari per topik**.
+
+### Perubahan 2026-12-22 — 14 topik, empat celah lowongan
+
+Dari riset lowongan (`Docs/Reference/LOWONGAN_BACKEND.md`):
+
+| Perubahan | Alasan |
+|---|---|
+| **14 Testing** ditambahkan | unit testing disebut hampir semua lowongan |
+| **09_Express Api** jadi 12 konsep | + JWT, hashing, auth, role, rate limit |
+| CI/CD di Phase 2 | belum ada folder — Phase 2 belum dibuat |
+| Bahasa Inggris | kebiasaan harian, bukan topik |
+
+**Phase 1 sekarang 14 topik.** Tenggat 31 Jan **mundur** — learner memilih A
+(2026-12-22), tanggal baru belum ditetapkan.

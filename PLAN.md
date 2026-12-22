@@ -360,6 +360,25 @@ Hasilnya bukan "Soundwave versi Java" tapi **"Soundwave v2"** — cerita intervi
 | Frontend web (React) | Butuh dashboard web untuk Soundwave atau proyek lain            |
 | AI engineering       | 6–12 bulan setelah bekerja sebagai backend                      |
 | Go lanjutan          | Dapat tawaran di perusahaan ber-stack Go                        |
+| microservices        | Setelah monolith paham — Phase 3                                |
+| design pattern       | Phase 2, bersama OOP lanjut                                     |
+| Kubernetes           | Setelah Docker — Phase 2                                        |
+| monitoring           | Setelah ada sistem yang jalan — Phase 3                         |
+| message broker       | Setelah ada arsitektur — Phase 4                                |
+| Redis / caching      | Phase 4 (sudah disebut di sana)                                 |
+| OAuth                | Setelah JWT — Phase 2                                           |
+| DDD                  | Senior level — setelah kerja                                    |
+
+### Empat yang ditambahkan 2026-12-22
+
+Dari riset lowongan (`Docs/Reference/LOWONGAN_BACKEND.md`):
+
+| #   | Yang ditambah          | Bentuk                                 | Kapan          |
+|-----|------------------------|----------------------------------------|----------------|
+| 1   | **unit testing**       | topik baru `14_Testing`                | Phase 1        |
+| 2   | **JWT / keamanan API** | konsep 7-12 di `09_Express Api`        | Phase 1        |
+| 3   | **CI/CD**              | topik baru di Phase 2 — setelah Docker | Phase 2        |
+| 4   | **bahasa Inggris**     | bukan topik — kebiasaan harian         | mulai sekarang |
 
 ---
 
