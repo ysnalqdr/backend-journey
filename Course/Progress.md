@@ -79,31 +79,31 @@ Progres materi saat itu: 44 dari 111 (39%).
 
 **Tenggat: 2027-01-12 19:07** — 23 hari. 44 item = **2 item per hari**.
 
-| Hari | Tanggal | Modul                      | Hasil | Catatan |
-|------|---------|----------------------------|-------|---------|
-| 1    | 21 Des  | pengantar + instalasi      |       |         |
-| 2    | 22 Des  | `SELECT`                   |       |         |
-| 3    | 23 Des  | `WHERE`                    |       |         |
-| 4    | 24 Des  | `ORDER BY`, `LIMIT`        |       |         |
-| 5    | 25 Des  | agregat                    |       |         |
-| 6    | 26 Des  | `GROUP BY`, `HAVING`       |       |         |
-| 7    | 27 Des  | kuis modul awal            |       |         |
-| 8    | 28 Des  | `INSERT`/`UPDATE`/`DELETE` |       |         |
-| 9    | 29 Des  | `NULL`                     |       |         |
-| 10   | 30 Des  | `JOIN` dasar               |       |         |
-| 11   | 31 Des  | `INNER JOIN`               |       |         |
-| 12   | 1 Jan   | `LEFT`/`RIGHT JOIN`        |       |         |
-| 13   | 2 Jan   | kuis modul tengah          |       |         |
-| 14   | 3 Jan   | subquery                   |       |         |
-| 15   | 4 Jan   | `CASE`                     |       |         |
-| 16   | 5 Jan   | index                      |       |         |
-| 17   | 6 Jan   | normalisasi                |       |         |
-| 18   | 7 Jan   | constraint                 |       |         |
-| 19   | 8 Jan   | latihan query              |       |         |
-| 20   | 9 Jan   | cadangan                   |       |         |
-| 21   | 10 Jan  | cadangan                   |       |         |
-| 22   | 11 Jan  | cadangan                   |       |         |
-| 23   | 12 Jan  | ujian akhir                |       |         |
+| Hari | Tanggal | Modul                      | Hasil | Catatan                     |
+|------|---------|----------------------------|-------|-----------------------------|
+| 1    | 21 Des  | pengantar + instalasi      | lulus | modul 1 selesai             |
+| 2    | 22 Des  | 2.1-2.4                    | mulai | pengenalan data, 3/7 materi |
+| 3    | 23 Des  | `SELECT`                   |       |                             |
+| 4    | 24 Des  | `WHERE`                    |       |                             |
+| 5    | 25 Des  | agregat                    |       |                             |
+| 6    | 26 Des  | `GROUP BY`, `HAVING`       |       |                             |
+| 7    | 27 Des  | kuis modul awal            |       |                             |
+| 8    | 28 Des  | `INSERT`/`UPDATE`/`DELETE` |       |                             |
+| 9    | 29 Des  | `NULL`                     |       |                             |
+| 10   | 30 Des  | `JOIN` dasar               |       |                             |
+| 11   | 31 Des  | `INNER JOIN`               |       |                             |
+| 12   | 1 Jan   | `LEFT`/`RIGHT JOIN`        |       |                             |
+| 13   | 2 Jan   | kuis modul tengah          |       |                             |
+| 14   | 3 Jan   | subquery                   |       |                             |
+| 15   | 4 Jan   | `CASE`                     |       |                             |
+| 16   | 5 Jan   | index                      |       |                             |
+| 17   | 6 Jan   | normalisasi                |       |                             |
+| 18   | 7 Jan   | constraint                 |       |                             |
+| 19   | 8 Jan   | latihan query              |       |                             |
+| 20   | 9 Jan   | cadangan                   |       |                             |
+| 21   | 10 Jan  | cadangan                   |       |                             |
+| 22   | 11 Jan  | cadangan                   |       |                             |
+| 23   | 12 Jan  | ujian akhir                |       |                             |
 
 **Catatan:** jadwal ini perkiraan — modul asli SQL belum dilihat. Sesuaikan
 setelah modul 1 dibuka.
@@ -428,3 +428,50 @@ selesai 18 Desember. `10.1-10.2` juga hilang. Diperbaiki.
 | 3   | **Struktur modul SQL** — belum dilihat (44 item, 11 jam)            |
 
 **Langkah pertama: buka modul 1 SQL, lihat struktur modulnya, catat.**
+
+---
+
+## 2026-12-22 (Selasa) — SQL modul 2, dan presentasi
+
+### Presentasi
+
+Semua presentasi lancar. Learner menjawab semua pertanyaan — termasuk
+**struktur sistem dan security system** di proyek RPL/Soundwave.
+
+### Kelas SQL — posisi
+
+| Item    | Nilai                             |
+|---------|-----------------------------------|
+| Modul 1 | selesai                           |
+| Modul 2 | **2.1-2.4 — sedang** (3/7 materi) |
+| Modul   | Pengenalan Data dan Basis Data    |
+
+**Yang sudah dibaca:**
+
+| Materi | Isi                                        |
+|--------|--------------------------------------------|
+| 2.1    | Mengenal Data                              |
+| 2.2    | Jenis-Jenis Data                           |
+| 2.3    | Tipe Data                                  |
+| 2.4    | Data, Basis Data, dan Dataset — **sedang** |
+
+**Jenis data yang dipelajari:** terstruktur, tidak terstruktur, semi terstruktur;
+numerik (diskrit, kontinu); kategorikal (nominal, ordinal).
+
+**Tipe data yang dikenalkan:** Integer, Float, Boolean, Array, Character, String.
+
+### Catatan learner
+
+> *"aku ingin lebih paham lagi tentang backend karna aku rasa aku benar benar
+> menemui hal belajar yang aku suka"*
+
+**Ini pertama kali learner menyatakan suka pada materi backend.** Bukan
+"harus selesai" — tapi "suka". Dicatat.
+
+### Yang berubah
+
+|                   |                               |
+|-------------------|-------------------------------|
+| Libur akhir tahun | **mulai — banyak waktu**      |
+| Fokus             | **SQL dulu** (tenggat 12 Jan) |
+| Backend Journey   | menunggu — 11 topik (03-13)   |
