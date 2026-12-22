@@ -210,6 +210,31 @@ dipelajari di luar Journey (course, dokumentasi, video) tetap dipelajari lagi
 **Alasannya:** learner menyukai materinya dan ingin **menguasai**, bukan sekadar
 lulus. Lihat `Course/README.md` bagian *"Dikunci lagi 2026-12-22"*.
 
+### Tolok ukur "advance" — dikunci 2026-12-22
+
+Sebuah topik disebut **advance** kalau empat hal ini terpenuhi:
+
+| #   | Tolok ukur                                     | Bukti                           |
+|-----|------------------------------------------------|---------------------------------|
+| 1   | **Bisa menjelaskan dengan mudah**              | ke orang lain, tanpa catatan    |
+| 2   | **Temukan bug kode orang lain tanpa petunjuk** | tanpa diberi tahu di mana       |
+| 3   | **Debugging sendiri tanpa AI**                 | tanpa bertanya, tanpa mencari   |
+| 4   | **Bisa bilang kenapa cara ini lebih baik**     | bandingkan dengan alternatifnya |
+
+**Bukan "sudah baca" — bukan "sudah lulus kuis". Empat hal di atas.**
+
+### Keputusan tenggat — 2026-12-22
+
+Learner memilih **A**: **tenggat Phase 1 mundur**.
+
+|             |                                            |
+|-------------|--------------------------------------------|
+| Sebelum     | Phase 1 selesai 31 Jan 2027                |
+| **Sesudah** | **mundur — tanggal baru belum ditetapkan** |
+| Konsekuensi | kualitas dulu, jadwal ikut                 |
+
+**Yang belum ditetapkan:** tanggal baru Phase 1. Perlu diputuskan learner.
+
 ---
 
 ## 5. Track membaca kode (Level 1–5)
