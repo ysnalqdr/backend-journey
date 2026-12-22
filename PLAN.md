@@ -188,6 +188,28 @@ Setiap soal wajib memenuhi lima syarat:
 
 Gerbang ini yang menggantikan "target jam". Kamu tidak dinilai dari berapa lama duduk, tapi dari apa yang bisa kamu jelaskan dan kerjakan sendiri.
 
+### Setelah lulus gerbang — tingkat lanjut
+
+**Dikunci 2026-12-22.** Lulus enam level bukan akhir. Materi yang sudah
+dipelajari di luar Journey (course, dokumentasi, video) tetap dipelajari lagi
+**dari awal sampai tingkat lanjut**.
+
+| Tingkat | Nama        | Isi                                                             |
+|---------|-------------|-----------------------------------------------------------------|
+| 1       | **Dasar**   | enam level gerbang: EASY, MEDIUM, HARD, WRITE, VERIFY, EXPLAIN  |
+| 2       | **Lanjut**  | kombinasi konsep, kasus lebih rumit, kode orang lain            |
+| 3       | **Advance** | bug nyata, keputusan desain, performa, "kenapa bukan cara lain" |
+
+| Aturan                                                   |                                       |
+|----------------------------------------------------------|---------------------------------------|
+| Enam level gerbang **tidak dipotong**                    | tingkat lanjut ditambahkan di atasnya |
+| Lulus = **pintu masuk** ke tingkat berikutnya            | bukan tanda selesai                   |
+| Materi dari course **tidak menggantikan**                | tetap mulai dari awal                 |
+| "Veteran perang" = bisa membaca, memutuskan, memperbaiki | bukan hanya menulis                   |
+
+**Alasannya:** learner menyukai materinya dan ingin **menguasai**, bukan sekadar
+lulus. Lihat `Course/README.md` bagian *"Dikunci lagi 2026-12-22"*.
+
 ---
 
 ## 5. Track membaca kode (Level 1–5)

@@ -195,6 +195,44 @@ Journey.** Bukan sebaliknya.
 
 ---
 
+## Dikunci lagi 2026-12-22 — sampai tingkat lanjut
+
+Keputusan learner, lebih tegas dari sebelumnya:
+
+> *"walaupun di course ada maupun tidak ada akan tetap kita pelajari lagi dari awal
+> dan tingkat lanjut ... sampai advance dan lulus ... menjadi layaknya veteran perang
+> karna aku suka belajar tentang backend ini"*
+
+### Yang berubah dari 5 Desember
+
+| 5 Des                                      | 22 Des                                       |
+|--------------------------------------------|----------------------------------------------|
+| Journey ajarkan topik yang sudah di course | Journey ajarkan **dari awal sampai lanjut**  |
+| Berhenti di enam level                     | **lanjut ke level di atasnya** setelah lulus |
+
+### Bentuk yang dipakai
+
+| Tingkat         | Isi                                                             |
+|-----------------|-----------------------------------------------------------------|
+| **1 — Dasar**   | enam level gerbang: EASY, MEDIUM, HARD, WRITE, VERIFY, EXPLAIN  |
+| **2 — Lanjut**  | kasus yang lebih rumit, kombinasi konsep, kode orang lain       |
+| **3 — Advance** | bug nyata, performa, keputusan desain, "kenapa bukan cara lain" |
+
+**"Lulus" bukan akhir** — itu pintu masuk ke tingkat berikutnya.
+
+### Kenapa
+
+| Alasan              |                                                             |
+|---------------------|-------------------------------------------------------------|
+| Suka pada materinya | bukan sekadar mengejar tenggat                              |
+| Ingin menguasai     | bukan sekadar lulus                                         |
+| "Veteran perang"    | bisa membaca, memutuskan, memperbaiki — bukan hanya menulis |
+
+**Yang tetap berlaku:** enam level gerbang tidak dipotong. Tingkat lanjut
+**ditambahkan di atasnya**, bukan menggantikan.
+
+---
+
 ## Aturan main
 
 | #   | Aturan                                                | Kenapa                       |
