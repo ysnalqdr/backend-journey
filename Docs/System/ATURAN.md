@@ -813,7 +813,7 @@ Baris terakhir itu contoh aturan yang **belum** naik. Benar, tapi baru 2 kali.
 Sesuai permintaan learner: *"mulai dari awal dan tingkat lanjut"*.
 
 **Batas waktu:** Phase 1 sekarang 13 topik dalam 44 hari (18 Des - 31 Jan)
-= **3,4 hari per topik**.
+= **3,4 hari per topik**. — *usang: lihat 2026-12-22 di bawah.*
 
 ### Perubahan 2026-12-22 — 14 topik, empat celah lowongan
 

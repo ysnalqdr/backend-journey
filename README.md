@@ -27,7 +27,8 @@ lain, PLAN.md yang menang.
 
 ## Posisi sekarang
 
-Hari ke-28. Phase 1, minggu 1: `02_Function Scope`, 5 dari 6 konsep.
+Hari ke-44. Phase 1: **14 topik** — 2 selesai, 12 belum.
+Course JavaScript: **111/111 — sertifikat terbit**. SQL: modul 2.
 Program yang bisa dijalankan: 1 (`Program/catat.js`).
 
 Peta kemajuan per phase: `PROGRESS.md`

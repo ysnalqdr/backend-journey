@@ -388,6 +388,9 @@ Dari riset lowongan (`Docs/Reference/LOWONGAN_BACKEND.md`):
 - Yang harus sudah ada: Fase 1 selesai, 12 trace, bisa baca 1 file JS tanpa bantuan
 - Kalau meleset: Potong minggu 4 (object destructuring) jadi 3 hari, jangan potong SQL
 
+**Catatan 2026-12-22:** tenggat ini **mundur** (learner pilih A). Fase 1 sekarang
+**14 topik** — `14_Testing` ditambahkan. Tanggal baru belum ditetapkan.
+
 **Akhir Apr 2027**
 - Yang harus sudah ada: API Spring jalan lokal + Docker, paham DI dan transaction
 - Kalau meleset: Potong Docker Compose, jangan potong JPA/transaction
