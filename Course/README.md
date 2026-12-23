@@ -14,7 +14,7 @@
 | Working Skills        | **10 dari 11**                  |
 | Health check          | **46/52 (88%)**                 |
 
-**Lanjutkan dari:** SQL modul 2.4 — Data, Basis Data, dan Dataset.
+**Lanjutkan dari:** SQL modul 3 — Database Management System (5 item).
 
 **Tenggat SQL: 12 Jan 2027, 19:07.** Dari 21 Des = **22 hari**.
 44 item dalam 22 hari = **2 item per hari**.

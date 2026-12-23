@@ -1,67 +1,76 @@
 # Jadwal 60 Hari — course JavaScript + SQL
 
-**Dibuat:** 2026-11-23 · **Ditulis ulang:** 2026-12-20
+**Dibuat:** 2026-11-23 · **Ditulis ulang:** 2026-12-23
 
-**Tenggat kelas:** 2027-01-22 · **Kelas:** Bangun Negeri (DBN) 2026
+**Kelas:** Bangun Negeri (DBN) 2026 · **Tenggat SQL:** 2027-01-12 19:07
 
 ---
 
 ## Posisi sekarang
 
-| Item          | Nilai                    |
-|---------------|--------------------------|
-| Progres       | **108 / 111 (97%)**      |
-| Sisa          | **16 item**              |
-| Modul selesai | 1-10                     |
-| Sedang        | **12 — Penutup + Ujian** |
-| Berikutnya    | 12.1                     |
-| Kelas SQL     | belum dimulai            |
+| Item              | Nilai                           |
+|-------------------|---------------------------------|
+| Kelas JavaScript  | **111/111 — sertifikat terbit** |
+| **Kelas SQL**     | **15/44 (34%)**                 |
+| Modul SQL selesai | 1, 2                            |
+| **Sedang**        | **3 — DBMS** (5 item)           |
+| Berikutnya        | 3.1                             |
+| Sisa waktu        | **20 hari**                     |
 
 ---
 
-## Kelas JavaScript — status per modul
+## Kelas JavaScript — selesai
 
-| Modul  | Item   | Status  |
-|--------|--------|---------|
-| 1      | —      | selesai |
-| 2      | —      | selesai |
-| 3      | —      | selesai |
-| 4      | 11     | selesai |
-| 5      | 10     | selesai |
-| 6      | 9      | selesai |
-| 7      | 10     | selesai |
-| 8      | 11     | selesai |
-| 9      | 9      | selesai |
-| 10     | 12     | selesai |
-| **11** | **13** | selesai |
-| 12     | 2      | belum   |
-| 13     | 1      | belum   |
+| Modul | Item | Status                          |
+|-------|------|---------------------------------|
+| 1-13  | 111  | **selesai — sertifikat terbit** |
 
-**Sisa 3 item:** modul 12 ujian (2), modul 13 submission (1).
+**Submission:** ID 5166177 — lolos 21 Des 2026.
 
 ---
 
-## Kelas SQL — belum dimulai
+## Kelas SQL — struktur asli
 
-| Item       | Nilai |
-|------------|-------|
-| Total item | 44    |
-| Jam        | 11    |
-| Status     | belum |
+| Modul             | Item  | Status     |
+|-------------------|-------|------------|
+| 1                 | 8     | selesai    |
+| 2 Pengenalan Data | 7     | selesai    |
+| **3 DBMS**        | **5** | **sedang** |
+| 4 Pengenalan SQL  | 7     | belum      |
+| 5 Basic Query     | 15    | belum      |
+| 6 Penutup         | 2     | belum      |
 
-Dikerjakan setelah kelas JavaScript selesai.
+**Sisa 29 item** dalam 20 hari.
+
+**JOIN, aggregate, subquery, index, normalisasi tidak ada di kelas ini** —
+topik Journey `12_Sql Join` dan `13_Database Design` tetap harus dari Journey.
 
 ---
 
-## Urutan yang tersisa
+## Target
 
-| #   | Modul      | Isi                         | Item |
-|-----|------------|-----------------------------|------|
-| 1   | 11.2-11.13 | sisa modul 11               | 12   |
-| 2   | 12.1-12.2  | rangkuman + **ujian akhir** | 2    |
-| 3   | 13.1       | **submission**              | 1    |
+| Hari | Tanggal         | Isi                    |
+|------|-----------------|------------------------|
+| 4    | 24 Des          | modul 3 DBMS           |
+| 5    | 25 Des          | modul 4 Pengenalan SQL |
+| 6    | 26 Des          | 5.1-5.6                |
+| 7    | 27 Des          | 5.7-5.12               |
+| 8    | 28 Des          | 5.13-5.15 + modul 6    |
+| 9-23 | 29 Des - 12 Jan | cadangan               |
 
-**Ujian akhir dan submission wajib** — tanpa keduanya sertifikat tidak terbit.
+**Target selesai 28 Des** — 15 hari sebelum tenggat.
+
+---
+
+## Catatan belajar — lokasi
+
+**Di luar repo:** `D:\Catatan\Dicoding\SQL`
+
+| File                                                     | Isi               |
+|----------------------------------------------------------|-------------------|
+| `Rangkuman Dicoding Pengenalan Data dan Basis Data.docx` | rangkuman modul 2 |
+
+**Alasan:** materi course tidak boleh dipublikasikan — repo publik.
 
 ---
 

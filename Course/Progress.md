@@ -79,34 +79,46 @@ Progres materi saat itu: 44 dari 111 (39%).
 
 **Tenggat: 2027-01-12 19:07** — 23 hari. 44 item = **2 item per hari**.
 
-| Hari | Tanggal | Modul                      | Hasil | Catatan                     |
-|------|---------|----------------------------|-------|-----------------------------|
-| 1    | 21 Des  | pengantar + instalasi      | lulus | modul 1 selesai             |
-| 2    | 22 Des  | 2.1-2.4                    | mulai | pengenalan data, 3/7 materi |
-| 3    | 23 Des  | `SELECT`                   |       |                             |
-| 4    | 24 Des  | `WHERE`                    |       |                             |
-| 5    | 25 Des  | agregat                    |       |                             |
-| 6    | 26 Des  | `GROUP BY`, `HAVING`       |       |                             |
-| 7    | 27 Des  | kuis modul awal            |       |                             |
-| 8    | 28 Des  | `INSERT`/`UPDATE`/`DELETE` |       |                             |
-| 9    | 29 Des  | `NULL`                     |       |                             |
-| 10   | 30 Des  | `JOIN` dasar               |       |                             |
-| 11   | 31 Des  | `INNER JOIN`               |       |                             |
-| 12   | 1 Jan   | `LEFT`/`RIGHT JOIN`        |       |                             |
-| 13   | 2 Jan   | kuis modul tengah          |       |                             |
-| 14   | 3 Jan   | subquery                   |       |                             |
-| 15   | 4 Jan   | `CASE`                     |       |                             |
-| 16   | 5 Jan   | index                      |       |                             |
-| 17   | 6 Jan   | normalisasi                |       |                             |
-| 18   | 7 Jan   | constraint                 |       |                             |
-| 19   | 8 Jan   | latihan query              |       |                             |
-| 20   | 9 Jan   | cadangan                   |       |                             |
-| 21   | 10 Jan  | cadangan                   |       |                             |
-| 22   | 11 Jan  | cadangan                   |       |                             |
-| 23   | 12 Jan  | ujian akhir                |       |                             |
+**Struktur asli SQL** (44 item, 6 modul):
 
-**Catatan:** jadwal ini perkiraan — modul asli SQL belum dilihat. Sesuaikan
-setelah modul 1 dibuka.
+| Modul | Item | Isi                                  |
+|-------|------|--------------------------------------|
+| 1     | 8    | pengantar + instalasi                |
+| 2     | 7    | Pengenalan Data dan Basis Data       |
+| 3     | 5    | Database Management System           |
+| 4     | 7    | Pengenalan Structured Query Language |
+| 5     | 15   | Basic Query                          |
+| 6     | 2    | Penutup — ujian akhir                |
+
+**JOIN, aggregate, subquery, index, normalisasi TIDAK ada di kelas ini.**
+
+| Hari | Tanggal | Modul                  | Hasil | Catatan                  |
+|------|---------|------------------------|-------|--------------------------|
+| 1    | 21 Des  | modul 1                | lulus | 8 item                   |
+| 2    | 22 Des  | 2.1-2.4                | mulai | 3/7 materi               |
+| 3    | 23 Des  | 2.5-2.7                | lulus | **modul 2 selesai, 7/7** |
+| 4    | 24 Des  | modul 3 DBMS           |       | 5 item                   |
+| 5    | 25 Des  | modul 4 Pengenalan SQL |       | 7 item                   |
+| 6    | 26 Des  | 5.1-5.6                |       | 6 item                   |
+| 7    | 27 Des  | 5.7-5.12               |       | 6 item                   |
+| 8    | 28 Des  | 5.13-5.15 + modul 6    |       | 5 item                   |
+| 9    | 29 Des  | cadangan               |       |                          |
+| 10   | 30 Des  | cadangan               |       |                          |
+| 11   | 31 Des  | cadangan               |       |                          |
+| 12   | 1 Jan   | cadangan               |       |                          |
+| 13   | 2 Jan   | cadangan               |       |                          |
+| 14   | 3 Jan   | cadangan               |       |                          |
+| 15   | 4 Jan   | cadangan               |       |                          |
+| 16   | 5 Jan   | cadangan               |       |                          |
+| 17   | 6 Jan   | cadangan               |       |                          |
+| 18   | 7 Jan   | cadangan               |       |                          |
+| 19   | 8 Jan   | cadangan               |       |                          |
+| 20   | 9 Jan   | cadangan               |       |                          |
+| 21   | 10 Jan  | cadangan               |       |                          |
+| 22   | 11 Jan  | cadangan               |       |                          |
+| 23   | 12 Jan  | **tenggat 19:07**      |       |                          |
+
+**Target: SQL selesai 28 Des** — 15 hari sebelum tenggat.
 
 ---
 
@@ -475,3 +487,43 @@ numerik (diskrit, kontinu); kategorikal (nominal, ordinal).
 | Libur akhir tahun | **mulai — banyak waktu**      |
 | Fokus             | **SQL dulu** (tenggat 12 Jan) |
 | Backend Journey   | menunggu — 11 topik (03-13)   |
+
+---
+
+## 2026-12-23 (Rabu) — modul 2 SQL selesai
+
+|             |                         |
+|-------------|-------------------------|
+| Modul 2     | **7/7 — lulus**         |
+| Progres SQL | **15 / 44 (34%)**       |
+| Sisa        | 29 item                 |
+| Berikutnya  | modul 3 — DBMS (5 item) |
+
+### Rangkuman learner — di luar repo
+
+> *"kali ini catatan akan masuk di dalam folder D:\Catatan\Dicoding\SQL"*
+
+**Lokasi catatan: `D:\Catatan\Dicoding\SQL`** — **bukan** di repo.
+
+| File                                                     | Isi               |
+|----------------------------------------------------------|-------------------|
+| `Rangkuman Dicoding Pengenalan Data dan Basis Data.docx` | rangkuman modul 2 |
+
+**Alasan di luar repo:** materi course tidak boleh dipublikasikan —
+repo Backend Journey publik.
+
+**Isi rangkuman (9 bagian):** apa itu data, jenis data, tipe data, dataset vs
+basis data, basis data relasional (istilah), NoSQL, ACID/BASE, aljabar
+relasional, ERD, plus 5 latihan mandiri dengan kunci.
+
+### Catatan tentang kualitas rangkuman
+
+| Hal                              | Nilai                                                    |
+|----------------------------------|----------------------------------------------------------|
+| Mengoreksi definisi asli         | *"semi terstruktur" — definisi di tabel ini lebih tepat* |
+| Ada contoh + analogi             | ✅                                                        |
+| Ada latihan mandiri + kunci      | ✅                                                        |
+| Istilah lengkap                  | relasi, atribut, tupel, derajat, kardinalitas, PK, FK    |
+| ACID dengan contoh transfer uang | ✅                                                        |
+
+**Ini rangkuman yang baik** — bukan salinan, ada penilaian sendiri.
