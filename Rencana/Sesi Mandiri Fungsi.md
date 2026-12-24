@@ -6,17 +6,17 @@ Untuk dipakai malam 2026-11-21. Tiga topik, tiga pertanyaan per topik.
 
 ## Cara pakai
 
-1. Baca dulu sumbernya (MDN atau video), **jangan langsung ke ChatGPT**.
+1. Baca dulu sumbernya (MDN atau video), **jangan langsung ke AI**.
 2. Jawab ketiga pertanyaan **sendiri dulu**, tulis di kertas atau file.
-3. Baru tempel prompt di bawah ke ChatGPT, **beserta jawabanmu**.
-4. ChatGPT menilai jawabanmu, bukan memberi jawaban.
+3. Baru tempel prompt di bawah ke AI, **beserta jawabanmu**.
+4. AI menilai jawabanmu, bukan memberi jawaban.
 
-Kalau kamu bertanya ke ChatGPT sebelum menjawab, yang terlatih adalah kemampuan
+Kalau kamu bertanya ke AI sebelum menjawab, yang terlatih adalah kemampuan
 membaca jawaban orang lain — bukan kemampuan berpikirmu.
 
 ---
 
-## Prompt untuk ChatGPT
+## Prompt untuk AI
 
 Tempel ini di awal sesi:
 

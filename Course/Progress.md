@@ -97,7 +97,7 @@ Progres materi saat itu: 44 dari 111 (39%).
 | 1    | 21 Des  | modul 1                | lulus | 8 item                   |
 | 2    | 22 Des  | 2.1-2.4                | mulai | 3/7 materi               |
 | 3    | 23 Des  | 2.5-2.7                | lulus | **modul 2 selesai, 7/7** |
-| 4    | 24 Des  | modul 3 DBMS           |       | 5 item                   |
+| 4    | 24 Des  | modul 3 DBMS           | lulus | **modul 3 selesai, 5/5** |
 | 5    | 25 Des  | modul 4 Pengenalan SQL |       | 7 item                   |
 | 6    | 26 Des  | 5.1-5.6                |       | 6 item                   |
 | 7    | 27 Des  | 5.7-5.12               |       | 6 item                   |
@@ -501,13 +501,12 @@ numerik (diskrit, kontinu); kategorikal (nominal, ordinal).
 
 ### Rangkuman learner — di luar repo
 
-> *"kali ini catatan akan masuk di dalam folder D:\Catatan\Dicoding\SQL"*
+**Catatan ada di folder pribadi — bukan di repo.** Path tidak ditulis di sini.
 
-**Lokasi catatan: `D:\Catatan\Dicoding\SQL`** — **bukan** di repo.
-
-| File                                                     | Isi               |
-|----------------------------------------------------------|-------------------|
-| `Rangkuman Dicoding Pengenalan Data dan Basis Data.docx` | rangkuman modul 2 |
+| Modul | Rangkuman                      |
+|-------|--------------------------------|
+| 2     | Pengenalan Data dan Basis Data |
+| 3     | DBMS                           |
 
 **Alasan di luar repo:** materi course tidak boleh dipublikasikan —
 repo Backend Journey publik.
@@ -527,3 +526,62 @@ relasional, ERD, plus 5 latihan mandiri dengan kunci.
 | ACID dengan contoh transfer uang | ✅                                                        |
 
 **Ini rangkuman yang baik** — bukan salinan, ada penilaian sendiri.
+
+---
+
+## 2026-12-24 (Kamis) — modul 3 DBMS selesai
+
+|             |                                   |
+|-------------|-----------------------------------|
+| Modul 3     | **5/5 — lulus**                   |
+| Progres SQL | **20 / 44 (45%)**                 |
+| Sisa        | 24 item                           |
+| Berikutnya  | modul 4 — Pengenalan SQL (7 item) |
+
+**Tanggal merah — learner tetap lanjut.**
+
+### Rangkuman DBMS — di folder pribadi
+
+**10 bagian:** pengertian, sejarah singkat, jenis DBMS, fungsi DBMS, peran di
+industri, client-server, pilihan DBMS, cara instalasi, kelompok perintah SQL,
+inti yang perlu diingat.
+
+**Tanda "(Tambahan)"** — learner menandai bagian yang **bukan dari modul**.
+Pemisahan yang benar: materi asli vs tambahan sendiri.
+
+### Koreksi terhadap materi asli — dua
+
+| #   | Koreksi                                                                    |
+|-----|----------------------------------------------------------------------------|
+| 1   | *"modul menyebut Edgar Frank membuat hard disk — yang tepat ada di tabel"* |
+| 2   | *"MySQL 8.0 berakhir April 2026 — pilih 8.4 LTS"*                          |
+
+**Yang kedua bukan koreksi kecil** — itu informasi yang bisa membuat instalasi
+gagal. Learner memeriksa sendiri.
+
+### Tambahan yang dibuat sendiri
+
+| Isi                                 | Keterangan                    |
+|-------------------------------------|-------------------------------|
+| Sejarah DBMS 1950-an sampai 2000-an | di luar modul                 |
+| DDL, DML, DCL, TCL                  | di luar modul                 |
+| Contoh SQL di DB Browser for SQLite | di luar modul                 |
+| Nomor telepon pakai TEXT            | angka 0 di depan tidak hilang |
+| SQLite tidak punya GRANT dan REVOKE |                               |
+| Web server bukan server basis data  |                               |
+
+### Aturan kebersihan repo — ditegaskan learner
+
+> *"jangan sampai di repository hasil belajar course kita ada sebut nama
+> platform atau lain lain — itu bahaya"*
+
+**Dibersihkan 2026-12-24:**
+
+| Yang dihapus                | Di mana                                                |
+|-----------------------------|--------------------------------------------------------|
+| 7 sebutan nama platform     | `Course/Jadwal`, `Course/Progress`, `LOWONGAN_BACKEND` |
+| Path folder catatan pribadi | tidak lagi ditulis di repo                             |
+| Nama program                | `Course/Jadwal`, `Course/README`                       |
+
+**Sekarang: 0 sebutan** di seluruh repo. Folder catatan pribadi learner tidak
+diubah — itu di luar repo.

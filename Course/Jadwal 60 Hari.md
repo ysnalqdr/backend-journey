@@ -2,7 +2,7 @@
 
 **Dibuat:** 2026-11-23 · **Ditulis ulang:** 2026-12-23
 
-**Kelas:** Bangun Negeri (DBN) 2026 · **Tenggat SQL:** 2027-01-12 19:07
+**Tenggat SQL:** 2027-01-12 19:07
 
 ---
 
@@ -40,7 +40,7 @@
 | 5 Basic Query     | 15    | belum      |
 | 6 Penutup         | 2     | belum      |
 
-**Sisa 29 item** dalam 20 hari.
+**Sisa 24 item** dalam 19 hari.
 
 **JOIN, aggregate, subquery, index, normalisasi tidak ada di kelas ini** —
 topik Journey `12_Sql Join` dan `13_Database Design` tetap harus dari Journey.
@@ -64,11 +64,12 @@ topik Journey `12_Sql Join` dan `13_Database Design` tetap harus dari Journey.
 
 ## Catatan belajar — lokasi
 
-**Di luar repo:** `D:\Catatan\Dicoding\SQL`
+**Di luar repo.** Folder pribadi learner — tidak ditulis di sini.
 
-| File                                                     | Isi               |
-|----------------------------------------------------------|-------------------|
-| `Rangkuman Dicoding Pengenalan Data dan Basis Data.docx` | rangkuman modul 2 |
+| File              | Isi                            |
+|-------------------|--------------------------------|
+| rangkuman modul 2 | Pengenalan Data dan Basis Data |
+| rangkuman modul 3 | DBMS                           |
 
 **Alasan:** materi course tidak boleh dipublikasikan — repo publik.
 

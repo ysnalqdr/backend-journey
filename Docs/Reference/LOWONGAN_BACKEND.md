@@ -9,22 +9,22 @@ lowongan, lalu dibandingkan dengan kurikulum Journey.
 
 ## Sumber yang dibaca
 
-| Perusahaan                    | Level                      | Negara    |
-|-------------------------------|----------------------------|-----------|
-| Apple                         | mid Java backend           | China     |
-| Traveloka                     | senior backend             | China     |
-| Grab                          | fresh graduate backend     | Jakarta   |
-| Shopee                        | 2027 graduate backend      | Singapore |
-| Vodafone (VOIS)               | Java Spring Boot           | India     |
-| Nusantech                     | backend Java Spring        | Indonesia |
-| CFX                           | senior backend             | Jakarta   |
-| Deptech Digital               | Java backend               | Jakarta   |
-| DOT Indonesia (Dicoding Jobs) | junior-intermediate        | remote    |
-| EDTS / Elevenia               | associate backend          | Jakarta   |
-| Orange Inovasi Digital        | backend intern             | Jakarta   |
-| IBM                           | backend intern             | —         |
-| Microsoft                     | cloud & distributed intern | —         |
-| Indoweb                       | Go backend                 | Kediri    |
+| Perusahaan             | Level                      | Negara    |
+|------------------------|----------------------------|-----------|
+| Apple                  | mid Java backend           | China     |
+| Traveloka              | senior backend             | China     |
+| Grab                   | fresh graduate backend     | Jakarta   |
+| Shopee                 | 2027 graduate backend      | Singapore |
+| Vodafone (VOIS)        | Java Spring Boot           | India     |
+| Nusantech              | backend Java Spring        | Indonesia |
+| CFX                    | senior backend             | Jakarta   |
+| Deptech Digital        | Java backend               | Jakarta   |
+| DOT Indonesia          | junior-intermediate        | remote    |
+| EDTS / Elevenia        | associate backend          | Jakarta   |
+| Orange Inovasi Digital | backend intern             | Jakarta   |
+| IBM                    | backend intern             | —         |
+| Microsoft              | cloud & distributed intern | —         |
+| Indoweb                | Go backend                 | Kediri    |
 
 Plus template dari roadmap.sh, homerun, cutshort, dan daftar ATS keyword.
 

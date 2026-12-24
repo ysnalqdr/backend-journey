@@ -14,7 +14,7 @@
 | Working Skills        | **10 dari 11**                  |
 | Health check          | **46/52 (88%)**                 |
 
-**Lanjutkan dari:** SQL modul 3 — Database Management System (5 item).
+**Lanjutkan dari:** SQL modul 4 — Pengenalan SQL (7 item).
 
 **Tenggat SQL: 12 Jan 2027, 19:07.** Dari 21 Des = **22 hari**.
 44 item dalam 22 hari = **2 item per hari**.
@@ -88,8 +88,7 @@ lalu **100%**. Progres materi 44 dari 111 (39%).
 
 ---
 
-Kelas course dari program **Bangun Negeri (DBN) 2026**, dikerjakan berdampingan
-dengan Backend Journey.
+Kelas course dikerjakan berdampingan dengan Backend Journey.
 
 **Mulai:** 2026-11-24 · **Selesai:** 2027-01-22 · **Total:** 60 hari
 

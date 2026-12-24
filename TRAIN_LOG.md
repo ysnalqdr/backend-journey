@@ -376,12 +376,12 @@ Beban: 1 jam 26 menit/hari untuk JS (32 hari), 24 menit/hari untuk SQL (28 hari)
 
 **Dampak:** mulai besok ada dua sumber. Harus diputuskan mana yang jadi input.
 
-| Sumber                   | Peran                                     |
-|--------------------------|-------------------------------------------|
-| **course**               | input materi (menggantikan video YouTube) |
-| **Gerbang Journey**      | latihan dan uji paham                     |
-| ~~YouTube PZN~~          | **dibatalkan** — duplikat dengan course   |
-| ~~9 pertanyaan ChatGPT~~ | **dibatalkan** — duplikat dengan course   |
+| Sumber              | Peran                                     |
+|---------------------|-------------------------------------------|
+| **course**          | input materi (menggantikan video YouTube) |
+| **Gerbang Journey** | latihan dan uji paham                     |
+| ~~YouTube PZN~~     | **dibatalkan** — duplikat dengan course   |
+| ~~9 pertanyaan AI~~ | **dibatalkan** — duplikat dengan course   |
 
 Alasan: course JS mengajarkan topik yang sama. Menonton video 50 menit untuk
 topik yang diajarkan besok = kerja dua kali untuk satu hasil. Audit 2026-11-19
@@ -412,7 +412,7 @@ Total ±2 jam 5 menit.
 
 **Target:** konsep 1-3 lulus, dan course hari 1 tercatat.
 
-**Yang tidak dikerjakan:** video YouTube, 9 pertanyaan ChatGPT. Dibatalkan.
+**Yang tidak dikerjakan:** video YouTube, 9 pertanyaan AI. Dibatalkan.
 
 ---
 
