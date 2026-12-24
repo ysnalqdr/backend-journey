@@ -2,7 +2,7 @@
 
 Satu file per modul. **Daftar konsep dan refleksi — bukan materi.**
 
-Materi lengkap ada di catatan pribadi learner, di luar repo.
+**Tidak ada salinan materi — baik di repo maupun di luar repo.**
 
 ---
 
@@ -15,7 +15,12 @@ Materi lengkap ada di catatan pribadi learner, di luar repo.
 | Refleksi sendiri   | Soal kuis                |
 | Pertanyaan terbuka | Teks materi              |
 
-**Alasan:** repo ini publik. Materi course tidak boleh dipublikasikan.
+**Alasan:** repo ini publik, dan materi course dilindungi hak cipta.
+Menyalin — ke repo atau ke folder pribadi — tetap penggandaan.
+
+**Keputusan 2026-12-24:** learner menghapus semua salinan materi dari
+folder pribadi setelah membaca soal hak cipta. Yang tersisa hanya catatan
+ini — daftar konsep dan refleksi sendiri.
 
 ---
 

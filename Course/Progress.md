@@ -313,8 +313,8 @@ beserta jawaban learner.
 
 **Rekomendasi: A.** Cukup cepat, dan mencegah yang berikutnya.
 
-**Untuk materi yang kamu salin:** simpan di luar repo, atau di folder yang
-di-`.gitignore`. Jangan di `Course/`.
+**Untuk materi yang kamu salin:** **jangan disimpan sama sekali.**
+Keputusan 2026-12-24 — lihat bagian *"Hak cipta — semua salinan dihapus"*.
 
 ---
 
@@ -499,21 +499,15 @@ numerik (diskrit, kontinu); kategorikal (nominal, ordinal).
 | Sisa        | 29 item                 |
 | Berikutnya  | modul 3 — DBMS (5 item) |
 
-### Rangkuman learner — di luar repo
-
-**Catatan ada di folder pribadi — bukan di repo.** Path tidak ditulis di sini.
+### Rangkuman learner — **sudah dihapus 2026-12-24**
 
 | Modul | Rangkuman                      |
 |-------|--------------------------------|
 | 2     | Pengenalan Data dan Basis Data |
 | 3     | DBMS                           |
 
-**Alasan di luar repo:** materi course tidak boleh dipublikasikan —
-repo Backend Journey publik.
-
-**Isi rangkuman (9 bagian):** apa itu data, jenis data, tipe data, dataset vs
-basis data, basis data relasional (istilah), NoSQL, ACID/BASE, aljabar
-relasional, ERD, plus 5 latihan mandiri dengan kunci.
+**Dihapus learner** setelah membaca soal hak cipta. Lihat bagian
+*"Hak cipta — semua salinan dihapus"* di bawah.
 
 ### Catatan tentang kualitas rangkuman
 
@@ -540,13 +534,9 @@ relasional, ERD, plus 5 latihan mandiri dengan kunci.
 
 **Tanggal merah — learner tetap lanjut.**
 
-### Rangkuman DBMS — di folder pribadi
+### Rangkuman DBMS — **sudah dihapus 2026-12-24**
 
-**10 bagian:** pengertian, sejarah singkat, jenis DBMS, fungsi DBMS, peran di
-industri, client-server, pilihan DBMS, cara instalasi, kelompok perintah SQL,
-inti yang perlu diingat.
-
-**Tanda "(Tambahan)"** — learner menandai bagian yang **bukan dari modul**.
+**Tanda "(Tambahan)"** — learner menandai bagian yang bukan dari modul.
 Pemisahan yang benar: materi asli vs tambahan sendiri.
 
 ### Koreksi terhadap materi asli — dua
@@ -585,3 +575,51 @@ gagal. Learner memeriksa sendiri.
 
 **Sekarang: 0 sebutan** di seluruh repo. Folder catatan pribadi learner tidak
 diubah — itu di luar repo.
+
+---
+
+## 2026-12-24 (Kamis) — hak cipta: semua salinan materi dihapus
+
+Learner membaca tentang hak cipta, lalu memutuskan:
+
+> *"setelah aku baca tentang hak cipta itu gak boleh itu termasuk dalam
+> penggadaan dan aku rasa yang sudah tercatat di jadikan bahan belajar saja
+> asal jangan sampai menyebut nama coursenya"*
+
+### Yang dihapus
+
+| Lokasi                         | Isi                           | Status              |
+|--------------------------------|-------------------------------|---------------------|
+| Folder catatan pribadi learner | 2 file rangkuman (modul 2, 3) | **dihapus learner** |
+| Folder `D:\Catatan\`           | tinggal folder kosong         | —                   |
+
+### Yang dipertahankan
+
+| Lokasi                       | Isi     | Kenapa aman                                 |
+|------------------------------|---------|---------------------------------------------|
+| `Course/Catatan/JavaScript/` | 13 file | daftar konsep + refleksi — **bukan materi** |
+| `Course/Catatan/SQL/`        | 3 file  | daftar konsep + refleksi — **bukan materi** |
+
+**Tidak ada penjelasan, tidak ada definisi panjang, tidak ada contoh kode
+dari course.** Hanya nama konsep, istilah, dan refleksi sendiri.
+
+### Aturan baru — 2026-12-24
+
+| #   | Aturan                                                                           |
+|-----|----------------------------------------------------------------------------------|
+| 1   | **Tidak ada salinan materi** — di repo **maupun** di luar repo                   |
+| 2   | Yang boleh: daftar konsep, istilah, refleksi sendiri, pertanyaan                 |
+| 3   | Tidak menyebut nama platform                                                     |
+| 4   | Materi yang sudah dipelajari → **dipakai sebagai bahan belajar**, bukan disimpan |
+
+**Perubahan dari aturan sebelumnya:** dulu "boleh simpan di luar repo".
+Sekarang **tidak boleh sama sekali** — menyalin ke folder pribadi tetap
+penggandaan.
+
+### Yang berubah di repo
+
+| File                       | Perubahan                                                |
+|----------------------------|----------------------------------------------------------|
+| `Course/Catatan/README.md` | aturan hak cipta ditambahkan                             |
+| `Course/Jadwal 60 Hari.md` | bagian catatan — hanya `Course/Catatan/`                 |
+| `Course/Progress.md`       | bagian "rangkuman di folder pribadi" → **sudah dihapus** |

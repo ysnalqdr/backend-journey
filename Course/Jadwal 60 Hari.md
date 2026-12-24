@@ -62,16 +62,12 @@ topik Journey `12_Sql Join` dan `13_Database Design` tetap harus dari Journey.
 
 ---
 
-## Catatan belajar — lokasi
+## Catatan belajar
 
-**Di luar repo.** Folder pribadi learner — tidak ditulis di sini.
+**Hanya di `Course/Catatan/`** — daftar konsep dan refleksi sendiri.
 
-| File              | Isi                            |
-|-------------------|--------------------------------|
-| rangkuman modul 2 | Pengenalan Data dan Basis Data |
-| rangkuman modul 3 | DBMS                           |
-
-**Alasan:** materi course tidak boleh dipublikasikan — repo publik.
+**Tidak ada salinan materi** — di repo maupun di luar repo.
+Keputusan 2026-12-24: semua salinan materi dihapus.
 
 ---
 
