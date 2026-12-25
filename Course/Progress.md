@@ -609,20 +609,24 @@ Tidak ada penjelasan, tidak ada definisi panjang, tidak ada contoh kode.
 
 ---
 
-## 2026-12-25 (Jumat) — modul 4 dimulai
+## 2026-12-25 (Jumat) — modul 4 selesai
 
-|             |                                                 |
-|-------------|-------------------------------------------------|
-| Modul 4     | **4.1 dan 4.2 selesai**                         |
-| Sedang      | 4.3 DML                                         |
-| Progres SQL | **20 / 44 (45%)** — belum bertambah sampai kuis |
+|             |                                  |
+|-------------|----------------------------------|
+| Modul 4     | **7/7 — lulus**                  |
+| Progres SQL | **27 / 44 (61%)**                |
+| Sisa        | 17 item — modul 5 (15) dan 6 (2) |
 
 ### Yang dipelajari hari ini
 
-| Materi | Isi                                          |
-|--------|----------------------------------------------|
-| 4.1    | sejarah SQL, DDL, DML                        |
-| 4.2    | `CREATE TABLE`, `DROP TABLE`, `VIEW`, `NULL` |
+| Materi  | Isi                                                       |
+|---------|-----------------------------------------------------------|
+| 4.1     | sejarah SQL, DDL, DML                                     |
+| 4.2     | `CREATE TABLE`, `DROP TABLE`, `VIEW`, `NULL`              |
+| 4.3     | DML: `SELECT`, `INSERT`, `DELETE`, `UPDATE`               |
+| 4.4     | Constraints: `NOT NULL`, `UNIQUE`, `PRIMARY KEY`, `INDEX` |
+| 4.5     | Diagram: entity, ERD                                      |
+| 4.6-4.7 | rangkuman + kuis                                          |
 
 **Praktik:** DB Browser for SQLite — sudah diinstal learner.
 
@@ -647,3 +651,26 @@ Tidak ada penjelasan, tidak ada definisi panjang, tidak ada contoh kode.
 | `Course/Progress.md`       | bagian aturan → disederhanakan |
 
 **Aturan tetap berlaku — hanya tidak ditulis.**
+
+### Yang masih sulit — catatan learner
+
+> *"aku rasa aku benar benar masih kesusahan di materi update, delete,
+> dan juga index"*
+
+| #   | Yang sulit |
+|-----|------------|
+| 1   | `UPDATE`   |
+| 2   | `DELETE`   |
+| 3   | `INDEX`    |
+
+**Ini bukan kegagalan — ini daftar yang harus dilatih.**
+
+**Tiga hal yang paling sering salah:**
+
+| #   | Jebakan                                            |
+|-----|----------------------------------------------------|
+| 1   | Lupa `WHERE` → seluruh baris berubah atau terhapus |
+| 2   | `DELETE` vs `DROP TABLE` — baris vs struktur       |
+| 3   | `INDEX` mempercepat baca, tapi memperlambat tulis  |
+
+**Kembali ke ini setelah modul 5** — karena di situ ketiganya dipakai berulang.
