@@ -98,7 +98,7 @@ Progres materi saat itu: 44 dari 111 (39%).
 | 2    | 22 Des  | 2.1-2.4                | mulai | 3/7 materi               |
 | 3    | 23 Des  | 2.5-2.7                | lulus | **modul 2 selesai, 7/7** |
 | 4    | 24 Des  | modul 3 DBMS           | lulus | **modul 3 selesai, 5/5** |
-| 5    | 25 Des  | modul 4 Pengenalan SQL |       | 7 item                   |
+| 5    | 25 Des  | modul 4 Pengenalan SQL | mulai | 4.1-4.2 selesai          |
 | 6    | 26 Des  | 5.1-5.6                |       | 6 item                   |
 | 7    | 27 Des  | 5.7-5.12               |       | 6 item                   |
 | 8    | 28 Des  | 5.13-5.15 + modul 6    |       | 5 item                   |
@@ -313,8 +313,7 @@ beserta jawaban learner.
 
 **Rekomendasi: A.** Cukup cepat, dan mencegah yang berikutnya.
 
-**Untuk materi yang kamu salin:** **jangan disimpan sama sekali.**
-Keputusan 2026-12-24 — lihat bagian *"Hak cipta — semua salinan dihapus"*.
+**Untuk materi yang kamu salin:** jangan disimpan.
 
 ---
 
@@ -506,8 +505,7 @@ numerik (diskrit, kontinu); kategorikal (nominal, ordinal).
 | 2     | Pengenalan Data dan Basis Data |
 | 3     | DBMS                           |
 
-**Dihapus learner** setelah membaca soal hak cipta. Lihat bagian
-*"Hak cipta — semua salinan dihapus"* di bawah.
+**Dihapus learner.** Lihat bagian *"2026-12-24 — catatan materi dihapus"*.
 
 ### Catatan tentang kualitas rangkuman
 
@@ -578,48 +576,74 @@ diubah — itu di luar repo.
 
 ---
 
-## 2026-12-24 (Kamis) — hak cipta: semua salinan materi dihapus
+## 2026-12-24 (Kamis) — catatan materi dihapus
 
-Learner membaca tentang hak cipta, lalu memutuskan:
+Learner memutuskan menghapus semua salinan materi yang tersimpan.
 
-> *"setelah aku baca tentang hak cipta itu gak boleh itu termasuk dalam
-> penggadaan dan aku rasa yang sudah tercatat di jadikan bahan belajar saja
-> asal jangan sampai menyebut nama coursenya"*
+| Lokasi                         | Isi                           | Status                        |
+|--------------------------------|-------------------------------|-------------------------------|
+| Folder catatan pribadi learner | 2 file rangkuman (modul 2, 3) | **dihapus learner**           |
+| `Course/Catatan/JavaScript/`   | 13 file                       | dipertahankan — daftar konsep |
+| `Course/Catatan/SQL/`          | 3 file                        | dipertahankan — daftar konsep |
 
-### Yang dihapus
+**Yang ditulis di repo: daftar konsep, istilah, refleksi sendiri, pertanyaan.**
+Tidak ada penjelasan, tidak ada definisi panjang, tidak ada contoh kode.
 
-| Lokasi                         | Isi                           | Status              |
-|--------------------------------|-------------------------------|---------------------|
-| Folder catatan pribadi learner | 2 file rangkuman (modul 2, 3) | **dihapus learner** |
-| Folder `D:\Catatan\`           | tinggal folder kosong         | —                   |
+### Aturan yang berlaku
 
-### Yang dipertahankan
-
-| Lokasi                       | Isi     | Kenapa aman                                 |
-|------------------------------|---------|---------------------------------------------|
-| `Course/Catatan/JavaScript/` | 13 file | daftar konsep + refleksi — **bukan materi** |
-| `Course/Catatan/SQL/`        | 3 file  | daftar konsep + refleksi — **bukan materi** |
-
-**Tidak ada penjelasan, tidak ada definisi panjang, tidak ada contoh kode
-dari course.** Hanya nama konsep, istilah, dan refleksi sendiri.
-
-### Aturan baru — 2026-12-24
-
-| #   | Aturan                                                                           |
-|-----|----------------------------------------------------------------------------------|
-| 1   | **Tidak ada salinan materi** — di repo **maupun** di luar repo                   |
-| 2   | Yang boleh: daftar konsep, istilah, refleksi sendiri, pertanyaan                 |
-| 3   | Tidak menyebut nama platform                                                     |
-| 4   | Materi yang sudah dipelajari → **dipakai sebagai bahan belajar**, bukan disimpan |
-
-**Perubahan dari aturan sebelumnya:** dulu "boleh simpan di luar repo".
-Sekarang **tidak boleh sama sekali** — menyalin ke folder pribadi tetap
-penggandaan.
+| #   | Aturan                                                             |
+|-----|--------------------------------------------------------------------|
+| 1   | Yang ditulis: daftar konsep, istilah, refleksi sendiri, pertanyaan |
+| 2   | Tidak menyebut nama platform                                       |
+| 3   | Materi yang sudah dipelajari → **dipakai sebagai bahan belajar**   |
 
 ### Yang berubah di repo
 
 | File                       | Perubahan                                                |
 |----------------------------|----------------------------------------------------------|
-| `Course/Catatan/README.md` | aturan hak cipta ditambahkan                             |
+| `Course/Catatan/README.md` | bagian aturan disederhanakan                             |
 | `Course/Jadwal 60 Hari.md` | bagian catatan — hanya `Course/Catatan/`                 |
 | `Course/Progress.md`       | bagian "rangkuman di folder pribadi" → **sudah dihapus** |
+
+---
+
+---
+
+## 2026-12-25 (Jumat) — modul 4 dimulai
+
+|             |                                                 |
+|-------------|-------------------------------------------------|
+| Modul 4     | **4.1 dan 4.2 selesai**                         |
+| Sedang      | 4.3 DML                                         |
+| Progres SQL | **20 / 44 (45%)** — belum bertambah sampai kuis |
+
+### Yang dipelajari hari ini
+
+| Materi | Isi                                          |
+|--------|----------------------------------------------|
+| 4.1    | sejarah SQL, DDL, DML                        |
+| 4.2    | `CREATE TABLE`, `DROP TABLE`, `VIEW`, `NULL` |
+
+**Praktik:** DB Browser for SQLite — sudah diinstal learner.
+
+### Catatan
+
+- Sejarah SQL: Codd 1970 → System R → SQUARE → SEQUEL → SQL
+- VIEW: tabel virtual — dibuat saat query, tidak tinggal di basis data
+- `NOT NULL` — kolom tidak boleh kosong
+
+**Catatan modul 4:** `Course/Catatan/SQL/04_Pengenalan Structured Query Language.md`
+
+### Aturan yang ditulis di berkas — dihapus learner
+
+> *"hapus saja itu peraturan yang wajib — tidak perlu ditulis di dalam berkas"*
+
+**Yang dihapus dari repo:**
+
+| File                       | Yang dihapus                   |
+|----------------------------|--------------------------------|
+| `Course/Catatan/README.md` | bagian alasan                  |
+| `Course/Jadwal 60 Hari.md` | kalimat keputusan              |
+| `Course/Progress.md`       | bagian aturan → disederhanakan |
+
+**Aturan tetap berlaku — hanya tidak ditulis.**

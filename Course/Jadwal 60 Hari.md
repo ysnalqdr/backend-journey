@@ -66,9 +66,6 @@ topik Journey `12_Sql Join` dan `13_Database Design` tetap harus dari Journey.
 
 **Hanya di `Course/Catatan/`** — daftar konsep dan refleksi sendiri.
 
-**Tidak ada salinan materi** — di repo maupun di luar repo.
-Keputusan 2026-12-24: semua salinan materi dihapus.
-
 ---
 
 ## Kalau tertinggal
