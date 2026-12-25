@@ -8,23 +8,26 @@
 
 **4.1 Mengenal Teori SQL**
 
-- Sejarah SQL: 1970, E. F. Codd, model relasional, DSL/Alpha
+- Sejarah SQL: 1970, E. F. Codd — model relasional, DSL/Alpha
 - System R — proyek IBM
 - SQUARE → SEQUEL → SQL
 - Standar ANSI: 1986, 1989, 1992, 1999
 - DDL: kelompok perintah untuk struktur
 - DML: kelompok perintah untuk isi data
+- DML: `INSERT`, `SELECT`, `UPDATE`, `DELETE`
 
 **4.2 Data Definition Language**
 
 - Tabel: kolom dan baris
 - `CREATE TABLE`
-- Tipe data pada tabel: integer, boolean, float, char, dan lain-lain
+- Tipe data pada tabel: integer, boolean, float, char
 - `NULL` dan `NOT NULL`
 - `DROP TABLE`
 - `VIEW`: tabel virtual
-- Alasan memakai VIEW: perubahan struktur, query kompleks, informasi sensitif
-- Praktik: DB Browser for SQLite — New Database, Fields, Browse Data, Execute SQL
+- Alasan memakai VIEW: perubahan struktur, query kompleks,
+  informasi sensitif
+- Praktik: DB Browser for SQLite — New Database, Fields, Browse Data,
+  Execute SQL
 
 **4.3 Data Manipulation Language** — belum
 
@@ -50,6 +53,8 @@
 | `NULL`         | nilai kosong                                 |
 | `NOT NULL`     | kolom tidak boleh kosong                     |
 | VIEW           | tabel virtual yang dibuat saat query         |
+| System R       | proyek IBM — cikal bakal SQL                 |
+| ANSI           | badan standar SQL                            |
 
 ---
 
