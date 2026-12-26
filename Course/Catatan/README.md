@@ -45,10 +45,10 @@ Satu file per modul. **Daftar konsep dan refleksi — bukan materi.**
 | 2   | Pengenalan Data dan Basis Data       | 7    | 23 Des  |
 | 3   | Database Management System           | 5    | 24 Des  |
 | 4   | Pengenalan Structured Query Language | 7    | belum   |
-| 5   | Basic Query                          | 15   | belum   |
+| 5   | Basic Query                          | 15   | 26 Des  |
 | 6   | Penutup                              | 2    | belum   |
 
-**Progres: 36 / 44 (82%).**
+**Progres: 42 / 44 (95%).**
 
 ---
 

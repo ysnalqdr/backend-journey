@@ -92,31 +92,31 @@ Progres materi saat itu: 44 dari 111 (39%).
 
 **JOIN, aggregate, subquery, index, normalisasi TIDAK ada di kelas ini.**
 
-| Hari | Tanggal | Modul                  | Hasil | Catatan                  |
-|------|---------|------------------------|-------|--------------------------|
-| 1    | 21 Des  | modul 1                | lulus | 8 item                   |
-| 2    | 22 Des  | 2.1-2.4                | mulai | 3/7 materi               |
-| 3    | 23 Des  | 2.5-2.7                | lulus | **modul 2 selesai, 7/7** |
-| 4    | 24 Des  | modul 3 DBMS           | lulus | **modul 3 selesai, 5/5** |
-| 5    | 25 Des  | modul 4 Pengenalan SQL | mulai | 4.1-4.2 selesai          |
-| 6    | 26 Des  | 5.1-5.9                | lulus | **5.1-5.9 selesai**      |
-| 7    | 27 Des  | 5.7-5.12               |       | 6 item                   |
-| 8    | 28 Des  | 5.13-5.15 + modul 6    |       | 5 item                   |
-| 9    | 29 Des  | cadangan               |       |                          |
-| 10   | 30 Des  | cadangan               |       |                          |
-| 11   | 31 Des  | cadangan               |       |                          |
-| 12   | 1 Jan   | cadangan               |       |                          |
-| 13   | 2 Jan   | cadangan               |       |                          |
-| 14   | 3 Jan   | cadangan               |       |                          |
-| 15   | 4 Jan   | cadangan               |       |                          |
-| 16   | 5 Jan   | cadangan               |       |                          |
-| 17   | 6 Jan   | cadangan               |       |                          |
-| 18   | 7 Jan   | cadangan               |       |                          |
-| 19   | 8 Jan   | cadangan               |       |                          |
-| 20   | 9 Jan   | cadangan               |       |                          |
-| 21   | 10 Jan  | cadangan               |       |                          |
-| 22   | 11 Jan  | cadangan               |       |                          |
-| 23   | 12 Jan  | **tenggat 19:07**      |       |                          |
+| Hari | Tanggal | Modul                  | Hasil | Catatan                    |
+|------|---------|------------------------|-------|----------------------------|
+| 1    | 21 Des  | modul 1                | lulus | 8 item                     |
+| 2    | 22 Des  | 2.1-2.4                | mulai | 3/7 materi                 |
+| 3    | 23 Des  | 2.5-2.7                | lulus | **modul 2 selesai, 7/7**   |
+| 4    | 24 Des  | modul 3 DBMS           | lulus | **modul 3 selesai, 5/5**   |
+| 5    | 25 Des  | modul 4 Pengenalan SQL | mulai | 4.1-4.2 selesai            |
+| 6    | 26 Des  | 5.1-5.15               | lulus | **modul 5 selesai, 15/15** |
+| 7    | 27 Des  | 5.7-5.12               |       | 6 item                     |
+| 8    | 28 Des  | 5.13-5.15 + modul 6    |       | 5 item                     |
+| 9    | 29 Des  | cadangan               |       |                            |
+| 10   | 30 Des  | cadangan               |       |                            |
+| 11   | 31 Des  | cadangan               |       |                            |
+| 12   | 1 Jan   | cadangan               |       |                            |
+| 13   | 2 Jan   | cadangan               |       |                            |
+| 14   | 3 Jan   | cadangan               |       |                            |
+| 15   | 4 Jan   | cadangan               |       |                            |
+| 16   | 5 Jan   | cadangan               |       |                            |
+| 17   | 6 Jan   | cadangan               |       |                            |
+| 18   | 7 Jan   | cadangan               |       |                            |
+| 19   | 8 Jan   | cadangan               |       |                            |
+| 20   | 9 Jan   | cadangan               |       |                            |
+| 21   | 10 Jan  | cadangan               |       |                            |
+| 22   | 11 Jan  | cadangan               |       |                            |
+| 23   | 12 Jan  | **tenggat 19:07**      |       |                            |
 
 **Target: SQL selesai 28 Des** — 15 hari sebelum tenggat.
 
@@ -679,12 +679,11 @@ Tidak ada penjelasan, tidak ada definisi panjang, tidak ada contoh kode.
 
 ## 2026-12-26 (Sabtu) — modul 5 dimulai, praktik SQL
 
-|             |                             |
-|-------------|-----------------------------|
-| Modul 5     | **5.1–5.9 selesai**         |
-| Sedang      | **5.10 LIMIT**              |
-| Progres SQL | **36 / 44 (82%)**           |
-| Sisa        | 8 item — 5.10-5.15, modul 6 |
+|             |                      |
+|-------------|----------------------|
+| Modul 5     | **15/15 — lulus**    |
+| Progres SQL | **42 / 44 (95%)**    |
+| Sisa        | **2 item** — modul 6 |
 
 ### Yang dipelajari hari ini
 
@@ -735,5 +734,26 @@ membaca materi.
 
 > *"aku sekarang semuanya paham"*
 
-**Yang kemarin sulit (`UPDATE`, `DELETE`, `INDEX`) — `UPDATE` sudah dilewati
-hari ini (5.8). `DELETE` di 5.12. `INDEX` tidak ada di modul 5.**
+**Yang kemarin sulit (`UPDATE`, `DELETE`, `INDEX`):** `UPDATE` 5.8 ✅,
+`DELETE` 5.12 ✅, `INDEX` tidak ada di modul 5.
+
+### 5.10–5.15 — selesai juga
+
+| Materi | Isi                              |
+|--------|----------------------------------|
+| 5.10   | `LIMIT` — membatasi jumlah baris |
+| 5.11   | `OFFSET` — melompati baris awal  |
+| 5.12   | `DELETE` — menghapus baris       |
+| 5.13   | Latihan Basic Query              |
+| 5.14   | Rangkuman                        |
+| 5.15   | Kuis                             |
+
+**Praktik `DELETE`:** learner menambah baris dengan `INSERT`, lalu menghapusnya
+kembali — `Stasiun.db` kembali 10 baris. Siklus INSERT → DELETE dilatih utuh.
+
+### Sisa 2 item — modul 6
+
+| #   | Materi          |
+|-----|-----------------|
+| 6.1 | Rangkuman Kelas |
+| 6.2 | **Ujian Akhir** |

@@ -1,6 +1,6 @@
 # 05 — Basic Query
 
-**Modul:** 5 · **Item:** 15 · **Status:** sedang — 5.1 sampai 5.9 selesai
+**Modul:** 5 · **Item:** 15 · **Selesai:** 2026-12-26
 
 ---
 
@@ -62,17 +62,31 @@
 - `ASC` — kecil ke besar, A ke Z
 - `DESC` — besar ke kecil, Z ke A
 
-**5.10 LIMIT** — sedang
+**5.10 LIMIT**
 
-**5.11 OFFSET** — belum
+- `LIMIT` — membatasi jumlah baris yang ditampilkan
+- Paling berguna bersama `ORDER BY`
 
-**5.12 DELETE** — belum
+**5.11 OFFSET**
 
-**5.13 Latihan Basic Query** — belum
+- `OFFSET` — melompati sejumlah baris dari awal
+- `LIMIT` + `OFFSET` — mengambil potongan di tengah
+- Offset 1 → baris kedua naik ke posisi pertama
 
-**5.14 Rangkuman** — belum
+**5.12 DELETE**
 
-**5.15 Kuis** — belum
+- `DELETE FROM tabel WHERE kondisi;`
+- `DELETE` menghapus baris; `DROP TABLE` menghapus tabel
+- Tanpa `WHERE` → semua baris hilang
+
+**5.13 Latihan Basic Query**
+
+- Studi kasus: data penerbangan
+- Insert, select, limit, offset
+
+**5.14 Rangkuman** — selesai
+
+**5.15 Kuis** — selesai
 
 ---
 
@@ -103,6 +117,9 @@
 - `OR` boleh kolom yang sama.
 - Teks pakai tanda petik tunggal; angka tidak.
 - `ALIAS` hanya mengubah tampilan — bukan datanya.
+- `LIMIT` tanpa `ORDER BY` memberi baris acak — bukan yang "terjauh".
+- `OFFSET` 1 → baris pertama dilewati, baris kedua jadi pertama.
+- `DELETE` tanpa `WHERE` = semua baris hilang.
 
 ---
 

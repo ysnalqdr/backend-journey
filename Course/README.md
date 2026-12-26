@@ -1,26 +1,24 @@
 # Course
 
-## POSISI SEKARANG — 2026-12-21
+## POSISI SEKARANG — 2026-12-26
 
-| Item                  | Nilai                           |
-|-----------------------|---------------------------------|
-| Kelas JavaScript      | **SELESAI — sertifikat terbit** |
-| Progres materi        | **111 / 111 (100%)**            |
-| Modul selesai         | 1-13                            |
-| Submission            | ID 5166177 — **lolos**          |
-| **Kelas kedua (SQL)** | **dimulai — 0 / 44**            |
-| **Tenggat SQL**       | **2027-01-12 19:07**            |
-| Sisa waktu            | **3 minggu 1 hari 4 jam**       |
-| Working Skills        | **10 dari 11**                  |
-| Health check          | **46/52 (88%)**                 |
+| Item             | Nilai                           |
+|------------------|---------------------------------|
+| Kelas JavaScript | **SELESAI — sertifikat terbit** |
+| Progres materi   | **111 / 111 (100%)**            |
+| Modul selesai    | 1-13                            |
+| Submission       | ID 5166177 — **lolos**          |
+| **Kelas SQL**    | **42 / 44 (95%) — modul 1-5**   |
+| **Tenggat SQL**  | **2027-01-12 19:07**            |
+| Sisa waktu       | **17 hari**                     |
+| Working Skills   | **10 dari 11**                  |
+| Health check     | **46/52 (88%)**                 |
 
-**Lanjutkan dari:** SQL 5.10 — LIMIT.
+**Lanjutkan dari:** SQL modul 6 — Rangkuman Kelas (6.1) dan **Ujian Akhir** (6.2).
 
-**Tenggat SQL: 12 Jan 2027, 19:07.** Dari 21 Des = **22 hari**.
-44 item dalam 22 hari = **2 item per hari**.
+**Sisa 2 item.** Kelas SQL selesai kalau ujian akhir lulus.
 
-**Kelas SQL belum punya jadwal sendiri.** `Jadwal 60 Hari.md` masih berisi
-jadwal JavaScript — perlu dibuat yang baru untuk SQL.
+**Jadwal SQL** ada di `Jadwal 60 Hari.md`.
 
 ---
 
