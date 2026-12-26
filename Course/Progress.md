@@ -751,9 +751,20 @@ membaca materi.
 **Praktik `DELETE`:** learner menambah baris dengan `INSERT`, lalu menghapusnya
 kembali — `Stasiun.db` kembali 10 baris. Siklus INSERT → DELETE dilatih utuh.
 
-### Sisa 2 item — modul 6
+### Modul 6 — dimulai
 
-| #   | Materi          |
-|-----|-----------------|
-| 6.1 | Rangkuman Kelas |
-| 6.2 | **Ujian Akhir** |
+| #   | Materi          | Status          |
+|-----|-----------------|-----------------|
+| 6.1 | Rangkuman Kelas | **dibaca**      |
+| 6.2 | **Ujian Akhir** | **nanti malam** |
+
+**Ujian akhir — ketentuan:**
+
+|             |                                 |
+|-------------|---------------------------------|
+| Jumlah soal | 20                              |
+| Durasi      | 30 menit                        |
+| Nilai lulus | **75%** — 15 dari 20            |
+| Kalau gagal | tunggu **60 menit**, lalu ulang |
+
+**Rencana learner:** ujian setelah ibadah dan istirahat, sekitar jam 19.00.
