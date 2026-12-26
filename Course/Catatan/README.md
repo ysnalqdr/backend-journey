@@ -48,7 +48,7 @@ Satu file per modul. **Daftar konsep dan refleksi — bukan materi.**
 | 5   | Basic Query                          | 15   | belum   |
 | 6   | Penutup                              | 2    | belum   |
 
-**Progres: 27 / 44 (61%).**
+**Progres: 36 / 44 (82%).**
 
 ---
 

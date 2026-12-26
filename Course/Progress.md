@@ -99,7 +99,7 @@ Progres materi saat itu: 44 dari 111 (39%).
 | 3    | 23 Des  | 2.5-2.7                | lulus | **modul 2 selesai, 7/7** |
 | 4    | 24 Des  | modul 3 DBMS           | lulus | **modul 3 selesai, 5/5** |
 | 5    | 25 Des  | modul 4 Pengenalan SQL | mulai | 4.1-4.2 selesai          |
-| 6    | 26 Des  | 5.1-5.6                |       | 6 item                   |
+| 6    | 26 Des  | 5.1-5.9                | lulus | **5.1-5.9 selesai**      |
 | 7    | 27 Des  | 5.7-5.12               |       | 6 item                   |
 | 8    | 28 Des  | 5.13-5.15 + modul 6    |       | 5 item                   |
 | 9    | 29 Des  | cadangan               |       |                          |
@@ -674,3 +674,66 @@ Tidak ada penjelasan, tidak ada definisi panjang, tidak ada contoh kode.
 | 3   | `INDEX` mempercepat baca, tapi memperlambat tulis  |
 
 **Kembali ke ini setelah modul 5** — karena di situ ketiganya dipakai berulang.
+
+---
+
+## 2026-12-26 (Sabtu) — modul 5 dimulai, praktik SQL
+
+|             |                             |
+|-------------|-----------------------------|
+| Modul 5     | **5.1–5.9 selesai**         |
+| Sedang      | **5.10 LIMIT**              |
+| Progres SQL | **36 / 44 (82%)**           |
+| Sisa        | 8 item — 5.10-5.15, modul 6 |
+
+### Yang dipelajari hari ini
+
+| Materi | Isi                                      |
+|--------|------------------------------------------|
+| 5.1    | pengenalan, dataset shinkansen_station   |
+| 5.2    | `INSERT INTO` + `VALUES`                 |
+| 5.3    | `SELECT *` dan `SELECT` kolom tertentu   |
+| 5.4    | `WHERE` — numeric vs non-numeric         |
+| 5.5    | `AND`, `OR`, `NOT` + operator pembanding |
+| 5.6    | `LIKE` — `%` dan `_`                     |
+| 5.7    | `ALIAS` — `AS`                           |
+| 5.8    | `UPDATE ... SET ... WHERE`               |
+| 5.9    | `ORDER BY` — `ASC` dan `DESC`            |
+
+### Praktik nyata — learner mengerjakan sendiri
+
+> *"aku banyak belajar hal nihh dan aku belajarnya praktek jugaa yaaa ada di dalam
+> folder belajarku ada di sini D:\Learn Sql\Modul Terakhir dan aku belajar di
+> db browser sqlite"*
+
+**Database yang dibuat learner:**
+
+| Database      | Tabel              | Baris | Isi                              |
+|---------------|--------------------|-------|----------------------------------|
+| `Stasiun.db`  | shinkansen_station | 10    | dataset basic query              |
+| `belajar.db`  | music              | 0     | latihan `UNIQUE` + `PRIMARY KEY` |
+| `latihan1.db` | tabel_penumpang    | 5     | latihan `CREATE TABLE`           |
+
+**Skema `shinkansen_station` dibuat sendiri oleh learner:**
+
+| Kolom               | Tipe    | Constraint |
+|---------------------|---------|------------|
+| station_name        | TEXT    | NOT NULL   |
+| shinkansen_line     | TEXT    | NOT NULL   |
+| year                | INTEGER | NOT NULL   |
+| prefecture          | TEXT    | NOT NULL   |
+| distance_from_tokyo | NUMERIC | —          |
+| company             | TEXT    | —          |
+
+**10 baris data Shinkansen** — Tokyo, Shinigawa, Shin-Yokohama, Odawara,
+Atami, Mishima, Shin-Fuji, Shizouka, Kakegawa, Hamamatsu.
+
+**Ini pertama kali learner menulis SQL di database nyata** — bukan hanya
+membaca materi.
+
+### Catatan
+
+> *"aku sekarang semuanya paham"*
+
+**Yang kemarin sulit (`UPDATE`, `DELETE`, `INDEX`) — `UPDATE` sudah dilewati
+hari ini (5.8). `DELETE` di 5.12. `INDEX` tidak ada di modul 5.**
