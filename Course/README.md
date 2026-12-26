@@ -14,9 +14,9 @@
 | Working Skills   | **10 dari 11**                  |
 | Health check     | **46/52 (88%)**                 |
 
-**Lanjutkan dari:** SQL modul 6 — Rangkuman Kelas (6.1) dan **Ujian Akhir** (6.2).
+**Kedua kelas selesai.** Sertifikat JavaScript dan SQL terbit.
 
-**Sisa 2 item.** Kelas SQL selesai kalau ujian akhir lulus.
+
 
 **Jadwal SQL** ada di `Jadwal 60 Hari.md`.
 

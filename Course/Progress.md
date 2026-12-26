@@ -753,10 +753,10 @@ kembali — `Stasiun.db` kembali 10 baris. Siklus INSERT → DELETE dilatih utuh
 
 ### Modul 6 — dimulai
 
-| #   | Materi          | Status          |
-|-----|-----------------|-----------------|
-| 6.1 | Rangkuman Kelas | **dibaca**      |
-| 6.2 | **Ujian Akhir** | **nanti malam** |
+| #   | Materi          | Status         |
+|-----|-----------------|----------------|
+| 6.1 | Rangkuman Kelas | selesai        |
+| 6.2 | **Ujian Akhir** | **lulus — 80** |
 
 **Ujian akhir — ketentuan:**
 
@@ -767,4 +767,38 @@ kembali — `Stasiun.db` kembali 10 baris. Siklus INSERT → DELETE dilatih utuh
 | Nilai lulus | **75%** — 15 dari 20            |
 | Kalau gagal | tunggu **60 menit**, lalu ulang |
 
-**Rencana learner:** ujian setelah ibadah dan istirahat, sekitar jam 19.00.
+**Hasil ujian akhir — 26 Des 2026:**
+
+|              |           |
+|--------------|-----------|
+| Soal         | 20        |
+| Salah        | 4         |
+| Benar        | 16        |
+| **Nilai**    | **80**    |
+| Syarat lulus | 75        |
+| **Status**   | **LULUS** |
+
+**Sertifikat:** ERZR7LLQNZYV · 26 Des 2026 · berlaku sampai 26 Des 2029
+**Verifikasi:** dicoding.com/certificates/ERZR7LLQNZYV
+
+---
+
+## 2026-12-26 (Sabtu) malam — kelas SQL selesai
+
+|             |                           |
+|-------------|---------------------------|
+| Ujian akhir | **80** — lulus            |
+| Progres SQL | **44 / 44 (100%)**        |
+| Sertifikat  | **terbit** — ERZR7LLQNZYV |
+
+**Dua kelas selesai:**
+
+| Kelas      | Tanggal         | Sertifikat       |
+|------------|-----------------|------------------|
+| JavaScript | 20 Des 2026     | N9ZO0N4RYXG5     |
+| **SQL**    | **26 Des 2026** | **ERZR7LLQNZYV** |
+
+**Durasi SQL:** 21 Des sampai 26 Des = **6 hari** untuk 44 item.
+**Tenggat:** 12 Jan 2027 — selesai **17 hari lebih awal**.
+
+**Sertifikat tersimpan di folder sertifikat learner.**
