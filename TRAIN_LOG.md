@@ -2431,10 +2431,37 @@ Journey terakhir disentuh 18 Des — **9 hari lalu**.
 
 Kelompok yang berubah hanya dua:
 
-| Kelompok | File |
-|---|---|
-| Kode latihan | `Working Skills/Reading/reading_01.js` |
+| Kelompok     | File                                      |
+|--------------|-------------------------------------------|
+| Kode latihan | `Working Skills/Reading/reading_01.js`    |
 | Catatan sesi | `TRAIN_LOG.md`, `Trace.md`, `status.json` |
 
 Kelompok sistem tidak berubah — dilewati, sesuai `FORMAT_LATIHAN.md`.
 Sesi pemanasan juga belum menyentuh `kritis-01`, jadi tidak ada blok baru.
+
+### Blok 2 — `12_For.js` (EASY + MEDIUM)
+
+| #        | Soal                | Jawaban                 |     |
+|----------|---------------------|-------------------------|-----|
+| Easy 1   | totalA - totalB     | `0`                     | ✅   |
+| Easy 2   | i *= 2 di bawah 50  | `6`                     | ✅   |
+| Medium 1 | i <= length         | `10, 20, 30, undefined` | ✅   |
+| Medium 2 | total di dalam loop | `0`                     | ✅   |
+
+**4 dari 4.** Medium 2 sempat dituntun: `console.log(total)` di luar loop mencetak
+`total` luar yang tetap `0` — shadowing.
+
+### Blok 3 — `15_Nested.js` (EASY + MEDIUM)
+
+| #        | Soal               | Jawaban     |     |
+|----------|--------------------|-------------|-----|
+| Easy 1   | 3 × 2 putaran      | `6`         | ✅   |
+| Easy 2   | j += 2             | `6`         | ✅   |
+| Medium 1 | break di loop luar | `4`         | ✅   |
+| Medium 2 | total += i * j     | `12` → `18` | ✅   |
+
+**4 dari 4.** Medium 2 awalnya `12` — salah hitung di kepala, lalu koreksi sendiri
+setelah mengisi tabel baris demi baris.
+
+**Yang terbukti:** `break` di loop luar menghentikan kedua loop; `j += 2` = 3 putaran.
+**Yang masih perlu tabel:** hitungan berlapis — jangan di kepala.
