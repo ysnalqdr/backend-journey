@@ -2375,3 +2375,54 @@ Belum ditulis. Menunggu keputusan learner:
 
 **Yang masih menunggu:** deadline 31 Des (JS saja atau + SQL?).
 **Presentasi berikutnya:** Selasa depan (RPL).
+
+---
+
+## 2026-12-27 (Minggu) — pemanasan: Reading 01 diulang
+
+**Hari ke-49.** Hari pemanasan — tanpa materi baru.
+
+**Protokol buka:** health 47/52 (90%), tree bersih, commit `b849204`.
+Journey terakhir disentuh 18 Des — **9 hari lalu**.
+
+### Blok 1 — Reading 01 (pemanasan)
+
+| #   | Pertanyaan            | Hasil                                         |
+|-----|-----------------------|-----------------------------------------------|
+| 1   | Tipe empat variabel   | 3/4 lalu 4/4 setelah dituntun                 |
+| 1   | Asal data             | 3/4 lalu 4/4 — `statusMember` dari sesi login |
+| 2   | Delapan baris output  | **8/8 benar**                                 |
+| 3   | Input salah (`"abc"`) | `NaN` benar, `valid` = `false` benar          |
+| 4   | Baris paling rapuh    | **dua temuan** — promo baru + tertimpa        |
+| 5   | Nama variabel         | `diskon` lalu `hargaTiket`                    |
+
+### Perbandingan dengan 15 Nov
+
+| #             | 15 Nov                 | 27 Des                   |
+|---------------|------------------------|--------------------------|
+| 1 tipe        | 4/4                    | 3/4 lalu 4/4             |
+| 1 asal        | **belum dijawab**      | 3/4 lalu 4/4             |
+| 2 output      | 8/8                    | 8/8                      |
+| 3 input salah | benar setelah dituntun | `NaN` + `valid` benar    |
+| 4 rapuh       | naluri, alasan belum   | **dua temuan**           |
+| 5 nama        | melebihi kunci         | beda sasaran, lalu benar |
+
+### Yang membaik
+
+- **Soal 4** — dari perasaan jadi dua masalah nyata: promo baru diabaikan, diskon tertimpa
+- **Asal data** — sekarang dijawab: `statusMember` dari sesi login, bukan form
+
+### Yang masih perlu dituntun
+
+- **`valid` tidak dipakai** — perlu beberapa pertanyaan pemandu sebelum learner melihat
+- **Tipe `statusMember`** — dijawab string dulu, lalu boolean setelah melihat `false`
+  tanpa tanda kutip
+
+### Yang dijalankan
+
+`node reading_01.js` — 8 baris output, cocok dengan dugaan learner.
+
+### Status
+
+- `reading-01` — re-check berikutnya 2026-12-31
+- Working Skills: 10 selesai, 1 belum — `kritis-01`

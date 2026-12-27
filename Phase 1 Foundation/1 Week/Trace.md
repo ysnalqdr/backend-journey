@@ -20,6 +20,16 @@ File: `Working Skills/Reading/reading_01.js`
 | 4   | Baris paling rapuh? | "bisa berantakan"   | promo baru diabaikan diam-diam | setengah |
 | 5   | Nama yang diganti?  | `harga`, `jumlah`   | benar, kunci tidak menyebutnya | ya       |
 
+### Re-check 27 Des — pemanasan
+
+| #   | Pertanyaan          | Dugaanku                  | Kenyataan         | Cocok? |
+|-----|---------------------|---------------------------|-------------------|--------|
+| 1   | Apa yang masuk?     | 4 string, dari form       | 1 boolean + login | tidak  |
+| 2   | Apa yang keluar?    | 8 nilai                   | sama              | ya     |
+| 3   | Kalau input salah?  | `NaN`                     | `NaN`, `valid` 0  | ya     |
+| 4   | Baris paling rapuh? | promo baru + tertimpa     | sama              | ya     |
+| 5   | Nama yang diganti?  | `diskon` → `diskonPersen` | `hargaTiket`      | tidak  |
+
 **Yang meleset:**
 - `!Number.isNaN(0)` dijawab `false`. `!` (logical NOT) terlewat. Kejadian ke-2.
 - Pertanyaan 4 dijawab perasaan, bukan alasan
