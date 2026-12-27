@@ -2465,3 +2465,55 @@ setelah mengisi tabel baris demi baris.
 
 **Yang terbukti:** `break` di loop luar menghentikan kedua loop; `j += 2` = 3 putaran.
 **Yang masih perlu tabel:** hitungan berlapis — jangan di kepala.
+
+### Blok 4 — `16_Function.js` (EASY + MEDIUM)
+
+| #        | Soal                | Jawaban                                 |     |
+|----------|---------------------|-----------------------------------------|-----|
+| Easy 1   | kuadrat lalu tambah | `17`                                    | ✅   |
+| Easy 2   | rata3(3, 6, 9)      | `6`                                     | ✅   |
+| Medium 1 | return di tengah    | `sudah boleh`, `selesai`, `belum boleh` | ✅   |
+| Medium 2 | parameter diubah    | `15`, `10`                              | ✅   |
+
+**4 dari 4.** Medium 1: learner melihat `return` menghentikan fungsi sebelum
+`console.log` di dalam. Medium 2: parameter itu lokal — `angka` tetap `10`.
+
+**Catatan:** jawaban Easy 2 ditulis `3 + 6 + 9 / 3` — tanpa kurung. Nilainya 6 karena
+yang dibaca `(3 + 6 + 9) / 3`. Tanda kurung perlu ditulis.
+
+### Blok 5 — `17_Array.js` + `18_Object.js` (EASY)
+
+| #        | Soal                        | Jawaban                 |     |
+|----------|-----------------------------|-------------------------|-----|
+| Array 1  | kelas[1][1]                 | `90`                    | ✅   |
+| Array 2  | length setelah push dan pop | `1, 2, 3` → `3`         | ✅   |
+| Object 1 | titik dan kurung siku       | `Interstellar`, `Nolan` | ✅   |
+| Object 2 | properti tidak ada          | `undefined`             | ✅   |
+
+**4 dari 4.** Array 2 sempat dijawab isi array — lalu dikoreksi sendiri setelah
+pertanyaan `.length`: berapa banyak atau apa isinya.
+
+### Blok 6 — `kritis-01` (belum selesai)
+
+| Soal                         | Status    |
+|------------------------------|-----------|
+| 1 — dua laporan bertentangan | ✅ selesai |
+| 2 — klaim tanpa bukti        | belum     |
+| 3 — yang tidak ada           | belum     |
+| 4 — kapan berhenti           | belum     |
+| 5 — angka yang menipu        | belum     |
+
+**Soal 1 — yang learner temukan:**
+
+| #   | Pertanyaan      | Jawaban                                     |
+|-----|-----------------|---------------------------------------------|
+| 1a  | bukti laporan A | `error di console` atau screenshot          |
+| 1b  | bukti laporan B | `data tersimpan`                            |
+| 1c  | bertentangan?   | **tidak tentu** — bisa keduanya benar       |
+| 1d  | yang kurang     | 5 hal: button, data, jam, browser, tampilan |
+
+**Yang sempat salah:** 1a menjawab "hasil percobaan sendiri" — itu klaim, bukan bukti.
+1c menjawab "bertentangan" dan "semua browser sama" — lalu berubah setelah ditanya.
+1d awalnya satu hal, lalu lima setelah pertanyaan diperjelas.
+
+**Sisa: Soal 2–5. Lanjut besok.**
