@@ -7,7 +7,7 @@
 // Kalau dijalankan sebelum menjawab, latihan ini tidak ada gunanya:
 // kamu akan melihat output, bukan memprediksinya.
 
-const sudahMenjawab = false;    // ubah jadi true SETELAH menjawab
+const sudahMenjawab = true;    // ubah jadi true SETELAH menjawab
 
 if (!sudahMenjawab) {
     console.log("STOP.");
@@ -25,7 +25,7 @@ if (!sudahMenjawab) {
     const harga = Number(hargaTiket);
     const jumlah = parseInt(jumlahBeli);
 
-    const valid = !Number.isNaN(harga) && !Number.isNaN(jumlah) && jumlah > 0;
+    const valid = !Number.isNaN(harga) && !Number.isNaN(jumlah) && jumlah > 0; 
 
     let diskon = 0;
 
@@ -45,12 +45,12 @@ if (!sudahMenjawab) {
 
     const label = total > 500000 ? "pembelian besar" : "pembelian biasa";
 
-    console.log(`harga    : ${harga}`);
-    console.log(`jumlah   : ${jumlah}`);
-    console.log(`valid    : ${valid}`);
-    console.log(`diskon   : ${diskon}`);
-    console.log(`subtotal : ${subtotal}`);
-    console.log(`potongan : ${potongan}`);
-    console.log(`total    : ${total}`);
-    console.log(`label    : ${label}`);
+    console.log(`harga    : ${harga}`); //250000
+    console.log(`jumlah   : ${jumlah}`); //2
+    console.log(`valid    : ${valid}`); //true
+    console.log(`diskon   : ${diskon}`); //10
+    console.log(`subtotal : ${subtotal}`); //500000
+    console.log(`potongan : ${potongan}`); //50000
+    console.log(`total    : ${total}`); //450000
+    console.log(`label    : ${label}`); //pembelian biasa
 }
