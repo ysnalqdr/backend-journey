@@ -2426,3 +2426,15 @@ Journey terakhir disentuh 18 Des — **9 hari lalu**.
 
 - `reading-01` — re-check berikutnya 2026-12-31
 - Working Skills: 10 selesai, 1 belum — `kritis-01`
+
+### Kenapa hanya 2 commit (aturan 53)
+
+Kelompok yang berubah hanya dua:
+
+| Kelompok | File |
+|---|---|
+| Kode latihan | `Working Skills/Reading/reading_01.js` |
+| Catatan sesi | `TRAIN_LOG.md`, `Trace.md`, `status.json` |
+
+Kelompok sistem tidak berubah — dilewati, sesuai `FORMAT_LATIHAN.md`.
+Sesi pemanasan juga belum menyentuh `kritis-01`, jadi tidak ada blok baru.
