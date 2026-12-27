@@ -25,7 +25,7 @@ Satu halaman. Diperbarui setiap akhir minggu.
 | #   | Topik                | Status                       |
 |-----|----------------------|------------------------------|
 | 1   | Js Basic             | selesai, Day 1-7             |
-| 2   | Function Scope       | **selesai**, 6 dari 6 konsep |
+| 2   | Function Scope       | **6 dari 8** — konsep 7-8    |
 | 3   | Object Oriented      | belum — baru 2026-12-18      |
 | 4   | Array Methods        | belum                        |
 | 5   | Object Destructuring | belum                        |

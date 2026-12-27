@@ -1,6 +1,6 @@
 # Functions & Scope
 
-**Status:** selesai — 6 dari 6 konsep lulus
+**Status:** 6 dari 8 konsep — konsep 7 dan 8 belum
 **Mulai:** 2026-12-03
 **Selesai:** 2026-12-10
 
