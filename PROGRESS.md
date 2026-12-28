@@ -22,22 +22,22 @@ Satu halaman. Diperbarui setiap akhir minggu.
 
 **14 topik** (bertambah 2026-12-22 — `14_Testing`). Empat topik per grup.
 
-| #   | Topik                | Status                       |
-|-----|----------------------|------------------------------|
-| 1   | Js Basic             | selesai, Day 1-7             |
-| 2   | Function Scope       | **6 dari 8** — konsep 7-8    |
-| 3   | Object Oriented      | belum — baru 2026-12-18      |
-| 4   | Array Methods        | belum                        |
-| 5   | Object Destructuring | belum                        |
-| 6   | Async Await          | belum                        |
-| 7   | Http Fundamental     | belum                        |
-| 8   | Nodejs Basics        | belum                        |
-| 9   | Express Api          | belum — 12 konsep (ada JWT)  |
-| 10  | Sql Crud             | belum                        |
-| 11  | Sql Query            | belum                        |
-| 12  | Sql Join             | belum                        |
-| 13  | Database Design      | belum                        |
-| 14  | Testing              | belum — baru 2026-12-22      |
+| #   | Topik                | Status                      |
+|-----|----------------------|-----------------------------|
+| 1   | Js Basic             | selesai, Day 1-7            |
+| 2   | Function Scope       | **7 dari 8** — konsep 8     |
+| 3   | Object Oriented      | belum — baru 2026-12-18     |
+| 4   | Array Methods        | belum                       |
+| 5   | Object Destructuring | belum                       |
+| 6   | Async Await          | belum                       |
+| 7   | Http Fundamental     | belum                       |
+| 8   | Nodejs Basics        | belum                       |
+| 9   | Express Api          | belum — 12 konsep (ada JWT) |
+| 10  | Sql Crud             | belum                       |
+| 11  | Sql Query            | belum                       |
+| 12  | Sql Join             | belum                       |
+| 13  | Database Design      | belum                       |
+| 14  | Testing              | belum — baru 2026-12-22     |
 
 **Tenggat 31 Jan mundur** — learner pilih A (2026-12-22). Tanggal baru belum ada.
 

@@ -2517,3 +2517,40 @@ pertanyaan `.length`: berapa banyak atau apa isinya.
 1d awalnya satu hal, lalu lima setelah pertanyaan diperjelas.
 
 **Sisa: Soal 2–5. Lanjut besok.**
+
+---
+
+## 2026-12-28 (Senin) — sesi pendek: konsep 7 scope chain
+
+**Hari ke-50.** Learner: *"kurasa sedikit saja yaa aku tidak punya waktu banyak hari ini"*.
+
+**Protokol buka:** health 47/52 (90%), tree bersih, commit `fb5f455`.
+
+### Konsep 7 — global scope dan scope chain
+
+**Materi:** satu kalimat, satu contoh, satu tabel, analogi mencari kunci.
+
+| Soal | Jawaban                                           |     |
+|------|---------------------------------------------------|-----|
+| 1    | `Makassar`, `Sulawesi Selatan`                    | ✅   |
+| 2    | `ReferenceError` — `rahasia` tidak dideklarasikan | ✅   |
+| 3    | `2` — yang terdekat dulu                          | ✅   |
+
+**Kalimat learner:** *"yang dicari nilai x-nya itu yang terdekat dulu — yaitu
+function luarnya"*. Itu definisi scope chain.
+
+**Yang sempat membingungkan:** soal 1 dijawab empat baris (label A dan B) —
+setelah diminta menghitung `console.log`, jadi dua baris. Soal 3 dijawab `2 / 1` —
+setelah ditanya jumlah `console.log`, jadi satu baris.
+
+**Kebiasaan yang dipakai lagi:** hitung dulu berapa `console.log`.
+
+### Status
+
+|                |                                   |
+|----------------|-----------------------------------|
+| Function Scope | **7 dari 8** — konsep 8 belum     |
+| Docs           | `07_Scope Chain.md` ditulis       |
+| Working Skills | 10 selesai, 1 belum — `kritis-01` |
+
+**Sesi berhenti di sini.** Konsep 8 dan OOP lanjut sesi berikutnya.

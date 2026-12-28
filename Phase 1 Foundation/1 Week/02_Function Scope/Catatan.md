@@ -1,6 +1,6 @@
 # Functions & Scope
 
-**Status:** 6 dari 8 konsep — konsep 7 dan 8 belum
+**Status:** 7 dari 8 konsep — konsep 8 belum
 **Mulai:** 2026-12-03
 **Selesai:** 2026-12-10
 
@@ -42,7 +42,7 @@ berbeda**, dan ruang itu punya nama — **scope**.
 - [x] Konsep 4 — variabel dalam tidak bisa dibaca dari luar
 - [x] Konsep 5 — shadowing: dua variabel nama sama, yang dalam menutupi yang luar
 - [x] Konsep 6 — closure: fungsi mengingat variabel luar setelah fungsi luar selesai
-- [ ] Konsep 7 — global scope dan scope chain: bagaimana JavaScript mencari variabel
+- [x] Konsep 7 — global scope dan scope chain: bagaimana JavaScript mencari variabel
 - [ ] Konsep 8 — closure di dalam loop: kenapa `var` menghasilkan `3,3,3` dan `let` menghasilkan `0,1,2`
 
 **File latihan:** `Exercises/19_Function Scope.js` — **dikosongkan 2026-12-06.**
