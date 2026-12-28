@@ -2554,3 +2554,9 @@ setelah ditanya jumlah `console.log`, jadi satu baris.
 | Working Skills | 10 selesai, 1 belum — `kritis-01` |
 
 **Sesi berhenti di sini.** Konsep 8 dan OOP lanjut sesi berikutnya.
+
+### Kenapa hanya 1 commit (aturan 53)
+
+Sesi pendek — learner hanya punya waktu ±15 menit. Yang berubah hanya satu kelompok:
+catatan sesi (`TRAIN_LOG.md`, `PROGRESS.md`, `Catatan.md`, `Docs/07`).
+Kelompok kode latihan dan sistem tidak berubah — dilewati.
