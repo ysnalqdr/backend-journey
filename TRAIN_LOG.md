@@ -2563,9 +2563,9 @@ Kelompok kode latihan dan sistem tidak berubah — dilewati.
 
 ---
 
-## 2026-12-28 (Senin, malam) — konsep 8 closure di dalam loop
+## 2026-12-29 (Selasa) — konsep 8 closure di dalam loop
 
-**Lanjutan sesi hari ke-50.** Learner punya banyak waktu.
+**Hari ke-51.** Learner punya banyak waktu.
 
 ### Konsep 8 — closure di dalam loop
 
