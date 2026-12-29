@@ -1,7 +1,7 @@
 # Closure di Dalam Loop
 
 **Materi:** `02_Function Scope`, konsep 8
-**Ditulis:** 2026-12-28
+**Ditulis:** 2026-12-29
 **Sumber:** penjelasan learner 2026-12-28
 
 ---
@@ -36,7 +36,7 @@ for (let i = 0; i < 3; i++) {
 
 **Output:** `0`, `1`, `2`
 
-Diverifikasi `node` 2026-12-28.
+Diverifikasi `node` 2026-12-29.
 
 ---
 
