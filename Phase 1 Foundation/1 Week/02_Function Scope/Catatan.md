@@ -559,3 +559,137 @@ selama berminggu-minggu **tanpa tahu kenapa `let`, bukan `var`**.
 
 **Batas topik:** 6 hari per topik (batas #4). Topik ini sudah 9 hari. Dua konsep
 tambahan, dua sesi, lalu tutup — bukan mengejar kelengkapan.
+
+---
+
+## Gate Log
+
+Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, gerbang
+tidak punya bukti.
+
+**Aturan pencatatan:** catat **semua FAIL**. Catat PASS hanya kalau MEDIUM atau HARD.
+PASS di level EASY tidak memberi informasi.
+
+**Penomoran:** lanjut global dari `01_Js Basic` (#99) — mulai **#100**.
+
+**Keyakinan:** aturan 40 belum dipakai di topik ini. Semua entri ditandai
+`keyakinan: tidak dicatat` — apa adanya, bukan diisi dari ingatan.
+
+**#100** · EASY · konsep 1 — scope itu apa · PASS 4/4 · 2026-12-03
+- Empat soal: dua variabel nama sama, tanpa `let` = pakai luar, `let` di loop, blok `{}`
+- Soal 3 dijawab `2`, seharusnya `0` — lalu menemukan sendiri setelah menelusuri
+- Keyakinan: tidak dicatat
+
+**#101** · MEDIUM · konsep 2 — `var` vs `let` · FAIL · 2026-12-03
+- `console.log(b)` di luar blok dijawab `10` — padahal `b` pakai `let`, sudah hilang
+- Learner: *"sumpah yaa aku binggung sama var"* — materi diulang dengan analogi pagar
+- Keyakinan: tidak dicatat
+
+**#102** · MEDIUM · konsep 2 · PASS 5/5 · 2026-12-04
+- `for (let i)` di luar → `ReferenceError`; `var` di dalam fungsi → `ReferenceError`
+- `var` dua kali → tidak error; `let` dua kali → `SyntaxError`
+- `console.log(x)` sebelum `var x` → `undefined`; sebelum `let y` → `ReferenceError`
+- Nama perilakunya: **hoisting**
+- Keyakinan: tidak dicatat
+
+**#103** · MEDIUM · konsep 3 — baca dari dalam · PASS 13/13 · 2026-12-04
+- Variabel luar dibaca dari dalam; ubah variabel luar = side effect
+- Variabel dalam tidak bisa dibaca luar; dibaca saat **dijalankan**, bukan dibuat
+- Pure vs impure function
+- Keyakinan: tidak dicatat
+
+**#104** · MEDIUM · konsep 4 — tidak bisa dari luar · PASS 14/14 · 2026-12-04
+- `var`/`let`/`const` semua terkurung di fungsi; parameter juga lokal
+- Tiap fungsi punya ruang sendiri
+- Keyakinan: tidak dicatat
+
+**#105** · MEDIUM · konsep 5 — shadowing · PASS 14/14 · 2026-12-04
+- Dua variabel dua ruang; shadowing → `undefined`; tanpa `let` → pakai luar
+- TDZ → `ReferenceError` — `Cannot access before initialization`
+- Keyakinan: tidak dicatat
+
+**#106** · MEDIUM · konsep 1–5 diulang · PASS 15/15 · 2026-12-07
+- Semua benar tanpa koreksi berarti — tidak ada yang perlu diajarkan ulang
+- Soal 5 nomor 3: menjawab dua angka padahal satu `console.log`
+- Keyakinan: tidak dicatat
+
+**#107** · MEDIUM · konsep 6 — closure 6d · FAIL → PASS · 2026-12-09
+- Dua penghitung terpisah: dijawab `1,2,3`, seharusnya `1,2,1`
+- Menyembuhkan: menghitung berapa kali `buatPenghitung()` dipanggil — dua kali
+- Keyakinan: tidak dicatat
+
+**#108** · EASY · gerbang 6 · PASS 3/3 · 2026-12-10
+- Blok berisi `let` → `halo`; dua blok nama sama → `1`, `2`; fungsi baca luar → `Bandung`
+- Keyakinan: tidak dicatat
+
+**#109** · MEDIUM · gerbang 6 · PASS 3/3 · 2026-12-10
+- `let` di dalam, luar utuh → `50`, `100`
+- Parameter menutupi luar → `105`, `10`
+- Dua penghitung terpisah → `1`, `2`, `1` — **konsep 6 lulus 17d**
+- Keyakinan: tidak dicatat
+
+**#110** · HARD · gerbang 6 · PASS 2/2 · 2026-12-10
+- Penghitung mengubah variabel luar — 3 panggilan → 3
+- Dua fungsi variabel lokal nama sama
+- Keyakinan: tidak dicatat
+
+**#111** · WRITE · gerbang 6 · PASS · 2026-12-10
+- `buatAkun(nama)` mengembalikan objek `{ nama, status: "aktif" }`
+- Butuh empat ronde: mengembalikan fungsi, bukan objek
+- Keyakinan: tidak dicatat
+
+**#112** · VERIFY · gerbang 6 · PASS · 2026-12-10
+- `hitungRata([])` → `NaN`; baris salah: `return total / daftar.length` tanpa penjaga
+- **Typo `lengtah`** — kode jalan tanpa error, hasil tetap `NaN`
+- Keyakinan: tidak dicatat
+
+**#113** · EXPLAIN · gerbang 6 · PASS · 2026-12-10
+- `tarik(30)` → 70; rapuh: tidak memeriksa saldo cukup → `tarik(200)` → `-130`
+- Keyakinan: tidak dicatat
+
+**#114** · EASY · konsep 7 — scope chain · PASS 3/3 · 2026-12-28
+- `kota` global + `provinsi` scope `a` dibaca dari `b` → `Makassar`, `Sulawesi Selatan`
+- `rahasia` tidak ada di mana pun → `ReferenceError`
+- `x` global 1, `x` di `a` 2 → `2` — yang terdekat dulu
+- Keyakinan: tidak dicatat
+
+**#115** · MEDIUM · konsep 8 — `var` vs `let` di loop · FAIL 0/4 · 2026-12-29
+- `var` + setTimeout → dijawab `0,1,2`, seharusnya `3,3,3`
+- `let` + setTimeout → dijawab `3,3,3`, seharusnya `0,1,2`
+- `var` tanpa setTimeout → dijawab 1 baris `3`, seharusnya 3 baris `0,1,2`
+- `fungsi.push` + `var` → dijawab `0,1,2`, seharusnya `3,3,3`
+- **`var` dan `let` tertukar**
+- Keyakinan: tidak dicatat
+
+**#116** · MEDIUM · konsep 8 — perbaikan `var` · FAIL 2/4 · 2026-12-29
+- `i = 1; i <= 4` → `5` ✅; `j = 0; j < 3` → `4`, seharusnya `3` ❌
+- `k = 1; k <= 3` + setTimeout → 4 baris `1,2,3,4`, seharusnya 3 baris `4,4,4` ❌
+- `m = 1; m <= 2` + push → `30`, `30` ✅
+- Keyakinan: tidak dicatat
+
+**#117** · MEDIUM · konsep 8 — `var` lagi · FAIL 1/4 → PASS · 2026-12-29
+- `k = 1; k <= 3` + setTimeout: awalnya 4 baris `1,2,3,4`
+- Setelah ditanya tiga langkah: body 3 kali, setTimeout 3, `k` = 4 → **3 baris `4,4,4`**
+- Keyakinan: tidak dicatat
+
+**#118** · MEDIUM · konsep 8 — ditutup · PASS 3/3 · 2026-12-29
+- `let` 1–3 → `1,2,3`; `var` 1–4 → `5,5,5,5`; `let` kali → `10,20,30`
+- `var` kali → `40,40,40`
+- Keyakinan: tidak dicatat
+
+---
+
+## Yang belum — gerbang konsep 7 dan 8
+
+Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latihan.
+
+| Gerbang | Status                             |
+|---------|------------------------------------|
+| EASY    | ditulis 2026-12-29 — belum dijawab |
+| MEDIUM  | ditulis 2026-12-29 — belum dijawab |
+| HARD    | ditulis 2026-12-29 — belum dijawab |
+| WRITE   | ditulis 2026-12-29 — belum dijawab |
+| VERIFY  | ditulis 2026-12-29 — belum dijawab |
+| EXPLAIN | ditulis 2026-12-29 — belum dijawab |
+
+**Dikerjakan 2026-12-30.**
