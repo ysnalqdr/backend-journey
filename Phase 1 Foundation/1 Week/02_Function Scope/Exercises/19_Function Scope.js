@@ -165,6 +165,68 @@
     console.log(tambah6());
     console.log(tambah6());
 
+//!BELAJAR KONSEP 7: scope chain
+
+// Konsep soal 1 kota7 di global dan provinsi7 di scope a7, dibaca dari b7
+    const kota7 = "Makassar";
+
+    function a7() {
+        const provinsi7 = "Sulawesi Selatan";
+
+        function b7() {
+            console.log(kota7);
+            console.log(provinsi7);
+        }
+
+        b7();
+    }
+    a7();
+
+// Konsep soal 2 x7 di global dan x7 di a7b. Yang mana yang dipakai b7b?
+    const x7 = 1;
+
+    function a7b() {
+        const x7 = 2;
+
+        function b7b() {
+            console.log(x7);
+        }
+
+        b7b();
+    }
+    a7b();
+
+// Konsep soal 3 nama yang tidak ada di rantai. Apa yang tercetak?
+    function a7c() {
+        function b7c() {
+            console.log(typeof rahasia7);
+        }
+
+        b7c();
+    }
+    a7c();
+
+//!BELAJAR KONSEP 8: closure di dalam loop
+
+// Konsep soal 1 var di dalam loop dengan setTimeout. Berapa tiga angkanya?
+    for (var i8 = 1; i8 <= 3; i8++) {
+        setTimeout(function () {
+            console.log(i8);
+        }, 100);
+    }
+
+// Konsep soal 2 let di dalam loop dengan setTimeout. Berapa tiga angkanya?
+    for (let j8 = 1; j8 <= 3; j8++) {
+        setTimeout(function () {
+            console.log(j8);
+        }, 100);
+    }
+
+// Konsep soal 3 var di dalam loop tanpa setTimeout. Berapa tiga angkanya?
+    for (var k8 = 1; k8 <= 3; k8++) {
+        console.log(k8);
+    }
+
 //!GERBANG: EASY
 
 // Easy 1 satu blok berisi let pesanE1, lalu dicetak di dalam blok
@@ -319,3 +381,132 @@ console.log(tarik(30));
 // 2. 70.
 // 3. Fungsi ini tidak memeriksa apakah saldo cukup. Setelah tarik(30), saldo 70;
 //    kalau tarik(200) dipanggil, saldo jadi -130 dan saldo negatif tidak wajar.
+
+// ============================================================
+// GERBANG KONSEP 7-8
+// ============================================================
+
+//!GERBANG: EASY
+
+// Easy 7-1 variabel luar dibaca dari fungsi dalam dua tingkat. Apa yang tercetak?
+    const warnaE1 = "merah";
+
+    function luarE1() {
+        function dalamE1() {
+            console.log(warnaE1);
+        }
+
+        dalamE1();
+    }
+    luarE1();
+
+// Easy 7-2 nama sama di dua scope. Yang mana yang dipakai?
+    const nilaiE2 = 10;
+
+    function cekE2() {
+        const nilaiE2 = 20;
+
+        function bacaE2() {
+            console.log(nilaiE2);
+        }
+
+        bacaE2();
+    }
+    cekE2();
+
+//!GERBANG: MEDIUM
+
+// Medium 7-1 tiga tingkat scope. Apa yang tercetak?
+    const satuM1 = "A";
+
+    function lapisM1() {
+        const duaM1 = "B";
+
+        function dalamM1() {
+            const tigaM1 = "C";
+            console.log(satuM1, duaM1, tigaM1);
+        }
+
+        dalamM1();
+    }
+    lapisM1();
+
+// Medium 8-1 var di dalam loop dengan setTimeout. Berapa tiga angkanya?
+    for (var iM2 = 1; iM2 <= 3; iM2++) {
+        setTimeout(function () {
+            console.log(iM2);
+        }, 100);
+    }
+
+//!GERBANG: HARD
+
+// Hard 8-1 let di dalam loop dengan setTimeout. Berapa tiga angkanya?
+    for (let iH1 = 1; iH1 <= 3; iH1++) {
+        setTimeout(function () {
+            console.log(iH1);
+        }, 100);
+    }
+
+// Hard 8-2 fungsi di dalam loop memakai var. Berapa dua angkanya?
+    const kaliH2 = [];
+
+    for (var mH2 = 1; mH2 <= 2; mH2++) {
+        kaliH2.push(function () {
+            return mH2 * 10;
+        });
+    }
+    console.log(kaliH2[0]());
+    console.log(kaliH2[1]());
+
+//!GERBANG: WRITE
+
+// Write tulis fungsi buatPenyimpan(nilai) yang mengembalikan fungsi.
+// Fungsi yang dikembalikan menambah nilai itu dengan argumennya.
+// Cetak hasilnya untuk nilai 10 dan argumen 5.
+    function buatPenyimpan(nilai) {
+        return function (tambah) {
+            return nilai + tambah;
+        };
+    }
+    const simpanW = buatPenyimpan(10);
+    console.log(simpanW(5));
+
+//!GERBANG: VERIFY
+
+// Verify kode ini jalan tanpa error, tapi hasilnya bukan yang dimaksud.
+// Maksudnya: tiga fungsi berbeda, masing-masing mencetak 1, 2, 3.
+    const tigaFungsi = [];
+
+    for (var iV = 1; iV <= 3; iV++) {
+        tigaFungsi.push(function () {
+            return iV;
+        });
+    }
+
+    console.log(tigaFungsi[0]());
+    console.log(tigaFungsi[1]());
+    console.log(tigaFungsi[2]());
+//
+// Tugas:
+// 1. Apa yang tercetak?
+// 2. Kenapa bukan 1, 2, 3?
+// 3. Satu kata kunci yang harus diganti supaya jadi 1, 2, 3?
+// Jawaban:
+
+//!GERBANG: EXPLAIN
+
+// Explain tulis komentar review untuk kode ini
+    function buatSalam(pembuka) {
+        return function (nama) {
+            return pembuka + ", " + nama;
+        };
+    }
+
+    const salam = buatSalam("Halo");
+    console.log(salam("Yasin"));
+//
+// Tugas:
+// 1. Apa yang dilakukan fungsi ini?
+// 2. Apa yang tercetak?
+// 3. Satu hal yang membuatnya rapuh?
+// Jawaban:
