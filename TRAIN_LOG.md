@@ -2627,3 +2627,88 @@ Diperbaiki: periksa jawaban dulu, baru soal berikutnya.
 
 Yang berubah satu kelompok: catatan sesi (`TRAIN_LOG.md`, `PROGRESS.md`,
 `Catatan.md`, `Docs/08`). Kode latihan dan sistem tidak berubah — dilewati.
+
+---
+
+## 2026-12-29 (Selasa, malam) — Gate Log ditulis, gerbang 7-8 dibuat
+
+**Hari ke-51, lanjutan.** Learner: *"perbaiki dan mulai dari gate log sesuai dengan
+aturan dan standar yang ada semuanya masukkan yang ada di dalam chat konsep 7 dan 8
+buat gate untuk besok kita kerjakkan lalu update jadwal untuk besok"*.
+
+### Yang ditemukan learner — tiga celah sistem
+
+| #   | Temuan                          | Bukti                        |
+|-----|---------------------------------|------------------------------|
+| 1   | Tidak ada `## Gate Log`         | aturan 22 dilanggar          |
+| 2   | Konsep 7-8 tanpa gerbang        | file berhenti di konsep 6    |
+| 3   | `check_system.js` tidak menagih | `if (!...includes) continue` |
+
+**Learner yang menemukan ketiganya** — bukan assistant.
+
+### Gate Log `02_Function Scope` — 19 entri, #100–#118
+
+Penomoran lanjut global dari `01_Js Basic` (#99) — pilihan learner.
+
+| #         | Tanggal | Konsep                          | Hasil           |
+|-----------|---------|---------------------------------|-----------------|
+| #100      | 3 Des   | 1 scope                         | PASS 4/4        |
+| #101      | 3 Des   | 2 var vs let                    | FAIL            |
+| #102      | 4 Des   | 2                               | PASS 5/5        |
+| #103      | 4 Des   | 3 baca dari dalam               | PASS 13/13      |
+| #104      | 4 Des   | 4 tidak bisa dari luar          | PASS 14/14      |
+| #105      | 4 Des   | 5 shadowing                     | PASS 14/14      |
+| #106      | 7 Des   | 1–5 diulang                     | PASS 15/15      |
+| #107      | 9 Des   | 6 closure 6d                    | FAIL → PASS     |
+| #108–#113 | 10 Des  | gerbang 6 — EASY sampai EXPLAIN | PASS            |
+| #114      | 28 Des  | 7 scope chain                   | PASS 3/3        |
+| #115      | 29 Des  | 8 — 4 soal pertama              | FAIL 0/4        |
+| #116      | 29 Des  | 8 — perbaikan var               | FAIL 2/4        |
+| #117      | 29 Des  | 8 — var lagi                    | FAIL 1/4 → PASS |
+| #118      | 29 Des  | 8 — ditutup                     | PASS 3/3        |
+
+**Keyakinan:** aturan 40 belum dipakai — semua entri `keyakinan: tidak dicatat`.
+Learner setuju: diisi apa adanya, bukan dari ingatan.
+
+### Gerbang 7–8 ditulis di `19_Function Scope.js`
+
+| Bagian                | Isi                                                   |
+|-----------------------|-------------------------------------------------------|
+| `//!BELAJAR KONSEP 7` | 3 soal — scope chain                                  |
+| `//!BELAJAR KONSEP 8` | 3 soal — closure di loop                              |
+| `GERBANG KONSEP 7-8`  | 6 gerbang: EASY, MEDIUM, HARD, WRITE, VERIFY, EXPLAIN |
+
+**File diverifikasi `node`: 76 baris output, exit 0.**
+
+**Kesalahan assistant:** gerbang 7–8 awalnya ditulis **dua kali** — sekali sebelum
+`GERBANG: EASY` lama dan sekali di akhir. Diperbaiki: `git checkout`, lalu
+`//!BELAJAR KONSEP 7/8` disisipkan sebelum gerbang lama, gerbang baru di akhir.
+
+### `check_system.js` diperbaiki
+
+```javascript
+if (!src.includes("## Gate Log")) {
+    const adaKonsep = (src.match(/^- \[x\] Konsep/gm) || []).length;
+    if (adaKonsep > 0) {
+        warn(`gate log hilang: ... — ${adaKonsep} konsep selesai tanpa Gate Log (aturan 22)`);
+    }
+    continue;
+}
+```
+
+**Sebelum:** file tanpa Gate Log dilewati tanpa suara.
+**Sesudah:** topik dengan konsep dicentang tapi tanpa Gate Log → peringatan.
+
+### Rencana 2026-12-30
+
+Gerbang 7 dulu (EASY, MEDIUM) → gerbang 8 (MEDIUM, HARD, WRITE, VERIFY, EXPLAIN).
+±2 jam 15 menit.
+
+### Status
+
+|                              |                          |
+|------------------------------|--------------------------|
+| Gate Log `02_Function Scope` | **19 entri** — #100–#118 |
+| Gerbang 7–8                  | ditulis, belum dijawab   |
+| Health                       | 46/54 (85%)              |
+| Berikutnya                   | gerbang 7–8 — 2026-12-30 |

@@ -341,9 +341,20 @@ if (mainRules < 30) {
 }
 
 // ---------- 13. Gate log ada isinya ----------
+// CATATAN 2026-12-29: dulu file tanpa "## Gate Log" dilewati tanpa suara.
+// Akibatnya 02_Function Scope lulus 8 konsep dengan 0 entri Gate Log — aturan 22
+// dilanggar berhari-hari dan check_system.js tidak pernah berbunyi.
+// Sekarang: topik yang sudah punya konsep dicentang wajib punya Gate Log.
 for (const c of catatanFiles) {
     const src = fs.readFileSync(c, "utf8");
-    if (!src.includes("## Gate Log")) continue;
+
+    if (!src.includes("## Gate Log")) {
+        const adaKonsep = (src.match(/^- \[[x]\] Konsep/gm) || []).length;
+        if (adaKonsep > 0) {
+            warn(`gate log hilang: ${path.basename(path.dirname(c))} — ${adaKonsep} konsep selesai tanpa Gate Log (aturan 22)`);
+        }
+        continue;
+    }
 
     // format tabel (lama) atau format daftar (baru)
     const tabel = (src.match(/^\|\s*\d+\s*\|/gm) || []).length;
