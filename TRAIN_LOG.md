@@ -2560,3 +2560,65 @@ setelah ditanya jumlah `console.log`, jadi satu baris.
 Sesi pendek — learner hanya punya waktu ±15 menit. Yang berubah hanya satu kelompok:
 catatan sesi (`TRAIN_LOG.md`, `PROGRESS.md`, `Catatan.md`, `Docs/07`).
 Kelompok kode latihan dan sistem tidak berubah — dilewati.
+
+---
+
+## 2026-12-28 (Senin, malam) — konsep 8 closure di dalam loop
+
+**Lanjutan sesi hari ke-50.** Learner punya banyak waktu.
+
+### Konsep 8 — closure di dalam loop
+
+**Materi:** `var` vs `let` di loop, `setTimeout` menunda, nilai akhir loop.
+
+**Soal yang salah lalu benar:**
+
+| Soal                   | Jawaban awal | Kenyataan            |
+|------------------------|--------------|----------------------|
+| `var` + setTimeout     | `0, 1, 2`    | **3, 3, 3**          |
+| `let` + setTimeout     | `3, 3, 3`    | **0, 1, 2**          |
+| `var` tanpa setTimeout | 1 baris: `3` | **3 baris: 0, 1, 2** |
+| `fungsi.push` + `var`  | `0, 1, 2`    | **3, 3, 3**          |
+
+**Empat dari empat salah di percobaan pertama.** Learner menukar `var` dan `let`.
+
+**Soal perbaikan khusus `var`:**
+
+| Soal                         | Jawaban                                 |       |
+|------------------------------|-----------------------------------------|-------|
+| `i = 1; i <= 4` → `i` akhir  | `5`                                     | ✅     |
+| `j = 0; j < 3` → `j` akhir   | `4` → `3`                               | ❌ → ✅ |
+| `k = 1; k <= 3` + setTimeout | 4 baris `1,2,3,4` → **3 baris `4,4,4`** | ❌ → ✅ |
+| `m = 1; m <= 2` + push       | `30`, `30`                              | ✅     |
+
+**Yang akhirnya dipahami learner:**
+
+- `i++` jalan **sebelum** pengecekan berikutnya → nilai akhir = nilai pertama yang gagal
+- `<= n` → akhir `n + 1`; `< n` → akhir `n`
+- `setTimeout` **mendaftarkan** — fungsi jalan setelah loop selesai
+- Fungsi memegang **variabel**, bukan nilai
+
+### Catatan penting — `setTimeout` dari course
+
+Learner bertanya: *"setTimeout belum ada di materi sebelumnya dan hari ini ada?"*
+
+Kucek: `setTimeout` ada di **course modul 10** (Asynchronous Process, 20 Des) — tapi
+**Journey `06_Async Await` belum**. Learner merasa belum pernah belajar.
+
+**Temuan:** materi course tidak otomatis jadi "sudah dikuasai". Journey tetap harus
+mengajarkannya dari awal.
+
+### Kesalahan assistant
+
+**Memberi soal baru padahal learner sudah menjawab 4 soal.** Learner:
+*"lah gimana itu kan udah aku jawab kok malah ngasih soal lagi"*.
+
+Diperbaiki: periksa jawaban dulu, baru soal berikutnya.
+
+### Status
+
+|                |                                              |
+|----------------|----------------------------------------------|
+| Function Scope | **8 dari 8 — selesai**                       |
+| Docs           | `07_Scope Chain.md`, `08_Closure di Loop.md` |
+| Berikutnya     | `03_Object Oriented`                         |
