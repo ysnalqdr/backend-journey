@@ -2622,3 +2622,8 @@ Diperbaiki: periksa jawaban dulu, baru soal berikutnya.
 | Function Scope | **8 dari 8 — selesai**                       |
 | Docs           | `07_Scope Chain.md`, `08_Closure di Loop.md` |
 | Berikutnya     | `03_Object Oriented`                         |
+
+### Kenapa hanya 1 commit (aturan 53)
+
+Yang berubah satu kelompok: catatan sesi (`TRAIN_LOG.md`, `PROGRESS.md`,
+`Catatan.md`, `Docs/08`). Kode latihan dan sistem tidak berubah — dilewati.
