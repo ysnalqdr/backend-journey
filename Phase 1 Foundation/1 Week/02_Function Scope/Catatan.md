@@ -728,3 +728,11 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - Diverifikasi `node`: `variable_local`, exit 0
 - Catatan: nama fungsi `buatPesananW7` bukan `buatPesanW7` (kontrak tugas);
   indentasi `return function ()` di kolom 0
+
+**#125** · WRITE · gerbang 8 — closure di loop · PASS · 2026-12-30 · keyakinan: tidak disebut
+- Dikerjakan di `Experiment/20.js`
+- Percobaan pertama: `console.log(buatPenyimpan(10))` → `[Function (anonymous)]`;
+  `contoh()` tidak dipanggil; `nilai + 5` ditulis mati; `value` dihitung saat dibuat
+- Empat pertanyaan pemandu → diperbaiki: `return function (argumen) { return nilai + argumen; }`
+- Diverifikasi `node`: `15`, exit 0
+- **Konsep 8 — gerbang lengkap: EASY, MEDIUM, HARD, WRITE**
