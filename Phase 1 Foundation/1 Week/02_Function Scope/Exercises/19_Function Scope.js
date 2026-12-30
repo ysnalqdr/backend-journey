@@ -414,6 +414,13 @@ console.log(tarik(30));
     }
     cekE2();
 
+// Easy 8-1 var di dalam loop dengan setTimeout. Berapa dua angkanya?
+    for (var iE8 = 1; iE8 <= 2; iE8++) {
+        setTimeout(function () {
+            console.log(iE8);
+        }, 100);
+    }
+
 //!GERBANG: MEDIUM
 
 // Medium 7-1 tiga tingkat scope. Apa yang tercetak?
