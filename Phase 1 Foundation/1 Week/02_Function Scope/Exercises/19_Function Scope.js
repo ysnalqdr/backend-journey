@@ -440,6 +440,39 @@ console.log(tarik(30));
 
 //!GERBANG: HARD
 
+// Hard 7-1 shadowing di tengah rantai. Yang mana yang dipakai dalamH7?
+    const xH7 = "global";
+
+    function luarH7() {
+        const xH7 = "luar";
+
+        function tengahH7() {
+            function dalamH7() {
+                console.log(xH7);
+            }
+            dalamH7();
+        }
+
+        tengahH7();
+    }
+
+    luarH7();
+
+// Hard 7-2 closure yang membaca dua tingkat di atas. Apa yang tercetak?
+    function buatH7() {
+        const pesanH7 = "halo";
+
+        return function () {
+            function dalamH7() {
+                console.log(pesanH7);
+            }
+            dalamH7();
+        };
+    }
+
+    const fH7 = buatH7();
+    fH7();
+
 // Hard 8-1 let di dalam loop dengan setTimeout. Berapa tiga angkanya?
     for (let iH1 = 1; iH1 <= 3; iH1++) {
         setTimeout(function () {
@@ -459,6 +492,22 @@ console.log(tarik(30));
     console.log(kaliH2[1]());
 
 //!GERBANG: WRITE
+
+// Write tulis fungsi yang mengembalikan fungsi.
+// Fungsi yang dikembalikan menyebut variabel dari dua tingkat di atasnya.
+// Cetak hasilnya.
+    function buatPesanW7() {
+        const pesanW7 = "dari luar";
+
+        return function () {
+            function dalamW7() {
+                return pesanW7;
+            }
+            return dalamW7();
+        };
+    }
+    const ambilW7 = buatPesanW7();
+    console.log(ambilW7());
 
 // Write tulis fungsi buatPenyimpan(nilai) yang mengembalikan fungsi.
 // Fungsi yang dikembalikan menambah nilai itu dengan argumennya.
