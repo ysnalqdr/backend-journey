@@ -356,9 +356,13 @@ for (const c of catatanFiles) {
         continue;
     }
 
-    // format tabel (lama) atau format daftar (baru)
-    const tabel = (src.match(/^\|\s*\d+\s*\|/gm) || []).length;
-    const daftar = (src.match(/^\*\*#\d+\*\*/gm) || []).length;
+    // CATATAN 2026-12-30: dulu tabel dihitung dari SELURUH file, bukan dari
+    // dalam "## Gate Log". Akibatnya 02_Function Scope dilaporkan "41 entri"
+    // padahal Gate Log-nya 20 — 21 baris tabel lain ikut terhitung.
+    // Sekarang hanya bagian setelah "## Gate Log" yang dihitung.
+    const seg = src.split("## Gate Log")[1] || "";
+    const tabel = (seg.match(/^\|\s*\d+\s*\|/gm) || []).length;
+    const daftar = (seg.match(/^\*\*#\d+\*\*/gm) || []).length;
     const n = Math.max(tabel, daftar);
 
     if (n === 0) {
