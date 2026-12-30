@@ -43,7 +43,7 @@ Peta kemajuan per phase: `PROGRESS.md`
 | `Program/`           | Program yang benar-benar jalan, ada input  |
 | `Working Skills/`    | Latihan kemampuan kerja: baca kode, review |
 | `Docs/`              | Referensi, sistem, catatan kesalahan       |
-| `Rencana/`           | Rencana harian                             |
+| `Rencana/`           | Rencana harian — **kosong sejak 30 Des**   |
 | `TRAIN_LOG.md`       | Log sesi: konsep, jumlah soal, PASS/FAIL   |
 | `check_system.js`    | Pemeriksa kondisi repo                     |
 

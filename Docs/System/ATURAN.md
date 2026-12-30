@@ -546,10 +546,8 @@ Working Skills/
   Latihan Memecah Masalah.md
   status.json
 Recheck/
-Audit/
-  YYYY-MM-DD.md
-Rencana/
-  YYYY-MM-DD.md
+Audit/                (kosong sejak 2026-12-30)
+Rencana/              (kosong sejak 2026-12-30)
 Course/
   README.md
   Jadwal 60 Hari.md

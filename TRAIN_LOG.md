@@ -2856,3 +2856,60 @@ seharusnya 10 soal → 2 commit.
 | Pemeriksaan baru    | **30b — rasio kode**                               |
 | Skor                | 45/55 (82%)                                        |
 | Rekomendasi tersisa | `strategi-01`, `alat-01`, re-check 1 blok per sesi |
+
+---
+
+## 2026-12-30 (Rabu, malam) — isi `Rencana/` dan `Audit/` dihapus, folder tetap ada
+
+Learner: *"yang ku minta kan hanya isi dari folder tersebut di hapus karna sudah
+kadarluasa bukan foldernya — rencana serta audit itu masih ada cuma isinya saja kosong
+karna sudah terlewat jauh dengan waktu sekarang"*.
+
+**Kesalahan assistant:** pertama kali `git rm -r Rencana Audit` — **foldernya ikut
+hilang**. Diulang: folder dipertahankan, isinya saja yang dihapus.
+
+### Yang dihapus
+
+| Folder     | File   | Baris     |
+|------------|--------|-----------|
+| `Rencana/` | 26     | 5.059     |
+| `Audit/`   | 3      | 602       |
+| **Total**  | **29** | **5.661** |
+
+**Folder tetap ada** — `Rencana/.gitkeep`, `Audit/.gitkeep`.
+
+### Yang tidak dihapus — `Recheck/`
+
+`check_system.js` baris 116-118 memanggil `err()` kalau folder tidak ada:
+
+```javascript
+if (!fs.existsSync(rdir)) {
+    err("folder Recheck/ tidak ada");
+}
+```
+
+Dan aturan 22: *"A re-check that lives only in chat did not happen."*
+
+### Rujukan yang diperbarui
+
+| File                    | Perubahan                                          |
+|-------------------------|----------------------------------------------------|
+| `README.md`             | `Rencana/` → `kosong sejak 30 Des`                 |
+| `Docs/System/ATURAN.md` | struktur `Audit/` dan `Rencana/` → ditandai kosong |
+
+**Rujukan sejarah di `TRAIN_LOG.md`** (4 tempat, ke file yang sudah dihapus) dibiarkan —
+itu catatan, bukan instruksi.
+
+### Kenapa ini tidak mengubah rasio
+
+**5.661 baris dihapus = 21% dari `.md`.** Rasio 7 hari tetap **9,8x**.
+
+**Tiga hal yang mengubah rasio:**
+
+| #   | Perubahan                                                          | Efek            |
+|-----|--------------------------------------------------------------------|-----------------|
+| 1   | Gate Log ditulis sekali per blok                                   | 10 entri → 2    |
+| 2   | Satu commit per blok                                               | 15 commit → 2   |
+| 3   | Tidak ada `Rencana/` baru — rencana di chat + 3 baris di TRAIN_LOG | −280 baris/hari |
+
+**Pemeriksaan 30b** (rasio `.md`/`.js`) sudah aktif dan berbunyi.
