@@ -699,3 +699,8 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - 7-2 `nilaiE2` dua scope → dijawab `20` 2 baris, seharusnya 1 baris
 - Nilai benar dua-duanya; jumlah baris salah dua-duanya — pola yang sama muncul lagi
 - Setelah diminta menghitung `console.log`: 1 baris semua, yakin
+
+**#120** · MEDIUM · gerbang 7 — scope chain · PASS · 2026-12-30 · keyakinan: tidak disebut
+- Tiga tingkat scope: `satuM1` global, `duaM1` di lapisM1, `tigaM1` di dalamM1
+- Dijawab 1 baris `A B C` — benar
+- Keyakinan tidak disebut (aturan 40 belum dipakai hari ini)
