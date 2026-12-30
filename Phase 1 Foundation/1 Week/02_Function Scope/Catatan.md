@@ -715,3 +715,8 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - HARD 8-1 `let` + setTimeout → 3 baris `1,2,3` — benar
 - HARD 8-2 `var` + push, `mH2 <= 2` → `mH2` akhir 3 → 2 baris `30,30` — benar
 - Beda `let` dan `var` dipakai dengan benar
+
+**#123** · HARD · gerbang 7 — scope chain · PASS 2/2 · 2026-12-30 · keyakinan: tidak disebut
+- HARD 7-1 shadowing di tengah rantai: `xH7` global, `xH7` di luarH7 → `luar` — benar
+- HARD 7-2 closure membaca dua tingkat di atas → `halo` — benar
+- Gerbang 7 HARD dan WRITE awalnya tidak dibuat — learner yang menemukan
