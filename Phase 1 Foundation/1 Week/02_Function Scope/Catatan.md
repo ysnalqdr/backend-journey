@@ -710,3 +710,8 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - Dijawab 3 baris `3,3,3` — jumlah baris benar, nilai salah
 - Setelah ditanya `iM2++` setelah putaran 3: `4` → **3 baris `4,4,4`**, yakin
 - Learner ingat aturan `<= n` → akhir `n + 1` — tapi tidak dipakai di jawaban pertama
+
+**#122** · HARD · gerbang 8 — closure di loop · PASS 2/2 · 2026-12-30 · keyakinan: tidak disebut
+- HARD 8-1 `let` + setTimeout → 3 baris `1,2,3` — benar
+- HARD 8-2 `var` + push, `mH2 <= 2` → `mH2` akhir 3 → 2 baris `30,30` — benar
+- Beda `let` dan `var` dipakai dengan benar
