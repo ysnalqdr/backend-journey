@@ -741,3 +741,8 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - `for (var iE8 = 1; iE8 <= 2; iE8++)` + setTimeout → 2 baris `3,3` — benar
 - Learner: *"mudah banget yaaa kayaknya aku benar benar sudah paham dan sangat sangat yakin"*
 - EASY 8-1 awalnya tidak dibuat — learner yang menemukan
+
+**#127** · VERIFY · gerbang 8 — closure di loop · PASS 3/3 · 2026-12-30 · keyakinan: yakin
+- Tiga fungsi dalam loop `var` → `4,4,4` — benar
+- Sebab: `for` memakai `var` bukan `let` — benar
+- Perbaikan: ganti `var` → `let` — benar
