@@ -720,3 +720,11 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - HARD 7-1 shadowing di tengah rantai: `xH7` global, `xH7` di luarH7 → `luar` — benar
 - HARD 7-2 closure membaca dua tingkat di atas → `halo` — benar
 - Gerbang 7 HARD dan WRITE awalnya tidak dibuat — learner yang menemukan
+
+**#124** · WRITE · gerbang 7 — scope chain · PASS · 2026-12-30 · keyakinan: tidak disebut
+- Dikerjakan di `Experiment/19.js`
+- `buatPesananW7()` mengembalikan fungsi; di dalamnya `dalam()` menyebut `nama`
+  dari dua tingkat di atas; `console.log(nama)` → `variable_local`
+- Diverifikasi `node`: `variable_local`, exit 0
+- Catatan: nama fungsi `buatPesananW7` bukan `buatPesanW7` (kontrak tugas);
+  indentasi `return function ()` di kolom 0
