@@ -493,32 +493,15 @@ console.log(tarik(30));
 
 //!GERBANG: WRITE
 
-// Write tulis fungsi yang mengembalikan fungsi.
-// Fungsi yang dikembalikan menyebut variabel dari dua tingkat di atasnya.
-// Cetak hasilnya.
-    function buatPesanW7() {
-        const pesanW7 = "dari luar";
-
-        return function () {
-            function dalamW7() {
-                return pesanW7;
-            }
-            return dalamW7();
-        };
-    }
-    const ambilW7 = buatPesanW7();
-    console.log(ambilW7());
+// Write tulis fungsi buatPesanW7() yang mengembalikan fungsi.
+// Fungsi yang dikembalikan memanggil fungsi lain yang menyebut variabel
+// dari dua tingkat di atasnya. Cetak hasilnya.
+// Tulis di sini:
 
 // Write tulis fungsi buatPenyimpan(nilai) yang mengembalikan fungsi.
 // Fungsi yang dikembalikan menambah nilai itu dengan argumennya.
 // Cetak hasilnya untuk nilai 10 dan argumen 5.
-    function buatPenyimpan(nilai) {
-        return function (tambah) {
-            return nilai + tambah;
-        };
-    }
-    const simpanW = buatPenyimpan(10);
-    console.log(simpanW(5));
+// Tulis di sini:
 
 //!GERBANG: VERIFY
 
