@@ -975,6 +975,47 @@ if (dirty) {
     }
 }
 
+// ---------- 30b. Rasio baris kode dan catatan ----------
+// Ditambahkan 2026-12-30. Sistem menagih catatan (Gate Log, bug log, explain
+// back, re-check) tapi tidak pernah menagih KODE. Hasilnya 7 hari terakhir:
+// 309 baris .js vs 3.346 baris .md — rasio 10,8x. Pemeriksaan ini membalik
+// insentifnya: kalau catatan jauh melebihi kode, sistem yang berbunyi.
+{
+    let out = "";
+    try {
+        out = execSync("git log --since=7.days --numstat --format=", {
+            cwd: ROOT,
+            encoding: "utf8",
+        });
+    } catch {
+        out = "";
+    }
+
+    let js = 0;
+    let md = 0;
+    for (const line of out.split("\n")) {
+        const p = line.split("\t");
+        if (p.length !== 3) continue;
+        const n = parseInt(p[0], 10);
+        if (Number.isNaN(n)) continue;
+        if (p[2].endsWith(".js")) js += n;
+        else if (p[2].endsWith(".md")) md += n;
+    }
+
+    if (js + md === 0) {
+        ok("rasio kode: belum ada perubahan 7 hari terakhir");
+    } else {
+        const rasio = js === 0 ? Infinity : md / js;
+        const teks = "rasio 7 hari: .js " + js + " baris, .md " + md + " baris";
+        if (rasio > 2) {
+            const kali = rasio === Infinity ? "tanpa kode" : rasio.toFixed(1) + "x";
+            warn(teks + " — " + kali + " catatan. Kode dulu, catat kemudian.");
+        } else {
+            ok(teks + " — " + rasio.toFixed(1) + "x, wajar");
+        }
+    }
+}
+
 // ---------- 31. Soal tidak memakai bahan yang belum diajarkan ----------
 {
     const skills = read("SKILLS.md");
