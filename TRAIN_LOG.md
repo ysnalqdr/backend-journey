@@ -2712,3 +2712,70 @@ Gerbang 7 dulu (EASY, MEDIUM) → gerbang 8 (MEDIUM, HARD, WRITE, VERIFY, EXPLAI
 | Gerbang 7–8                  | ditulis, belum dijawab   |
 | Health                       | 46/54 (85%)              |
 | Berikutnya                   | gerbang 7–8 — 2026-12-30 |
+
+---
+
+## 2026-12-30 (Rabu) — gerbang 7-8 selesai, Function Scope tuntas
+
+**Hari ke-52.** Sepuluh soal gerbang dikerjakan — konsep 7 dan 8 lengkap.
+
+### Hasil gerbang
+
+| Gerbang   | Soal | Hasil                |
+|-----------|------|----------------------|
+| 7 EASY    | 2    | ✅ 2/2                |
+| 7 MEDIUM  | 1    | ✅                    |
+| 7 HARD    | 2    | ✅ 2/2                |
+| 7 WRITE   | 1    | ✅ `Experiment/19.js` |
+| 8 EASY    | 1    | ✅                    |
+| 8 MEDIUM  | 1    | ✅                    |
+| 8 HARD    | 2    | ✅ 2/2                |
+| 8 WRITE   | 1    | ✅ `Experiment/20.js` |
+| 8 VERIFY  | 1    | ✅ 3/3                |
+| 8 EXPLAIN | 1    | ✅ 3/3                |
+
+**Gate Log #119–#128.** Keyakinan disebut di 5 entri, tidak disebut di 5.
+
+### Yang salah lalu benar
+
+| Soal      | Jawaban awal                     | Kenyataan                 |
+|-----------|----------------------------------|---------------------------|
+| 7 EASY    | `merah` **2 baris**              | **1 baris**               |
+| 7 EASY    | `20` **2 baris**                 | **1 baris**               |
+| 8 MEDIUM  | `3,3,3`                          | **`4,4,4`**               |
+| 8 WRITE   | `console.log(buatPenyimpan(10))` | `simpan(5)`               |
+| 8 EXPLAIN | "tidak ada yang rapuh"           | **tidak ada pemeriksaan** |
+
+**Yang dipelajari learner sendiri:**
+- `<= 3` → nilai akhir **4** — aturannya diingat, tapi tidak dipakai di jawaban pertama
+- `buatPenyimpan` — `return nilai + argumen` **di dalam** fungsi yang dikembalikan
+- `salam()` → `Halo, undefined` — tidak ada pemeriksaan
+
+### Tiga kesalahan assistant hari ini
+
+| #   | Kesalahan                                      | Diperbaiki        |
+|-----|------------------------------------------------|-------------------|
+| 1   | Gerbang 7 HARD dan WRITE tidak dibuat          | learner menemukan |
+| 2   | Gerbang WRITE berisi jawaban lengkap — bocoran | dihapus           |
+| 3   | Konsep 8 tidak punya EASY                      | learner menemukan |
+
+**Juga:** `check_system.js` salah menghitung Gate Log — 41 padahal 20.
+Tabel dihitung dari seluruh file, bukan dari dalam `## Gate Log`. Diperbaiki.
+
+### Kenapa 14 commit (alarm aturan 52)
+
+10 soal gerbang — satu commit per soal. Ditambah 3 perbaikan sistem
+(`check_system.js` dua kali, gerbang HARD/WRITE, EASY 8, bocoran WRITE)
+dan 1 catatan sesi.
+
+**Bukan artefak dipecah** — setiap commit punya satu sebab.
+
+### Status
+
+|                |                                                 |
+|----------------|-------------------------------------------------|
+| Function Scope | **8 dari 8 — gerbang lengkap**                  |
+| Gate Log       | **29 entri** — #100–#128                        |
+| Working Skills | 10 selesai, 1 belum — `kritis-01`               |
+| Berikutnya     | `kritis-01` Soal 2-5, lalu `03_Object Oriented` |
+| **31 Des**     | **beli Back-End Pemula — 60k**                  |
