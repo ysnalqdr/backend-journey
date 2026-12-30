@@ -746,3 +746,10 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - Tiga fungsi dalam loop `var` → `4,4,4` — benar
 - Sebab: `for` memakai `var` bukan `let` — benar
 - Perbaikan: ganti `var` → `let` — benar
+
+**#128** · EXPLAIN · gerbang 8 — closure di loop · PASS 3/3 · 2026-12-30 · keyakinan: yakin
+- `buatSalam(pembuka)` mengembalikan fungsi — learner menyebut **closure**
+- Fungsi membaca `pembuka` dari parameter `buatSalam`
+- Output `Halo, Yasin` — benar
+- Rapuh: **tidak ada pemeriksaan** argumen — `salam()` → `Halo, undefined`
+- Sama dengan EXPLAIN `tarik` (10 Des): tidak memeriksa saldo cukup
