@@ -736,3 +736,8 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - Empat pertanyaan pemandu → diperbaiki: `return function (argumen) { return nilai + argumen; }`
 - Diverifikasi `node`: `15`, exit 0
 - **Konsep 8 — gerbang lengkap: EASY, MEDIUM, HARD, WRITE**
+
+**#126** · EASY · gerbang 8 — closure di loop · PASS · 2026-12-30 · keyakinan: yakin
+- `for (var iE8 = 1; iE8 <= 2; iE8++)` + setTimeout → 2 baris `3,3` — benar
+- Learner: *"mudah banget yaaa kayaknya aku benar benar sudah paham dan sangat sangat yakin"*
+- EASY 8-1 awalnya tidak dibuat — learner yang menemukan
