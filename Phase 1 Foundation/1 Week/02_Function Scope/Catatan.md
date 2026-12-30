@@ -693,3 +693,9 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 | EXPLAIN | ditulis 2026-12-29 — belum dijawab |
 
 **Dikerjakan 2026-12-30.**
+
+**#119** · EASY · gerbang 7 — scope chain · PASS 2/2 · 2026-12-30 · keyakinan: yakin
+- 7-1 `warnaE1` global dibaca dari `dalamE1` → dijawab `merah` 2 baris, seharusnya 1 baris
+- 7-2 `nilaiE2` dua scope → dijawab `20` 2 baris, seharusnya 1 baris
+- Nilai benar dua-duanya; jumlah baris salah dua-duanya — pola yang sama muncul lagi
+- Setelah diminta menghitung `console.log`: 1 baris semua, yakin
