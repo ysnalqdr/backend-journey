@@ -704,3 +704,9 @@ Konsep 7 dan 8 lulus lewat **soal di chat** — belum ada gerbang di file latiha
 - Tiga tingkat scope: `satuM1` global, `duaM1` di lapisM1, `tigaM1` di dalamM1
 - Dijawab 1 baris `A B C` — benar
 - Keyakinan tidak disebut (aturan 40 belum dipakai hari ini)
+
+**#121** · MEDIUM · gerbang 8 — closure di loop · PASS · 2026-12-30 · keyakinan: yakin
+- `for (var iM2 = 1; iM2 <= 3; iM2++)` + setTimeout
+- Dijawab 3 baris `3,3,3` — jumlah baris benar, nilai salah
+- Setelah ditanya `iM2++` setelah putaran 3: `4` → **3 baris `4,4,4`**, yakin
+- Learner ingat aturan `<= n` → akhir `n + 1` — tapi tidak dipakai di jawaban pertama
