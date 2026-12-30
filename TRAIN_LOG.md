@@ -2779,3 +2779,80 @@ dan 1 catatan sesi.
 | Working Skills | 10 selesai, 1 belum — `kritis-01`               |
 | Berikutnya     | `kritis-01` Soal 2-5, lalu `03_Object Oriented` |
 | **31 Des**     | **beli Back-End Pemula — 60k**                  |
+
+---
+
+## 2026-12-30 (Rabu, malam) — audit sistem: rasio kode vs catatan
+
+Learner: *"apakah semuanya butuh pembaruan? ... coba kamu riset juga untuk system
+ini bagaimana research mendalam bagaimana seorang jenius bisa lahir di system ini"*.
+
+### Angka yang ditemukan
+
+|                         |            |
+|-------------------------|------------|
+| Baris `.js`             | **8.042**  |
+| Baris `.md`             | **26.790** |
+| Rasio                   | **3,3x**   |
+| 7 hari terakhir — `.js` | 309        |
+| 7 hari terakhir — `.md` | 3.346      |
+| **Rasio 7 hari**        | **10,8x**  |
+
+**Tiga baris catatan untuk setiap satu baris kode — dan sebelas kali lipat seminggu ini.**
+
+### Akar masalah
+
+`check_system.js` menagih **catatan** — Gate Log, bug log, explain back, re-check,
+utang. **Tidak ada satu pun yang menagih baris kode.**
+
+Dan ada yang **menghukum** kode: alarm `commit hari ini: 15` (aturan 52).
+
+### Riset — 5 kategori pengetahuan debugging
+
+Sumber: Julia Evans / Greg Wilson, *"Towards a framework for teaching debugging"*.
+
+| #   | Kategori                                    | Status di sistem  |
+|-----|---------------------------------------------|-------------------|
+| 1   | System knowledge — codebase                 | tidak ada         |
+| 2   | Domain knowledge — runtime, platform        | sebagian          |
+| 3   | **Tool knowledge** — debugger, `git bisect` | **tidak ada**     |
+| 4   | **Strategic knowledge** — heuristik         | **tidak ada**     |
+| 5   | Experiential knowledge — pola bug           | file latihan saja |
+
+**Temuan riset (Brown & Burton 1986):** expert dan novice memakai strategi yang sama —
+expert lebih cepat karena **perpustakaan pola** lebih besar, bukan teknik berbeda.
+
+### Solusi yang ditolak learner
+
+| Usul learner              | Verdict                                        |
+|---------------------------|------------------------------------------------|
+| Hapus docs tidak terpakai | **ditolak** — 84 file termasuk materi dan soal |
+| Hapus Gate Log sebulan    | **ditolak** — 7 rujukan `SKILLS.md` mati       |
+
+**Alasan:** menghapus arsip tidak menghentikan penulisan baru. Penyebabnya proses.
+
+### Yang dikerjakan
+
+**Pemeriksaan 30b di `check_system.js` — rasio `.md`/`.js` 7 hari.**
+
+```javascript
+const rasio = js === 0 ? Infinity : md / js;
+if (rasio > 2) warn("rasio 7 hari: ... Kode dulu, catat kemudian.");
+```
+
+**Berbunyi sekarang:** `rasio 7 hari: .js 309 baris, .md 3346 baris — 10.8x catatan`.
+
+**Keputusan (tanpa aturan baru — aturan 51 sudah ada):**
+satu commit per **blok** gerbang, bukan per soal. Hari ini 10 soal → 15 commit;
+seharusnya 10 soal → 2 commit.
+
+**`Rencana/` tidak dipangkas** — `TRAIN_LOG.md` merujuk file di dalamnya
+(`Rencana/2026-12-24.md`, `2026-12-11.md`). Memangkas = rujukan mati.
+
+### Status
+
+|                     |                                                    |
+|---------------------|----------------------------------------------------|
+| Pemeriksaan baru    | **30b — rasio kode**                               |
+| Skor                | 45/55 (82%)                                        |
+| Rekomendasi tersisa | `strategi-01`, `alat-01`, re-check 1 blok per sesi |
