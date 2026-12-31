@@ -137,6 +137,9 @@ Data yang ada:
 
 Bandingkan dengan `Working Skills/Kunci/Kritis 01.md`.
 
+**Hasil:** `Working Skills/Kritis/01_Hasil.md` — jawaban per soal, yang meleset, dan
+jatuh tempo re-check.
+
 ---
 
 ## Yang diuji
