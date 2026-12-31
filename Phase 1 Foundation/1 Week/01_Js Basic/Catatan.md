@@ -154,6 +154,14 @@ Setiap soal yang ditanyakan, jawaban yang diberikan, dan putusannya. Tanpa ini, 
 
 **Aturan pencatatan:** catat **semua FAIL**. Catat PASS hanya kalau MEDIUM atau HARD. PASS di level EASY tidak memberi informasi.
 
+**#129** · Working Skills · `kritis-01` Berpikir kritis · PASS 5/5 · 2026-12-31 · keyakinan: tidak disebut
+- Soal 1 (28 Des): dua laporan bertentangan — bukti, tidak tentu, informasi kurang
+- Soal 2: klaim "map lebih cepat" — tidak ada bukti; diukur: `for` 40.77ms vs `map` 62.256ms
+- Soal 3: `hitungDiskon(100000, 150)` → `-50000`, tanpa error, tanpa pemeriksaan `persen`
+- Soal 4: "kadang stok jadi minus" — tidak cukup; minta langkah, angka, waktu, log
+- Soal 5: bug turun 40% tapi fitur turun 75% — bug per fitur 2,5 → 6,0
+- **Semua blok Working Skills selesai 11/11**
+
 **#1** · EASY · ternary · FAIL · CONCEPT · 20s
 - Soal: `tiket=0`, `tiket > 0 ? "Tersedia" : "Habis"`
 - Jawab: "Habis", alasan: tiket falsy

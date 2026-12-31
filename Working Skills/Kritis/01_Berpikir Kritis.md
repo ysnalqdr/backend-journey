@@ -2,7 +2,7 @@
 
 **Level:** 1
 **Kemampuan:** menilai klaim, memisahkan bukti dari asumsi, menolak yang tidak bisa dibuktikan
-**Dikerjakan:** -
+**Dikerjakan:** 2026-12-31 (Soal 1: 2026-12-28)
 
 ---
 

@@ -178,9 +178,9 @@
         "Memisahkan bukti dari asumsi",
         "Tahu kapan berhenti"
       ],
-      "status": "belum",
-      "terakhir": null,
-      "recheck_berikut": null,
+      "status": "selesai",
+      "terakhir": "2026-12-31",
+      "recheck_berikut": "2027-01-04",
       "level": 1,
       "catatan": "Dibuat 2026-12-04. Alasan: Dev Barometer Q2 2026 — critical thinking 52% (senior, paling tidak tergantikan), skor 4.11/5 tertinggi dari 11 kemampuan, 48% vs 18% dibanding AI tools. Selama 33 hari kemampuan ini TIDAK PUNYA BLOK SAMA SEKALI."
     }
