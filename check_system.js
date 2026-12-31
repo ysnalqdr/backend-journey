@@ -1016,6 +1016,64 @@ if (dirty) {
     }
 }
 
+// ---------- 30c. Blok selesai wajib punya jawaban tertulis ----------
+// Ditambahkan 2026-12-31. `working_skills.js --selesai` hanya mengubah
+// status.json — tidak memeriksa apakah jawaban learner ada di file. Akibatnya
+// reading-02 dan reading-03 berstatus "selesai" tanpa jawaban tertulis;
+// jawabannya hanya ada di obrolan dan di TRAIN_LOG.
+//
+// Bukti jawaban yang sah: salah satu dari
+//   - file <nomor>_Hasil.md di folder blok
+//   - penanda jawaban di file soal ("Jawaban learner", "Jawabanku",
+//     "Komentarku", "Jawaban 2026", "Hasil 2026", "Re-check 2026",
+//     "Catatan proses")
+{
+    const f = "Working Skills/status.json";
+    if (exists(f)) {
+        const data = JSON.parse(read(f));
+        const selesai = (data.blok || []).filter((b) => b.status === "selesai");
+        const penanda = [
+            "Jawaban learner", "Jawabanku", "Komentarku",
+            "Jawaban 2026", "Hasil 2026", "Re-check 2026", "Catatan proses",
+        ];
+        const tanpa = [];
+
+        for (const b of selesai) {
+            const soal = path.join(ROOT, b.soal);
+            const dir = path.dirname(soal);
+            let ada = false;
+
+            try {
+                const isi = fs.readFileSync(soal, "utf8");
+                if (penanda.some((p) => isi.includes(p))) ada = true;
+            } catch {
+                // file soal hilang — sudah dilaporkan pemeriksaan lain
+            }
+
+            if (!ada) {
+                // Nomor blok: reading-03 -> 03. Harus <nomor>_Hasil.md,
+                // bukan sembarang *_Hasil.md — kalau tidak, 01_Hasil.md di
+                // folder yang sama membuat blok lain ikut lolos.
+                const nomor = (b.id.match(/(\d+)\s*$/) || [])[1];
+                try {
+                    const files = fs.readdirSync(dir);
+                    if (nomor && files.includes(nomor + "_Hasil.md")) ada = true;
+                } catch {
+                    // folder hilang
+                }
+            }
+
+            if (!ada) tanpa.push(b.id);
+        }
+
+        if (tanpa.length) {
+            tanpa.forEach((id) => warn(`blok selesai tanpa jawaban tertulis: ${id}`));
+        } else if (selesai.length) {
+            ok(`jawaban blok: ${selesai.length} blok selesai, semua punya jawaban tertulis`);
+        }
+    }
+}
+
 // ---------- 31. Soal tidak memakai bahan yang belum diajarkan ----------
 {
     const skills = read("SKILLS.md");

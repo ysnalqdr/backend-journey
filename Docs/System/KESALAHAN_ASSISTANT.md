@@ -40,6 +40,19 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 
 ## Catatan
 
+- **2026-12-31** · SISTEM · ke-4 · belum
+  - `working_skills.js --selesai` hanya mengubah `status.json`. Tidak memeriksa apakah
+    jawaban learner tertulis di file. `check_system.js` juga tidak menagihnya
+  - Akibat: **2 blok berstatus "selesai" tanpa jawaban tertulis** — `reading-02` dan
+    `reading-03`. Jawabannya hanya ada di obrolan dan di `TRAIN_LOG`
+  - Learner menemukan: *"apakah semua working skill juga sama seperti kritis tidak ada
+    jawaban dariku? itu termasuk bug kan"*
+  - Pola sama dengan 2026-12-04: *"selesai" cuma berarti pernah dikerjakan sekali* —
+    waktu itu re-check ditambahkan. Sekarang: "selesai" cuma berarti `status.json`
+    diubah, jawabannya tidak pernah diperiksa ada
+  - Penanganan: `--selesai` menolak kalau tidak ada penanda jawaban di file blok atau
+    file `*_Hasil.md`; `check_system` menagihnya
+
 - **2026-12-11 (malam)** · INSTAN · ke-16 · belum
   - Materi `try/catch` lapis 2 dan 3 dijelaskan langsung, bukan dituntun
   - Learner: *"aduh dibenerin kamu bukan dari koreksi dariku ini"*
@@ -143,7 +156,7 @@ tambahkan satu baris di sini. Format sama seperti `Docs/Learner/KESALAHAN.md`.
 | BACA   | 2      | 2                |
 | BOCOR  | 2      | 1                |
 | INSTAN | 8      | 1                |
-| SISTEM | 3      | 3                |
+| SISTEM | 4      | 3                |
 | COMMIT | 4      | 1                |
 
 **Yang paling sering: INSTAN (7 kali).** Itu yang paling merusak, karena
