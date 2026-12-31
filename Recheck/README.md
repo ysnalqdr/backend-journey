@@ -8,9 +8,12 @@ Semua soal re-check disimpan di sini. Satu folder untuk satu alasan: **bukti bel
 
 ```
 Recheck/
-  2026-11-12.md            ← ringkasan + koreksi
-  2026-11-12_recheck.js    ← soal, jawaban, dan kode verifikasi
+  YYYY-MM-DD.md            ← ringkasan + koreksi
+  YYYY-MM-DD_recheck.js    ← soal, jawaban, dan kode verifikasi
 ```
+
+**Kosong sejak 2026-12-31.** Tiga sesi lama (2026-11-12, 2026-11-17, 2026-12-01)
+dihapus karena sudah kadaluarsa. Folder tetap ada untuk sesi berikutnya.
 
 Penamaan: `YYYY-MM-DD` mengikuti tanggal pengerjaan, bukan tanggal jatuh tempo.
 
