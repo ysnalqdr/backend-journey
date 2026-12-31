@@ -9,24 +9,24 @@
 
 ## Hasil per soal
 
-| Soal | Kebiasaan yang diuji                              | Hasil                          |
-|------|---------------------------------------------------|--------------------------------|
-| 1    | dua laporan bertentangan belum tentu bertentangan | benar 4 dari 4                 |
-| 2    | klaim butuh pengukuran, bukan keyakinan           | benar setelah dituntun         |
-| 3    | yang paling berbahaya adalah yang **tidak ada**   | benar setelah dituntun         |
-| 4    | tahu kapan berhenti dan bertanya                  | benar — **wajib benar, lulus** |
-| 5    | persentase tanpa pembagi menipu                   | benar 3 dari 4                 |
+| Soal | Hasil                          |
+|------|--------------------------------|
+| 1    | benar 4 dari 4                 |
+| 2    | benar setelah dituntun         |
+| 3    | benar setelah dituntun         |
+| 4    | benar — **wajib benar, lulus** |
+| 5    | benar 3 dari 4                 |
 
 ---
 
 ## Soal 1 — dua laporan bertentangan
 
-| #   | Jawabanku                                                                 | Kunci                                   | Cocok    |
-|-----|---------------------------------------------------------------------------|-----------------------------------------|----------|
-| 1a  | bukti laporan A: hasil percobaan sendiri — klik 5 kali, tidak ada apa-apa | tanpa bukti                             | setengah |
-| 1b  | bukti laporan B: mencoba sendiri, data tersimpan                          | bukti, bisa diperiksa                   | ya       |
-| 1c  | tidak tentu — bisa keduanya benar                                         | tidak tentu                             | ya       |
-| 1d  | kurang: tombol yang mana, data apa, jam berapa, browser, tampilan         | browser, jam, akun, data, error console | ya       |
+| #   | Jawab                                | Cocok    |
+|-----|--------------------------------------|----------|
+| 1a  | hasil percobaan sendiri, klik 5 kali | setengah |
+| 1b  | mencoba sendiri, data tersimpan      | ya       |
+| 1c  | tidak tentu — bisa keduanya benar    | ya       |
+| 1d  | tombol, data, jam, browser, tampilan | ya       |
 
 **Yang kutemukan sendiri:** *"button simpan yang mana nih?"* — pertanyaan yang membongkar
 bahwa laporan A tidak menyebut tombol spesifik.
@@ -35,14 +35,14 @@ bahwa laporan A tidak menyebut tombol spesifik.
 
 ## Soal 2 — klaim tanpa bukti
 
-| #   | Jawabanku                                        | Kunci                                              | Cocok          |
-|-----|--------------------------------------------------|----------------------------------------------------|----------------|
-| 2a  | "pakai map jadi lebih cepat"                     | "`for` lambat, `map` lebih cepat"                  | ya             |
-| 2b  | **tidak ada bukti** — hanya klaim sepihak        | tidak ada                                          | ya             |
-| 2c  | "tidak terlihat perbedaan waktunya" → **diukur** | bisa — ukur, data sama, bandingkan waktu           | tidak, lalu ya |
-| 2d  | data apa, jumlah data, sudah di-test             | berapa milidetik, berapa banyak data, sudah diukur | ya             |
+| #   | Jawab                             | Cocok          |
+|-----|-----------------------------------|----------------|
+| 2a  | "pakai map jadi lebih cepat"      | ya             |
+| 2b  | tidak ada bukti, klaim sepihak    | ya             |
+| 2c  | "tidak terlihat bedanya" → diukur | tidak, lalu ya |
+| 2d  | data apa, jumlah, sudah di-test   | ya             |
 
-**Yang meleset:** 2c — aku menjawab "tidak terlihat perbedaannya", bukan "diukur".
+**Yang meleset:** 2c — dijawab "tidak terlihat perbedaannya", bukan "diukur".
 
 **Pengukuran yang dilakukan** (data 1 juta elemen):
 
@@ -62,14 +62,14 @@ map: 62.256ms
 
 ## Soal 3 — yang tidak ada
 
-| #   | Jawabanku                                                   | Kunci                                          | Cocok          |
-|-----|-------------------------------------------------------------|------------------------------------------------|----------------|
-| 3a  | `-50000`                                                    | `-50000`                                       | ya             |
-| 3b  | tidak ada error                                             | tidak ada error                                | ya             |
-| 3c  | "harga atau output negatif" → **tidak ada pemeriksaan**     | tidak ada pemeriksaan `persen` 0–100           | tidak, lalu ya |
-| 3d  | tidak ada error — tidak terlihat kalau tidak dibaca kodenya | `150` mustahil, fungsi menerima tanpa bertanya | ya             |
+| #   | Jawab                                    | Cocok          |
+|-----|------------------------------------------|----------------|
+| 3a  | `-50000`                                 | ya             |
+| 3b  | tidak ada error                          | ya             |
+| 3c  | "output negatif" → tidak ada pemeriksaan | tidak, lalu ya |
+| 3d  | tidak berbunyi kalau tidak dibaca        | ya             |
 
-**Yang meleset:** 3c — aku menyebut **akibatnya** (output negatif), bukan **sebabnya**
+**Yang meleset:** 3c — disebut **akibatnya** (output negatif), bukan **sebabnya**
 (pemeriksaan yang tidak ada).
 
 **Catatanku sendiri:** *"diskon bisa berbentuk persen atau angka rupiah"* — nama `persen`
@@ -79,11 +79,11 @@ mengandaikan satuan yang tidak dijaga kode.
 
 ## Soal 4 — kapan berhenti
 
-| #   | Jawabanku                                                         | Kunci                                 | Cocok          |
-|-----|-------------------------------------------------------------------|---------------------------------------|----------------|
-| 4a  | tidak cukup — harus dibuktikan dulu ke user                       | tidak cukup                           | ya             |
-| 4b  | screenshot, data user, **waktu kejadian**, **log server**         | langkah, angka, waktu, log            | ya             |
-| 4c  | "masalah scalability" → **memperbaiki yang salah / menutupi bug** | memperbaiki yang salah atau bukan bug | tidak, lalu ya |
+| #   | Jawab                                  | Cocok          |
+|-----|----------------------------------------|----------------|
+| 4a  | tidak cukup, harus dibuktikan dulu     | ya             |
+| 4b  | screenshot, data, waktu, log server    | ya             |
+| 4c  | "scalability" → memperbaiki yang salah | tidak, lalu ya |
 
 **Yang kutemukan sendiri:** **log server** — sumber bukti yang tidak bisa dibantah user.
 
@@ -94,12 +94,12 @@ terjadi — dan bugnya jadi tidak kelihatan.
 
 ## Soal 5 — angka yang menipu
 
-| #   | Jawabanku                               | Kunci                                      | Cocok          |
-|-----|-----------------------------------------|--------------------------------------------|----------------|
-| 5a  | 40% — benar, tapi rasio fitur berbeda   | 40%                                        | ya             |
-| 5b  | tidak — 30 bug / 5 fitur rasionya besar | tidak bisa dipertahankan                   | ya             |
-| 5c  | "kodenya rapuh" → **fitur turun 75%**   | fitur turun 75%                            | tidak, lalu ya |
-| 5d  | rasio bug sebagai pembanding            | bug per fitur, baris kode, test, keparahan | ya             |
+| #   | Jawab                          | Cocok          |
+|-----|--------------------------------|----------------|
+| 5a  | 40%, tapi rasio fitur beda     | ya             |
+| 5b  | tidak, 30 bug / 5 fitur        | ya             |
+| 5c  | "kode rapuh" → fitur turun 75% | tidak, lalu ya |
+| 5d  | rasio bug sebagai pembanding   | ya             |
 
 **Hitungan yang kubuat sendiri:**
 
@@ -145,13 +145,13 @@ meski lebih lambat.
 
 ## Yang harus dibawa dari blok ini
 
-| #   | Pelajaran                                                                     |
-|-----|-------------------------------------------------------------------------------|
-| 1   | **Bukti** bukan **laporan**. Laporan itu klaim; bukti itu yang bisa diperiksa |
-| 2   | "Lebih modern" bukan "lebih cepat". Yang kedua butuh angka                    |
-| 3   | Bug paling berbahaya adalah **penjagaan yang tidak ada**                      |
-| 4   | Bertanya dulu bukan lambat — itu mencegah pekerjaan diulang                   |
-| 5   | Selalu tanya **"dibanding apa?"** saat melihat persentase                     |
+| #   | Pelajaran                                    |
+|-----|----------------------------------------------|
+| 1   | **Bukti** bukan **laporan**                  |
+| 2   | "Lebih modern" bukan "lebih cepat"           |
+| 3   | Yang berbahaya: **penjagaan yang tidak ada** |
+| 4   | Bertanya dulu mencegah pekerjaan diulang     |
+| 5   | Selalu tanya **"dibanding apa?"**            |
 
 ---
 
