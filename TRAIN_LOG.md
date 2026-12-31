@@ -2913,3 +2913,66 @@ itu catatan, bukan instruksi.
 | 3   | Tidak ada `Rencana/` baru — rencana di chat + 3 baris di TRAIN_LOG | −280 baris/hari |
 
 **Pemeriksaan 30b** (rasio `.md`/`.js`) sudah aktif dan berbunyi.
+
+---
+
+## 2026-12-31 (Kamis) — `kritis-01` selesai, Working Skills 11/11
+
+**Hari terakhir 2026.** Satu blok Working Skills dituntaskan — Soal 2 sampai 5.
+
+### Hasil
+
+| Soal | Yang diuji               | Hasil             |
+|------|--------------------------|-------------------|
+| 1    | dua laporan bertentangan | ✅ 28 Des          |
+| 2    | klaim tanpa bukti        | ✅                 |
+| 3    | yang tidak ada           | ✅                 |
+| 4    | kapan berhenti           | ✅ **wajib benar** |
+| 5    | angka yang menipu        | ✅                 |
+
+**Gate Log #129. Semua blok Working Skills selesai — 11 dari 11.**
+
+### Yang salah lalu benar
+
+| Soal | Jawaban awal                        | Kenyataan                                     |
+|------|-------------------------------------|-----------------------------------------------|
+| 2b   | "kodenya lambat karna pakai for"    | **tidak ada bukti** — itu klaimnya            |
+| 2c   | "tidak terlihat perbedaan waktunya" | **diukur** — `for` 40.77ms, `map` 62.256ms    |
+| 3c   | "harga atau output negatif"         | **tidak ada pemeriksaan** `persen` 0-100      |
+| 4c   | "masalah scalability"               | **memperbaiki yang salah / menutupi bug**     |
+| 5c   | "kodenya rapuh"                     | fitur turun **75%** → lebih sedikit kode baru |
+
+### Yang learner temukan sendiri
+
+- **`map` bukan lebih cepat** — diukur: `for` 40.77ms vs `map` 62.256ms, data 1 juta
+- **Bug per fitur**: 50/20 = 2,5 → 30/5 = **6,0** — naik 2,4x
+- **"diskon bisa persen atau rupiah"** — nama `persen` mengandaikan satuan yang tidak dijaga kode
+
+### Dua hal yang diajarkan
+
+> **"Lebih modern" ≠ "lebih cepat".** Yang kedua butuh angka.
+
+> **Persentase tanpa pembagi bisa menipu.** Selalu tanya: turun dibanding apa?
+
+### Status
+
+|                     |                                                    |
+|---------------------|----------------------------------------------------|
+| Working Skills      | **11 dari 11 selesai**                             |
+| Re-check berikutnya | **2027-01-04** (`kritis-01`)                       |
+| Re-check terlewat   | **10 blok** — paling lama `review-01` 22 hari      |
+| Rasio 7 hari        | `.js` 350, `.md` 2278 — **6,5x** (turun dari 9,8x) |
+| Skor                | 47/56 (84%)                                        |
+
+### Belum dikerjakan hari ini
+
+| #   | Blok                                 | Kenapa                   |
+|-----|--------------------------------------|--------------------------|
+| 1   | **Beli Back-End Pemula — Rp 60.000** | diskon berakhir hari ini |
+| 2   | Re-check 1 blok                      | 10 blok lewat            |
+
+### Sisa permintaan learner yang belum dijawab
+
+*"untuk recheck yang tercatat bisa dihapus filenya? yang sudah kadarluasa bukan foldernya"* —
+**belum dikerjakan.** `Recheck/` berisi 3 sesi (2026-11-12, 2026-11-17, 2026-12-01),
+6 file + `README.md`. `check_system.js` memeriksa pasangan `.md` + `_recheck.js`.
