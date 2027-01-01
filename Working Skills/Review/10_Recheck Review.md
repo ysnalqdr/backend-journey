@@ -57,7 +57,19 @@ Kode ini **sudah berjalan di produksi**. Tidak ada laporan bug.
 
 ## Komentarku
 
-> Tulis di sini.
+> **[blocking] baris 16-18** — `diskon` ditimpa. Kupon 20% + pelanggan setia 10% jadi
+> **10**, bukan 30. `total` 202.500, seharusnya 157.500.
+>
+> **[blocking] baris 11** — kupon lain tidak dikenali. Kalau kupon `"HEMAT10"`,
+> `diskon` tetap 0 dan pelanggan bayar penuh. Tidak ada error, tidak ada log.
+>
+> **[blocking] baris 21** — `diskon` tidak dibatasi 0-100. Kalau 150, `potongan`
+> 337.500 dan `total` **-112.500**. Tercetak angka negatif, tanpa error.
+>
+> **[nit] baris 21** — `potongan` tidak menyebut satuannya. Usul: `potonganRupiah`,
+> `diskonPersen`, `totalRupiah`.
+
+**Hasil:** 4 dari 4 — **lulus**.
 
 ---
 

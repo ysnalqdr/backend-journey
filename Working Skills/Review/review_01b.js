@@ -2,7 +2,7 @@
 // Re-check untuk review-01. Soal BERBEDA dari review_01.js.
 // JANGAN dijalankan sebelum menulis komentar di 10_Recheck Review.md.
 
-const sudahReview = false;
+const sudahReview = true;
 
 if (!sudahReview) {
     console.log("STOP. Tulis komentar dulu di 10_Recheck Review.md.");
