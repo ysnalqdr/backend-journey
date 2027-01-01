@@ -6,12 +6,12 @@
 
 ## Jawaban
 
-| #   | Jawaban                                                                                                                          |
-|-----|----------------------------------------------------------------------------------------------------------------------------------|
-| 1   | `diskon` **ditimpa**. Kupon 20% + pelanggan setia 10% → `diskon` = **10**, bukan 30. Total 225.000 → 202.500, seharusnya 157.500 |
-| 2   | Kupon lain **tidak dikenali** — `diskon` tetap 0, pelanggan bayar penuh. Tidak ada error, tidak ada log                          |
-| 3   | `diskon` **tidak dibatasi**. 150 → `potongan` 337.500, `total` **-112.500**. Tercetak angka negatif, tanpa error                 |
-| 4   | `potongan` — menyebut **jenis** (potongan) tapi tidak **isi**-nya (rupiah atau persen). Usul: `potonganRupiah`                   |
+| #   | Jawaban                                                                                                        |
+|-----|----------------------------------------------------------------------------------------------------------------|
+| 1   | `diskon` **ditimpa** — 20% + 10% jadi **10**, bukan 30. Total 202.500, seharusnya 157.500                      |
+| 2   | Kupon lain **tidak dikenali** — `diskon` tetap 0, pelanggan bayar penuh. Tidak ada error, tidak ada log        |
+| 3   | `diskon` **tidak dibatasi** — 150 → `total` **-112.500**, tanpa error                                          |
+| 4   | `potongan` — menyebut **jenis** (potongan) tapi tidak **isi**-nya (rupiah atau persen). Usul: `potonganRupiah` |
 
 ---
 
