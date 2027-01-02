@@ -2976,3 +2976,60 @@ itu catatan, bukan instruksi.
 *"untuk recheck yang tercatat bisa dihapus filenya? yang sudah kadarluasa bukan foldernya"* —
 **belum dikerjakan.** `Recheck/` berisi 3 sesi (2026-11-12, 2026-11-17, 2026-12-01),
 6 file + `README.md`. `check_system.js` memeriksa pasangan `.md` + `_recheck.js`.
+
+---
+
+## 2027-01-02 (Sabtu) — modul 1 Back-End selesai, kuis 100
+
+**Hari ke-63.** Belajar setelah pulang kerja part-time.
+
+### Yang selesai
+
+|                                  |                                                        |
+|----------------------------------|--------------------------------------------------------|
+| Modul 1 — Pengenalan ke Back-End | **11 dari 11**                                         |
+| Kuis                             | **100**                                                |
+| Soal Journey                     | **8 dari 8**                                           |
+| Catatan                          | `Course/Catatan/Back-End/01_Pengenalan ke Back-End.md` |
+
+### Soal Journey — hasil
+
+| #   | Yang diuji                      | Hasil                  |
+|-----|---------------------------------|------------------------|
+| 1   | Front-End vs Back-End           | ✅                      |
+| 2   | server = sistem, bukan komputer | ✅                      |
+| 3   | status code 201                 | ✅ 3/3                  |
+| 4a  | state disimpan di **client**    | ❌ → ✅ setelah dituntun |
+| 4b  | token auth dibawa tiap request  | ❌ → ✅                  |
+| 5a  | `POST /articles` — kata benda   | ✅                      |
+| 5b  | `GET /articles/:id`             | ✅                      |
+
+**Dua yang meleset — keduanya soal stateless:**
+
+- **4a** — dijawab "disimpan di cache". **Cache ≠ state.** Cache = salinan supaya
+  cepat; state = informasi siapa kamu.
+- **4b** — dijawab "akan lebih cepat". Itu jawaban cache, bukan stateless.
+
+**Setelah dituntun:** client · token auth.
+
+### Dua catatan notasi
+
+| Ditulis          | Benar           |
+|------------------|-----------------|
+| `/arricels/{id}` | `/articles/:id` |
+
+`{id}` = notasi dokumentasi API. `:id` = notasi kode (Express).
+
+### Kaitan ke Journey
+
+| Modul | Topik            |
+|-------|------------------|
+| 1     | `09_Express Api` |
+
+### Status
+
+|                |                                            |
+|----------------|--------------------------------------------|
+| Skor           | 45/57 (79%)                                |
+| Re-check lewat | 9 blok — `reading-02` 23 hari              |
+| **Besok**      | **modul 2 — Dasar-Dasar Node.js, 15 item** |
