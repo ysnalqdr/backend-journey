@@ -1,7 +1,7 @@
 # 01 — Pengenalan ke Back-End
 
 **Modul:** 1 · **Item:** 11 · **Selesai:** 2027-01-02
-**Status:** 10 dari 11 — kuis belum
+**Status:** **11 dari 11 — kuis 100**
 
 ---
 
@@ -77,7 +77,7 @@
 
 **2.10 Rangkuman**
 
-**2.11 Kuis** — belum dikerjakan
+**2.11 Kuis** — **100**
 
 ---
 

@@ -807,12 +807,12 @@ kembali — `Stasiun.db` kembali 10 baris. Siklus INSERT → DELETE dilatih utuh
 
 ## 2027-01-02 (Sabtu) — Back-End Pemula modul 1
 
-**Kelas baru dimulai.** Modul 1: Pengenalan ke Back-End — **10 dari 11 item**.
+**Kelas baru dimulai.** Modul 1: Pengenalan ke Back-End — **11 dari 11, kuis 100**.
 
 |         |                                                        |
 |---------|--------------------------------------------------------|
-| Item    | 10 dari 11                                             |
-| Kuis    | **belum**                                              |
+| Item    | **11 dari 11**                                         |
+| Kuis    | **100**                                                |
 | Catatan | `Course/Catatan/Back-End/01_Pengenalan ke Back-End.md` |
 
 **Isi modul:**
@@ -829,6 +829,6 @@ kembali — `Stasiun.db` kembali 10 baris. Siklus INSERT → DELETE dilatih utuh
 | 2.8  | HTTP Verbs dan Response Code     |
 | 2.9  | URL Design                       |
 | 2.10 | Rangkuman                        |
-| 2.11 | Kuis — belum                     |
+| 2.11 | Kuis — **100**                   |
 
 **Kaitan ke Journey:** modul 1 → `09_Express Api`.
