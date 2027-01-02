@@ -802,3 +802,33 @@ kembali — `Stasiun.db` kembali 10 baris. Siklus INSERT → DELETE dilatih utuh
 **Tenggat:** 12 Jan 2027 — selesai **17 hari lebih awal**.
 
 **Sertifikat tersimpan di folder sertifikat learner.**
+
+---
+
+## 2027-01-02 (Sabtu) — Back-End Pemula modul 1
+
+**Kelas baru dimulai.** Modul 1: Pengenalan ke Back-End — **10 dari 11 item**.
+
+|         |                                                        |
+|---------|--------------------------------------------------------|
+| Item    | 10 dari 11                                             |
+| Kuis    | **belum**                                              |
+| Catatan | `Course/Catatan/Back-End/01_Pengenalan ke Back-End.md` |
+
+**Isi modul:**
+
+| #    | Item                             |
+|------|----------------------------------|
+| 2.1  | Apa itu Back-End                 |
+| 2.2  | Server                           |
+| 2.3  | Web Server dan Web Service       |
+| 2.4  | Komunikasi Client-Server         |
+| 2.5  | Latihan: Membuat Permintaan HTTP |
+| 2.6  | REST Web Service                 |
+| 2.7  | Format Request dan Response      |
+| 2.8  | HTTP Verbs dan Response Code     |
+| 2.9  | URL Design                       |
+| 2.10 | Rangkuman                        |
+| 2.11 | Kuis — belum                     |
+
+**Kaitan ke Journey:** modul 1 → `09_Express Api`.
